@@ -1,0 +1,18 @@
+import {createServer} from 'node:http'
+import {readFile} from 'node:fs/promises'
+import {extname} from 'node:path'
+const types={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.webp':'image/webp','.svg':'image/svg+xml'}
+createServer(async(req,res)=>{
+  const url=req.url.split('?')[0]
+  const path=url==='/'?'/index.html':url
+  const mime=types[extname(path)]
+  res.setHeader('X-Content-Type-Options','nosniff')
+  res.setHeader('X-Frame-Options','DENY')
+  try{
+    if(!mime||!/^\/(img\/)?[a-z0-9-]+\.[a-z]+$/.test(path)) throw Error()
+    const data=await readFile('dist'+path)
+    res.writeHead(200,{'Content-Type':mime}).end(data)
+  }catch{
+    res.writeHead(404,{'Content-Type':types['.html']}).end(await readFile('dist/404.html'))
+  }
+}).listen(4173,'127.0.0.1',()=>console.log('http://127.0.0.1:4173/'))

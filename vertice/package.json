@@ -1,0 +1,1 @@
+{"name":"vertice-demo","version":"1.0.0","private":true,"type":"module","scripts":{"build":"node build.mjs","start":"node server.mjs","test":"node pruebas/browser.mjs && node pruebas/recorridos.mjs"},"engines":{"node":">=22"}}

@@ -1,0 +1,1200 @@
+{
+  "fecha": "2026-12-12T19:55:23.367Z",
+  "navegador": "149.0.7827.55",
+  "baseURL": "http://127.0.0.1:4173/",
+  "condiciones": "Chromium sin interfaz, servidor local, sin limitación de CPU o red, DPR 1. Tamaños emulados. LCP y CLS de carga. Eventos de laboratorio, sin INP de campo.",
+  "paginas": [
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "titulo": "Arquitectura en Mazatlán — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Estudio de arquitectura y construcción en el Pacífico mexicano. Conoce seis propuestas conceptuales de Vértice.",
+      "h1": [
+        "Casa Horizonte"
+      ],
+      "ancho": 1440,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": null,
+      "cls": 0,
+      "eventos": [],
+      "bytesCarga": 325371
+    },
+    {
+      "ruta": "/proyectos.html",
+      "width": 1440,
+      "js": true,
+      "titulo": "Proyectos — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Portafolio conceptual de vivienda, comercio y hotelería en Sinaloa, Jalisco y Baja California Sur.",
+      "h1": [
+        "Proyectos"
+      ],
+      "ancho": 1440,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 100,
+      "cls": 0,
+      "eventos": [],
+      "bytesCarga": 1043268
+    },
+    {
+      "ruta": "/estudio.html",
+      "width": 1440,
+      "js": true,
+      "titulo": "Estudio y servicios — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Nuestro proceso de diseño, coordinación y construcción desde Mazatlán.",
+      "h1": [
+        "Construir con el clima."
+      ],
+      "ancho": 1440,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 140,
+      "cls": 0,
+      "eventos": [],
+      "bytesCarga": 289921
+    },
+    {
+      "ruta": "/contacto.html",
+      "width": 1440,
+      "js": true,
+      "titulo": "Iniciar proyecto — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Simula una consulta de arquitectura y construcción sin enviar datos.",
+      "h1": [
+        "Iniciar proyecto"
+      ],
+      "ancho": 1440,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 56,
+      "cls": 0,
+      "eventos": [],
+      "bytesCarga": 18205
+    },
+    {
+      "ruta": "/horizonte.html",
+      "width": 1440,
+      "js": true,
+      "titulo": "Casa Horizonte — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Residencia frente al mar en Mazatlán, Sinaloa. El horizonte del mar marca la altura visual de la terraza. Dos planos de concreto aparente prolongan esa línea y reúnen la sala, el comedor y la alberca bajo una misma sombra.",
+      "h1": [
+        "Casa Horizonte"
+      ],
+      "ancho": 1440,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 120,
+      "cls": 0,
+      "eventos": [],
+      "bytesCarga": 497203
+    },
+    {
+      "ruta": "/loma.html",
+      "width": 1440,
+      "js": true,
+      "titulo": "Casa Loma — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Residencia contemporánea en Guadalajara, Jalisco. Un árbol ocupa la habitación más importante de la casa. Alrededor de su copa, las estancias se miran a través de un patio que conserva la privacidad hacia la calle.",
+      "h1": [
+        "Casa Loma"
+      ],
+      "ancho": 1440,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 92,
+      "cls": 0,
+      "eventos": [],
+      "bytesCarga": 417325
+    },
+    {
+      "ruta": "/bruma.html",
+      "width": 1440,
+      "js": true,
+      "titulo": "Bruma Residences — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Conjunto residencial boutique en Los Cabos, Baja California Sur. El conjunto toma su escala de las rocas y los cardones del desierto. Los volúmenes se escalonan para que cada terraza tenga un paisaje propio.",
+      "h1": [
+        "Bruma Residences"
+      ],
+      "ancho": 1440,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 80,
+      "cls": 0,
+      "eventos": [],
+      "bytesCarga": 294047
+    },
+    {
+      "ruta": "/distrito.html",
+      "width": 1440,
+      "js": true,
+      "titulo": "Distrito Norte — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Comercio y usos mixtos en Guadalajara, Jalisco. La planta baja cede espacio a la banqueta. Un pórtico enlaza los locales con la plaza y ofrece un paso cubierto a quienes cruzan la esquina.",
+      "h1": [
+        "Distrito Norte"
+      ],
+      "ancho": 1440,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 80,
+      "cls": 0,
+      "eventos": [],
+      "bytesCarga": 412546
+    },
+    {
+      "ruta": "/origen.html",
+      "width": 1440,
+      "js": true,
+      "titulo": "Casa Origen — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Diseño de vivienda unifamiliar en Mazatlán, Sinaloa. La casa recupera dos elementos de la vivienda sinaloense, el patio íntimo y la celosía de barro. Una secuencia de umbrales separa la vida familiar del movimiento de la calle.",
+      "h1": [
+        "Casa Origen"
+      ],
+      "ancho": 1440,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 92,
+      "cls": 0,
+      "eventos": [],
+      "bytesCarga": 288658
+    },
+    {
+      "ruta": "/marea.html",
+      "width": 1440,
+      "js": true,
+      "titulo": "Hotel Marea — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Hotel boutique costero en Sinaloa, México. El vestíbulo se concibe como una gran terraza. Desde la llegada, la cubierta reúne pequeñas salas de descanso y deja que la vista se abra hacia la playa.",
+      "h1": [
+        "Hotel Marea"
+      ],
+      "ancho": 1440,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 108,
+      "cls": 0,
+      "eventos": [],
+      "bytesCarga": 358771
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "titulo": "Arquitectura en Mazatlán — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Estudio de arquitectura y construcción en el Pacífico mexicano. Conoce seis propuestas conceptuales de Vértice.",
+      "h1": [
+        "Casa Horizonte"
+      ],
+      "ancho": 768,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 124,
+      "cls": 0.0007917508482933044,
+      "eventos": [],
+      "bytesCarga": 448169
+    },
+    {
+      "ruta": "/proyectos.html",
+      "width": 768,
+      "js": true,
+      "titulo": "Proyectos — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Portafolio conceptual de vivienda, comercio y hotelería en Sinaloa, Jalisco y Baja California Sur.",
+      "h1": [
+        "Proyectos"
+      ],
+      "ancho": 768,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 88,
+      "cls": 0,
+      "eventos": [],
+      "bytesCarga": 395498
+    },
+    {
+      "ruta": "/estudio.html",
+      "width": 768,
+      "js": true,
+      "titulo": "Estudio y servicios — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Nuestro proceso de diseño, coordinación y construcción desde Mazatlán.",
+      "h1": [
+        "Construir con el clima."
+      ],
+      "ancho": 768,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 96,
+      "cls": 0.05470493303922315,
+      "eventos": [],
+      "bytesCarga": 169489
+    },
+    {
+      "ruta": "/contacto.html",
+      "width": 768,
+      "js": true,
+      "titulo": "Iniciar proyecto — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Simula una consulta de arquitectura y construcción sin enviar datos.",
+      "h1": [
+        "Iniciar proyecto"
+      ],
+      "ancho": 768,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 44,
+      "cls": 0,
+      "eventos": [],
+      "bytesCarga": 18205
+    },
+    {
+      "ruta": "/horizonte.html",
+      "width": 768,
+      "js": true,
+      "titulo": "Casa Horizonte — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Residencia frente al mar en Mazatlán, Sinaloa. El horizonte del mar marca la altura visual de la terraza. Dos planos de concreto aparente prolongan esa línea y reúnen la sala, el comedor y la alberca bajo una misma sombra.",
+      "h1": [
+        "Casa Horizonte"
+      ],
+      "ancho": 768,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 84,
+      "cls": 0,
+      "eventos": [],
+      "bytesCarga": 410003
+    },
+    {
+      "ruta": "/loma.html",
+      "width": 768,
+      "js": true,
+      "titulo": "Casa Loma — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Residencia contemporánea en Guadalajara, Jalisco. Un árbol ocupa la habitación más importante de la casa. Alrededor de su copa, las estancias se miran a través de un patio que conserva la privacidad hacia la calle.",
+      "h1": [
+        "Casa Loma"
+      ],
+      "ancho": 768,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 64,
+      "cls": 0,
+      "eventos": [],
+      "bytesCarga": 228957
+    },
+    {
+      "ruta": "/bruma.html",
+      "width": 768,
+      "js": true,
+      "titulo": "Bruma Residences — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Conjunto residencial boutique en Los Cabos, Baja California Sur. El conjunto toma su escala de las rocas y los cardones del desierto. Los volúmenes se escalonan para que cada terraza tenga un paisaje propio.",
+      "h1": [
+        "Bruma Residences"
+      ],
+      "ancho": 768,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 64,
+      "cls": 0,
+      "eventos": [],
+      "bytesCarga": 153927
+    },
+    {
+      "ruta": "/distrito.html",
+      "width": 768,
+      "js": true,
+      "titulo": "Distrito Norte — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Comercio y usos mixtos en Guadalajara, Jalisco. La planta baja cede espacio a la banqueta. Un pórtico enlaza los locales con la plaza y ofrece un paso cubierto a quienes cruzan la esquina.",
+      "h1": [
+        "Distrito Norte"
+      ],
+      "ancho": 768,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 72,
+      "cls": 0,
+      "eventos": [],
+      "bytesCarga": 221034
+    },
+    {
+      "ruta": "/origen.html",
+      "width": 768,
+      "js": true,
+      "titulo": "Casa Origen — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Diseño de vivienda unifamiliar en Mazatlán, Sinaloa. La casa recupera dos elementos de la vivienda sinaloense, el patio íntimo y la celosía de barro. Una secuencia de umbrales separa la vida familiar del movimiento de la calle.",
+      "h1": [
+        "Casa Origen"
+      ],
+      "ancho": 768,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 60,
+      "cls": 0,
+      "eventos": [],
+      "bytesCarga": 168226
+    },
+    {
+      "ruta": "/marea.html",
+      "width": 768,
+      "js": true,
+      "titulo": "Hotel Marea — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Hotel boutique costero en Sinaloa, México. El vestíbulo se concibe como una gran terraza. Desde la llegada, la cubierta reúne pequeñas salas de descanso y deja que la vista se abra hacia la playa.",
+      "h1": [
+        "Hotel Marea"
+      ],
+      "ancho": 768,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 60,
+      "cls": 0,
+      "eventos": [],
+      "bytesCarga": 200761
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "titulo": "Arquitectura en Mazatlán — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Estudio de arquitectura y construcción en el Pacífico mexicano. Conoce seis propuestas conceptuales de Vértice.",
+      "h1": [
+        "Casa Horizonte"
+      ],
+      "ancho": 390,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 164,
+      "cls": 0,
+      "eventos": [],
+      "bytesCarga": 448169
+    },
+    {
+      "ruta": "/proyectos.html",
+      "width": 390,
+      "js": true,
+      "titulo": "Proyectos — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Portafolio conceptual de vivienda, comercio y hotelería en Sinaloa, Jalisco y Baja California Sur.",
+      "h1": [
+        "Proyectos"
+      ],
+      "ancho": 390,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 72,
+      "cls": 0,
+      "eventos": [],
+      "bytesCarga": 395498
+    },
+    {
+      "ruta": "/estudio.html",
+      "width": 390,
+      "js": true,
+      "titulo": "Estudio y servicios — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Nuestro proceso de diseño, coordinación y construcción desde Mazatlán.",
+      "h1": [
+        "Construir con el clima."
+      ],
+      "ancho": 390,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 64,
+      "cls": 0.06583410076143842,
+      "eventos": [],
+      "bytesCarga": 81629
+    },
+    {
+      "ruta": "/contacto.html",
+      "width": 390,
+      "js": true,
+      "titulo": "Iniciar proyecto — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Simula una consulta de arquitectura y construcción sin enviar datos.",
+      "h1": [
+        "Iniciar proyecto"
+      ],
+      "ancho": 390,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 36,
+      "cls": 0,
+      "eventos": [],
+      "bytesCarga": 18205
+    },
+    {
+      "ruta": "/horizonte.html",
+      "width": 390,
+      "js": true,
+      "titulo": "Casa Horizonte — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Residencia frente al mar en Mazatlán, Sinaloa. El horizonte del mar marca la altura visual de la terraza. Dos planos de concreto aparente prolongan esa línea y reúnen la sala, el comedor y la alberca bajo una misma sombra.",
+      "h1": [
+        "Casa Horizonte"
+      ],
+      "ancho": 390,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 64,
+      "cls": 0.06583410076143842,
+      "eventos": [],
+      "bytesCarga": 112973
+    },
+    {
+      "ruta": "/loma.html",
+      "width": 390,
+      "js": true,
+      "titulo": "Casa Loma — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Residencia contemporánea en Guadalajara, Jalisco. Un árbol ocupa la habitación más importante de la casa. Alrededor de su copa, las estancias se miran a través de un patio que conserva la privacidad hacia la calle.",
+      "h1": [
+        "Casa Loma"
+      ],
+      "ancho": 390,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 72,
+      "cls": 0,
+      "eventos": [],
+      "bytesCarga": 94001
+    },
+    {
+      "ruta": "/bruma.html",
+      "width": 390,
+      "js": true,
+      "titulo": "Bruma Residences — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Conjunto residencial boutique en Los Cabos, Baja California Sur. El conjunto toma su escala de las rocas y los cardones del desierto. Los volúmenes se escalonan para que cada terraza tenga un paisaje propio.",
+      "h1": [
+        "Bruma Residences"
+      ],
+      "ancho": 390,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 52,
+      "cls": 0,
+      "eventos": [],
+      "bytesCarga": 64063
+    },
+    {
+      "ruta": "/distrito.html",
+      "width": 390,
+      "js": true,
+      "titulo": "Distrito Norte — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Comercio y usos mixtos en Guadalajara, Jalisco. La planta baja cede espacio a la banqueta. Un pórtico enlaza los locales con la plaza y ofrece un paso cubierto a quienes cruzan la esquina.",
+      "h1": [
+        "Distrito Norte"
+      ],
+      "ancho": 390,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 60,
+      "cls": 0,
+      "eventos": [],
+      "bytesCarga": 90920
+    },
+    {
+      "ruta": "/origen.html",
+      "width": 390,
+      "js": true,
+      "titulo": "Casa Origen — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Diseño de vivienda unifamiliar en Mazatlán, Sinaloa. La casa recupera dos elementos de la vivienda sinaloense, el patio íntimo y la celosía de barro. Una secuencia de umbrales separa la vida familiar del movimiento de la calle.",
+      "h1": [
+        "Casa Origen"
+      ],
+      "ancho": 390,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 48,
+      "cls": 0,
+      "eventos": [],
+      "bytesCarga": 80366
+    },
+    {
+      "ruta": "/marea.html",
+      "width": 390,
+      "js": true,
+      "titulo": "Hotel Marea — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Hotel boutique costero en Sinaloa, México. El vestíbulo se concibe como una gran terraza. Desde la llegada, la cubierta reúne pequeñas salas de descanso y deja que la vista se abra hacia la playa.",
+      "h1": [
+        "Hotel Marea"
+      ],
+      "ancho": 390,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 60,
+      "cls": 0,
+      "eventos": [],
+      "bytesCarga": 84177
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "titulo": "Arquitectura en Mazatlán — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Estudio de arquitectura y construcción en el Pacífico mexicano. Conoce seis propuestas conceptuales de Vértice.",
+      "h1": [
+        "Casa Horizonte"
+      ],
+      "ancho": 390,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "bytesCarga": 444486
+    },
+    {
+      "ruta": "/proyectos.html",
+      "width": 390,
+      "js": false,
+      "titulo": "Proyectos — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Portafolio conceptual de vivienda, comercio y hotelería en Sinaloa, Jalisco y Baja California Sur.",
+      "h1": [
+        "Proyectos"
+      ],
+      "ancho": 390,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "bytesCarga": 391815
+    },
+    {
+      "ruta": "/estudio.html",
+      "width": 390,
+      "js": false,
+      "titulo": "Estudio y servicios — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Nuestro proceso de diseño, coordinación y construcción desde Mazatlán.",
+      "h1": [
+        "Construir con el clima."
+      ],
+      "ancho": 390,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "bytesCarga": 77946
+    },
+    {
+      "ruta": "/contacto.html",
+      "width": 390,
+      "js": false,
+      "titulo": "Iniciar proyecto — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Simula una consulta de arquitectura y construcción sin enviar datos.",
+      "h1": [
+        "Iniciar proyecto"
+      ],
+      "ancho": 390,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "bytesCarga": 14522
+    },
+    {
+      "ruta": "/horizonte.html",
+      "width": 390,
+      "js": false,
+      "titulo": "Casa Horizonte — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Residencia frente al mar en Mazatlán, Sinaloa. El horizonte del mar marca la altura visual de la terraza. Dos planos de concreto aparente prolongan esa línea y reúnen la sala, el comedor y la alberca bajo una misma sombra.",
+      "h1": [
+        "Casa Horizonte"
+      ],
+      "ancho": 390,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "bytesCarga": 109290
+    },
+    {
+      "ruta": "/loma.html",
+      "width": 390,
+      "js": false,
+      "titulo": "Casa Loma — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Residencia contemporánea en Guadalajara, Jalisco. Un árbol ocupa la habitación más importante de la casa. Alrededor de su copa, las estancias se miran a través de un patio que conserva la privacidad hacia la calle.",
+      "h1": [
+        "Casa Loma"
+      ],
+      "ancho": 390,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "bytesCarga": 90318
+    },
+    {
+      "ruta": "/bruma.html",
+      "width": 390,
+      "js": false,
+      "titulo": "Bruma Residences — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Conjunto residencial boutique en Los Cabos, Baja California Sur. El conjunto toma su escala de las rocas y los cardones del desierto. Los volúmenes se escalonan para que cada terraza tenga un paisaje propio.",
+      "h1": [
+        "Bruma Residences"
+      ],
+      "ancho": 390,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "bytesCarga": 60380
+    },
+    {
+      "ruta": "/distrito.html",
+      "width": 390,
+      "js": false,
+      "titulo": "Distrito Norte — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Comercio y usos mixtos en Guadalajara, Jalisco. La planta baja cede espacio a la banqueta. Un pórtico enlaza los locales con la plaza y ofrece un paso cubierto a quienes cruzan la esquina.",
+      "h1": [
+        "Distrito Norte"
+      ],
+      "ancho": 390,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "bytesCarga": 87237
+    },
+    {
+      "ruta": "/origen.html",
+      "width": 390,
+      "js": false,
+      "titulo": "Casa Origen — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Diseño de vivienda unifamiliar en Mazatlán, Sinaloa. La casa recupera dos elementos de la vivienda sinaloense, el patio íntimo y la celosía de barro. Una secuencia de umbrales separa la vida familiar del movimiento de la calle.",
+      "h1": [
+        "Casa Origen"
+      ],
+      "ancho": 390,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "bytesCarga": 76683
+    },
+    {
+      "ruta": "/marea.html",
+      "width": 390,
+      "js": false,
+      "titulo": "Hotel Marea — Vértice Arquitectura & Construcción",
+      "idioma": "es-MX",
+      "descripcion": "Hotel boutique costero en Sinaloa, México. El vestíbulo se concibe como una gran terraza. Desde la llegada, la cubierta reúne pequeñas salas de descanso y deja que la vista se abra hacia la playa.",
+      "h1": [
+        "Hotel Marea"
+      ],
+      "ancho": 390,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "bytesCarga": 80494
+    }
+  ],
+  "interacciones": [
+    {
+      "prueba": "Teclado y carrusel 1440",
+      "resultado": {
+        "foco": "<a href=\"#contenido\" class=\"skip\">Saltar al contenido</a>",
+        "initial": "Casa Horizonte",
+        "next": "Casa Loma",
+        "eventos": [
+          {
+            "nombre": "keydown",
+            "ms": 56,
+            "id": 7652
+          },
+          {
+            "nombre": "keydown",
+            "ms": 48,
+            "id": 7659
+          },
+          {
+            "nombre": "keypress",
+            "ms": 48,
+            "id": 7659
+          },
+          {
+            "nombre": "click",
+            "ms": 48,
+            "id": 7659
+          },
+          {
+            "nombre": "keyup",
+            "ms": 56,
+            "id": 7659
+          },
+          {
+            "nombre": "keydown",
+            "ms": 72,
+            "id": 7666
+          },
+          {
+            "nombre": "keypress",
+            "ms": 72,
+            "id": 7666
+          },
+          {
+            "nombre": "keyup",
+            "ms": 64,
+            "id": 7666
+          },
+          {
+            "nombre": "click",
+            "ms": 64,
+            "id": 7666
+          }
+        ]
+      }
+    },
+    {
+      "prueba": "Filtro 1440",
+      "resultado": {
+        "before": [
+          "/horizonte.html",
+          "/loma.html",
+          "/bruma.html",
+          "/distrito.html",
+          "/origen.html",
+          "/marea.html"
+        ],
+        "after": [
+          "/horizonte.html",
+          "/loma.html",
+          "/origen.html"
+        ]
+      }
+    },
+    {
+      "prueba": "Simulación sin envío 1440",
+      "resultado": {
+        "feedback": "Consulta simulada para casa · Sinaloa. No se enviaron ni guardaron datos.",
+        "requests": [
+          "http://127.0.0.1:4173/horizonte.html",
+          "http://127.0.0.1:4173/main.css",
+          "http://127.0.0.1:4173/app.js",
+          "http://127.0.0.1:4173/img/horizonte-1672.webp",
+          "http://127.0.0.1:4173/trazo.svg",
+          "http://127.0.0.1:4173/img/noche-1672.webp",
+          "http://127.0.0.1:4173/loma.html",
+          "http://127.0.0.1:4173/main.css",
+          "http://127.0.0.1:4173/app.js",
+          "http://127.0.0.1:4173/img/loma-1672.webp",
+          "http://127.0.0.1:4173/bruma.html",
+          "http://127.0.0.1:4173/main.css",
+          "http://127.0.0.1:4173/app.js",
+          "http://127.0.0.1:4173/img/bruma-1672.webp",
+          "http://127.0.0.1:4173/distrito.html",
+          "http://127.0.0.1:4173/main.css",
+          "http://127.0.0.1:4173/app.js",
+          "http://127.0.0.1:4173/img/distrito-1672.webp",
+          "http://127.0.0.1:4173/origen.html",
+          "http://127.0.0.1:4173/main.css",
+          "http://127.0.0.1:4173/app.js",
+          "http://127.0.0.1:4173/img/origen-1672.webp",
+          "http://127.0.0.1:4173/marea.html",
+          "http://127.0.0.1:4173/main.css",
+          "http://127.0.0.1:4173/app.js",
+          "http://127.0.0.1:4173/img/marea-1672.webp"
+        ]
+      }
+    },
+    {
+      "prueba": "Comparador 1440",
+      "resultado": {
+        "min": "0",
+        "max": "100"
+      }
+    },
+    {
+      "prueba": "Teclado y carrusel 768",
+      "resultado": {
+        "foco": "<a href=\"#contenido\" class=\"skip\">Saltar al contenido</a>",
+        "initial": "Casa Horizonte",
+        "next": "Casa Loma",
+        "eventos": [
+          {
+            "nombre": "keydown",
+            "ms": 16,
+            "id": 4302
+          },
+          {
+            "nombre": "keyup",
+            "ms": 16,
+            "id": 4302
+          },
+          {
+            "nombre": "keydown",
+            "ms": 24,
+            "id": 4309
+          },
+          {
+            "nombre": "keypress",
+            "ms": 24,
+            "id": 4309
+          },
+          {
+            "nombre": "click",
+            "ms": 24,
+            "id": 4309
+          },
+          {
+            "nombre": "keyup",
+            "ms": 24,
+            "id": 4309
+          },
+          {
+            "nombre": "keydown",
+            "ms": 24,
+            "id": 4316
+          },
+          {
+            "nombre": "keypress",
+            "ms": 24,
+            "id": 4316
+          },
+          {
+            "nombre": "keyup",
+            "ms": 24,
+            "id": 4316
+          },
+          {
+            "nombre": "click",
+            "ms": 24,
+            "id": 4316
+          }
+        ]
+      }
+    },
+    {
+      "prueba": "Filtro 768",
+      "resultado": {
+        "before": [
+          "/horizonte.html",
+          "/loma.html",
+          "/bruma.html",
+          "/distrito.html",
+          "/origen.html",
+          "/marea.html"
+        ],
+        "after": [
+          "/horizonte.html",
+          "/loma.html",
+          "/origen.html"
+        ]
+      }
+    },
+    {
+      "prueba": "Simulación sin envío 768",
+      "resultado": {
+        "feedback": "Consulta simulada para casa · Sinaloa. No se enviaron ni guardaron datos.",
+        "requests": [
+          "http://127.0.0.1:4173/horizonte.html",
+          "http://127.0.0.1:4173/main.css",
+          "http://127.0.0.1:4173/app.js",
+          "http://127.0.0.1:4173/img/horizonte-1120.webp",
+          "http://127.0.0.1:4173/trazo.svg",
+          "http://127.0.0.1:4173/img/horizonte-1120.webp",
+          "http://127.0.0.1:4173/img/noche-1120.webp",
+          "http://127.0.0.1:4173/loma.html",
+          "http://127.0.0.1:4173/main.css",
+          "http://127.0.0.1:4173/app.js",
+          "http://127.0.0.1:4173/img/loma-1120.webp",
+          "http://127.0.0.1:4173/bruma.html",
+          "http://127.0.0.1:4173/main.css",
+          "http://127.0.0.1:4173/app.js",
+          "http://127.0.0.1:4173/img/bruma-1120.webp",
+          "http://127.0.0.1:4173/distrito.html",
+          "http://127.0.0.1:4173/main.css",
+          "http://127.0.0.1:4173/app.js",
+          "http://127.0.0.1:4173/img/distrito-1120.webp",
+          "http://127.0.0.1:4173/origen.html",
+          "http://127.0.0.1:4173/main.css",
+          "http://127.0.0.1:4173/app.js",
+          "http://127.0.0.1:4173/img/origen-1120.webp",
+          "http://127.0.0.1:4173/marea.html",
+          "http://127.0.0.1:4173/main.css",
+          "http://127.0.0.1:4173/app.js",
+          "http://127.0.0.1:4173/img/marea-1120.webp"
+        ]
+      }
+    },
+    {
+      "prueba": "Comparador 768",
+      "resultado": {
+        "min": "0",
+        "max": "100"
+      }
+    },
+    {
+      "prueba": "Teclado y carrusel 390",
+      "resultado": {
+        "foco": "<a href=\"#contenido\" class=\"skip\">Saltar al contenido</a>",
+        "initial": "Casa Horizonte",
+        "next": "Casa Loma",
+        "eventos": [
+          {
+            "nombre": "keydown",
+            "ms": 16,
+            "id": 3625
+          },
+          {
+            "nombre": "keydown",
+            "ms": 32,
+            "id": 3632
+          },
+          {
+            "nombre": "keypress",
+            "ms": 32,
+            "id": 3632
+          },
+          {
+            "nombre": "click",
+            "ms": 32,
+            "id": 3632
+          },
+          {
+            "nombre": "keyup",
+            "ms": 24,
+            "id": 3632
+          },
+          {
+            "nombre": "keydown",
+            "ms": 16,
+            "id": 3639
+          },
+          {
+            "nombre": "keypress",
+            "ms": 16,
+            "id": 3639
+          },
+          {
+            "nombre": "keyup",
+            "ms": 16,
+            "id": 3639
+          },
+          {
+            "nombre": "click",
+            "ms": 16,
+            "id": 3639
+          }
+        ]
+      }
+    },
+    {
+      "prueba": "Movimiento reducido",
+      "resultado": {
+        "reduce": true,
+        "activas": []
+      }
+    },
+    {
+      "prueba": "Filtro 390",
+      "resultado": {
+        "before": [
+          "/horizonte.html",
+          "/loma.html",
+          "/bruma.html",
+          "/distrito.html",
+          "/origen.html",
+          "/marea.html"
+        ],
+        "after": [
+          "/horizonte.html",
+          "/loma.html",
+          "/origen.html"
+        ]
+      }
+    },
+    {
+      "prueba": "Simulación sin envío 390",
+      "resultado": {
+        "feedback": "Consulta simulada para casa · Sinaloa. No se enviaron ni guardaron datos.",
+        "requests": [
+          "http://127.0.0.1:4173/horizonte.html",
+          "http://127.0.0.1:4173/main.css",
+          "http://127.0.0.1:4173/app.js",
+          "http://127.0.0.1:4173/img/horizonte-640.webp",
+          "http://127.0.0.1:4173/trazo.svg",
+          "http://127.0.0.1:4173/img/noche-640.webp",
+          "http://127.0.0.1:4173/loma.html",
+          "http://127.0.0.1:4173/main.css",
+          "http://127.0.0.1:4173/app.js",
+          "http://127.0.0.1:4173/img/loma-640.webp",
+          "http://127.0.0.1:4173/bruma.html",
+          "http://127.0.0.1:4173/main.css",
+          "http://127.0.0.1:4173/app.js",
+          "http://127.0.0.1:4173/img/bruma-640.webp",
+          "http://127.0.0.1:4173/distrito.html",
+          "http://127.0.0.1:4173/main.css",
+          "http://127.0.0.1:4173/app.js",
+          "http://127.0.0.1:4173/img/distrito-640.webp",
+          "http://127.0.0.1:4173/origen.html",
+          "http://127.0.0.1:4173/main.css",
+          "http://127.0.0.1:4173/app.js",
+          "http://127.0.0.1:4173/img/origen-640.webp",
+          "http://127.0.0.1:4173/marea.html",
+          "http://127.0.0.1:4173/main.css",
+          "http://127.0.0.1:4173/app.js",
+          "http://127.0.0.1:4173/img/marea-640.webp"
+        ]
+      }
+    },
+    {
+      "prueba": "Comparador 390",
+      "resultado": {
+        "min": "0",
+        "max": "100"
+      }
+    }
+  ],
+  "errores": [
+    "Destino desconocido — http://127.0.0.1:4173/img/noche-1672.webp",
+    "Destino desconocido — http://127.0.0.1:4173/trazo.svg"
+  ],
+  "enlaces": [
+    {
+      "href": "http://127.0.0.1:4173/#contenido",
+      "ok": true
+    },
+    {
+      "href": "http://127.0.0.1:4173/",
+      "ok": true
+    },
+    {
+      "href": "http://127.0.0.1:4173/proyectos.html",
+      "ok": true
+    },
+    {
+      "href": "http://127.0.0.1:4173/estudio.html",
+      "ok": true
+    },
+    {
+      "href": "http://127.0.0.1:4173/estudio.html#servicios",
+      "ok": true
+    },
+    {
+      "href": "http://127.0.0.1:4173/contacto.html",
+      "ok": true
+    },
+    {
+      "href": "http://127.0.0.1:4173/horizonte.html",
+      "ok": true
+    },
+    {
+      "href": "http://127.0.0.1:4173/loma.html",
+      "ok": true
+    },
+    {
+      "href": "http://127.0.0.1:4173/bruma.html",
+      "ok": true
+    },
+    {
+      "href": "http://127.0.0.1:4173/proyectos.html#contenido",
+      "ok": true
+    },
+    {
+      "href": "http://127.0.0.1:4173/distrito.html",
+      "ok": true
+    },
+    {
+      "href": "http://127.0.0.1:4173/origen.html",
+      "ok": true
+    },
+    {
+      "href": "http://127.0.0.1:4173/marea.html",
+      "ok": true
+    },
+    {
+      "href": "http://127.0.0.1:4173/estudio.html#contenido",
+      "ok": true
+    },
+    {
+      "href": "http://127.0.0.1:4173/contacto.html#contenido",
+      "ok": true
+    },
+    {
+      "href": "http://127.0.0.1:4173/horizonte.html#contenido",
+      "ok": true
+    },
+    {
+      "href": "http://127.0.0.1:4173/loma.html#contenido",
+      "ok": true
+    },
+    {
+      "href": "http://127.0.0.1:4173/bruma.html#contenido",
+      "ok": true
+    },
+    {
+      "href": "http://127.0.0.1:4173/distrito.html#contenido",
+      "ok": true
+    },
+    {
+      "href": "http://127.0.0.1:4173/origen.html#contenido",
+      "ok": true
+    },
+    {
+      "href": "http://127.0.0.1:4173/marea.html#contenido",
+      "ok": true
+    },
+    {
+      "href": "http://127.0.0.1:4173/img/noche-1672.webp",
+      "ok": false
+    },
+    {
+      "href": "http://127.0.0.1:4173/trazo.svg",
+      "ok": false
+    }
+  ],
+  "capturas": [
+    "inicio-1440.jpg",
+    "inicio-1440-scroll.jpg",
+    "inicio-1440-completa.jpg",
+    "transicion-1440.jpg",
+    "proyectos-1440-completa.jpg",
+    "estudio-1440-scroll.jpg",
+    "estudio-1440-completa.jpg",
+    "contacto-1440-completa.jpg",
+    "confirmacion-1440.jpg",
+    "horizonte-1440-scroll.jpg",
+    "horizonte-1440-completa.jpg",
+    "min-1440.jpg",
+    "max-1440.jpg",
+    "loma-1440-completa.jpg",
+    "bruma-1440-completa.jpg",
+    "distrito-1440-completa.jpg",
+    "origen-1440-completa.jpg",
+    "marea-1440-completa.jpg",
+    "inicio-768.jpg",
+    "inicio-768-scroll.jpg",
+    "inicio-768-completa.jpg",
+    "transicion-768.jpg",
+    "proyectos-768-completa.jpg",
+    "estudio-768-scroll.jpg",
+    "estudio-768-completa.jpg",
+    "contacto-768-completa.jpg",
+    "confirmacion-768.jpg",
+    "horizonte-768-scroll.jpg",
+    "horizonte-768-completa.jpg",
+    "min-768.jpg",
+    "max-768.jpg",
+    "inicio-390.jpg",
+    "inicio-390-scroll.jpg",
+    "inicio-390-completa.jpg",
+    "transicion-390.jpg",
+    "proyectos-390-completa.jpg",
+    "estudio-390-scroll.jpg",
+    "estudio-390-completa.jpg",
+    "contacto-390-completa.jpg",
+    "confirmacion-390.jpg",
+    "horizonte-390-scroll.jpg",
+    "horizonte-390-completa.jpg",
+    "min-390.jpg",
+    "max-390.jpg",
+    "inicio-390-sin-js.jpg"
+  ]
+}
