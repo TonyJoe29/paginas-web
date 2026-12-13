@@ -1,20 +1,17 @@
 // Ejecución local. PLAYWRIGHT_PATH admite una instalación externa existente.
-import { createRequire } from 'node:module'
+import { chromium } from './motor.mjs'
 import { mkdir, writeFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
 import { join } from 'node:path'
 import { strict as assert } from 'node:assert'
 
-const require = createRequire(import.meta.url)
-const { chromium } = require(process.env.PLAYWRIGHT_PATH ||
-  (process.env.LOCALAPPDATA
-    ? join(process.env.LOCALAPPDATA, 'npm-cache/_npx/e41f203b7505f1fb/node_modules/playwright')
-    : 'playwright'))
-const baseURL = 'http://127.0.0.1:4173/'
+const baseURL = process.env.WEB_TEST_URL || 'http://127.0.0.1:4173/'
+assert.match(baseURL,/^http:\/\/127\.0\.0\.1:\d+\/$/)
 const folder = fileURLToPath(new URL('./evidencia/', import.meta.url))
 await mkdir(folder, { recursive: true })
 const browser = await chromium.launch()
 const report = {
+  runId: process.env.WEB_RUN_ID,
   fecha: new Date().toISOString(), navegador: browser.version(), baseURL,
   condiciones: 'Chromium sin interfaz, servidor local, sin limitación de CPU o red, DPR 1. Tamaños emulados. LCP y CLS de carga. Eventos de laboratorio, sin INP de campo.',
   paginas: [], interacciones: [], errores: [], enlaces: [], capturas: []
@@ -40,6 +37,15 @@ async function capture(page, name, fullPage = false) {
   report.capturas.push(name + '.jpg')
 }
 function observe() {
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){
+    const registro=window.__movimiento={fotogramas:0,duraciones:new Set()}
+    const medir=()=>{
+      registro.fotogramas++
+      for(const a of document.getAnimations())registro.duraciones.add(a.effect.getComputedTiming().activeDuration)
+      requestAnimationFrame(medir)
+    }
+    requestAnimationFrame(medir)
+  }
   const data = window.__mediciones = { lcpMs: null, cls: 0, eventos: [] }
   let start = -Infinity, last = -Infinity, score = 0
   for (const type of ['largest-contentful-paint', 'layout-shift', 'event']) {
@@ -192,7 +198,7 @@ try {
     [1440, 900, true, 'no-preference'], [768, 1024, true, 'no-preference'],
     [390, 844, true, 'reduce'], [390, 844, false, 'reduce']
   ]) {
-    const context = await browser.newContext({ baseURL, viewport: { width, height }, javaScriptEnabled: js, reducedMotion })
+    const context = await browser.newContext({ baseURL, viewport: { width, height }, javaScriptEnabled: js, reducedMotion, serviceWorkers:'block' })
     await context.route('**/*', route => {
       const req = route.request()
       if (req.method() === 'GET' && req.url().startsWith(baseURL)) return route.continue()
@@ -211,30 +217,36 @@ try {
         if (js && width === 390 && route === '/') {
           const motion = await page.evaluate(() => ({
             reduce: matchMedia('(prefers-reduced-motion: reduce)').matches,
-            activas: document.getAnimations().map(a => a.effect.getTiming().duration)
+            fotogramas: window.__movimiento.fotogramas,
+            activas: [...window.__movimiento.duraciones]
           }))
           report.interacciones.push({ prueba: 'Movimiento reducido', resultado: motion })
-          if (!motion.reduce || motion.activas.some(ms => ms > 100)) issue(route, 'Animación en modo reducido')
+          if (!motion.reduce || !motion.fotogramas || motion.activas.some(ms => ms > 100)) issue(route, 'Animación en modo reducido')
         }
       } catch (error) { issue([route, width, js].join(' '), error) }
     }
     await context.close()
+    await comprobarEnlaces(width,js)
+    links.clear()
+    anchors.clear()
   }
+  async function comprobarEnlaces(width,js){
   for (const href of links) {
     const url = new URL(href)
-    if (url.origin !== new URL(baseURL).origin) continue
+    if (url.origin !== new URL(baseURL).origin) {issue('Enlace externo sin revisar',url.origin);continue}
     const path = url.pathname === '/index.html' ? '/' : url.pathname
     if (/\.(webp|svg)$/.test(path)) {
-      const response = await fetch(href)
+      const response = await fetch(href,{redirect:'error'})
       const expected = path.endsWith('webp') ? 'image/webp' : 'image/svg+xml'
       const ok = response.ok && response.headers.get('content-type') === expected && (await response.arrayBuffer()).byteLength>0
-      report.enlaces.push({ href, ok })
+      report.enlaces.push({ href, ok, width, js })
       if (!ok) issue('Recurso inválido', href)
       continue
     }
     const ok = anchors.has(path) && (!url.hash || anchors.get(path).has(decodeURIComponent(url.hash.slice(1))))
-    report.enlaces.push({ href, ok })
+    report.enlaces.push({ href, ok, width, js })
     if (!ok) issue('Destino desconocido', href)
+  }
   }
 } finally {
   await browser.close()

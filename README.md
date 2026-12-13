@@ -28,3 +28,7 @@ Abre [la vista local](http://127.0.0.1:4173/). La presentación también puede a
 4. Guarda los cambios en un commit que empiece por el nombre del proyecto. Por ejemplo, `vertice: ajustar la portada`.
 
 Mantén fuera del repositorio las credenciales, datos personales, dependencias instaladas y copias comprimidas. Subir un proyecto al catálogo no lo publica en internet.
+
+## Revisión de entregas web
+
+Desde la raíz, `npm run verify:review` ejecuta pruebas de los controles, verifica la evaluación archivada y comprueba VÉRTICE en una carpeta temporal. No requiere arrancar el sitio a mano. Consulta el [protocolo web](web/README.md), la [evaluación de agentes](web/evals/README.md) y el [último cierre de VÉRTICE](vertice/docs/checkpoint.md).

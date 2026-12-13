@@ -1,0 +1,24 @@
+{
+  "sitio": "vertice",
+  "runId": "36d03487-cbff-41bd-983f-6d7ba6cc587b",
+  "inicio": "2026-12-13T03:13:24.649Z",
+  "node": "v22.12.0",
+  "estado": "controles automáticos superados",
+  "fase": "evidencia",
+  "revision": "d6aab24",
+  "huella": "56c44be04d35c32a3ab0b3dadd48d6d10d68641ade455c811b50c46423d17fc7",
+  "paquete": {
+    "archivos": 43,
+    "codigo": 13999,
+    "imagen": 399396
+  },
+  "mediciones": {
+    "vistas": 40,
+    "recorridos": 30,
+    "enlaces": 86,
+    "lcpMax": 300,
+    "clsMax": 0
+  },
+  "navegador": "149.0.7827.55",
+  "fin": "2026-12-13T03:14:19.911Z"
+}

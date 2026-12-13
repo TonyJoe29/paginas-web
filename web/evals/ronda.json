@@ -1,0 +1,14 @@
+{
+  "fecha": "2026-12-12",
+  "X": "Base",
+  "Y": "Con criterios web",
+  "minimo": 11,
+  "huellas": {
+    "casos.json": "79544f1305a693bf5eb8d09c798d3130c383f77732e828a967e49e60b2aae35c",
+    "rubrica.json": "324d5c4a8c2f81d7aed9b548ffeae927648405ad39e6443f892530ba29f0ac9c",
+    "X.json": "1fb9e47c93d05ac24ac6ed534b38e7e4c6b76b7e9b2819c8a6f545d41b4745c5",
+    "Y.json": "af318cb85cca8c440a8719452b4a8199c440ac51877a7817e5d70f39a3a23d41",
+    "juicio.json": "5114e84d32c918f2e17c830aa3d8d5bdb35bb45c1a71b2661b0971121ec36e45",
+    "../criterios.md": "a19af99c06f2df922d68a0af997fda98cbd25e689b42ebea97770e76b38736ce"
+  }
+}

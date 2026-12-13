@@ -1,0 +1,12 @@
+{
+  "name":"catalogo-web",
+  "private":true,
+  "type":"module",
+  "engines":{"node":">=22"},
+  "scripts":{
+    "test":"node --test web/controles.test.mjs",
+    "evals":"node web/evals/calificar.mjs",
+    "verify":"node web/verificar.mjs",
+    "verify:review":"npm test && npm run evals && node web/verificar.mjs vertice"
+  }
+}

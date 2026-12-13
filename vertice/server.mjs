@@ -15,4 +15,8 @@ createServer(async(req,res)=>{
   }catch{
     res.writeHead(404,{'Content-Type':types['.html']}).end(await readFile('dist/404.html'))
   }
-}).listen(4173,'127.0.0.1',()=>console.log('http://127.0.0.1:4173/'))
+}).listen(Number(process.env.WEB_TEST_PORT ?? 4173),'127.0.0.1',function(){
+  const url='http://127.0.0.1:'+this.address().port+'/'
+  if(process.send) process.send({url})
+  else console.log(url)
+})

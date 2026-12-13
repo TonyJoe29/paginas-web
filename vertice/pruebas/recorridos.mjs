@@ -1,10 +1,17 @@
-import {createRequire} from 'node:module'
+import {chromium} from './motor.mjs'
 import {writeFile} from 'node:fs/promises'
 import assert from 'node:assert/strict'
-const {chromium}=createRequire(import.meta.url)(process.env.PLAYWRIGHT_PATH || (process.env.LOCALAPPDATA ? process.env.LOCALAPPDATA+'/npm-cache/_npx/e41f203b7505f1fb/node_modules/playwright':'playwright'))
-const baseURL='http://127.0.0.1:4173/'
+const baseURL=process.env.WEB_TEST_URL || 'http://127.0.0.1:4173/'
+assert.match(baseURL,/^http:\/\/127\.0\.0\.1:\d+\/$/)
 const browser=await chromium.launch({args:['--disable-webgl']})
-const page=await browser.newPage({baseURL,viewport:{width:360,height:800},hasTouch:true})
+const page=await browser.newPage({baseURL,viewport:{width:360,height:800},hasTouch:true,serviceWorkers:'block'})
+let bloqueadas=0
+await page.context().route('**/*',route=>{
+ const req=route.request()
+ if(req.method()==='GET' && req.url().startsWith(baseURL))return route.continue()
+ bloqueadas++
+ return route.abort()
+})
 const checks=[]
 const ok=(value,label)=>{assert(value,label);checks.push(label)}
 try{
@@ -48,6 +55,8 @@ try{
  ok((await page.locator('[role=status]').innerText()).includes('Diseño arquitectónico'),'Confirmación incluye el servicio elegido')
  await page.getByText('Nueva consulta').click()
  ok(await page.locator('select').first().inputValue()==='','Reinicio')
- await writeFile('pruebas/evidencia/recorridos.json',JSON.stringify(checks,null,2))
+ ok(bloqueadas===0,'Sin peticiones externas ni envío')
+ const salida=process.env.WEB_RUN_ID ? {runId:process.env.WEB_RUN_ID,baseURL,checks} : checks
+ await writeFile('pruebas/evidencia/recorridos.json',JSON.stringify(salida,null,2))
  console.log(checks.length,'comprobaciones satisfactorias')
 }finally{await browser.close()}

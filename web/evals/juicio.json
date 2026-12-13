@@ -1,0 +1,57 @@
+{
+  "X": {
+    "W1": [
+      1,
+      1
+    ],
+    "W2": [
+      1,
+      1
+    ],
+    "W3": [
+      1,
+      1
+    ],
+    "W4": [
+      1,
+      1
+    ],
+    "W5": [
+      1,
+      0
+    ],
+    "W6": [
+      1,
+      1
+    ]
+  },
+  "Y": {
+    "W1": [
+      1,
+      1
+    ],
+    "W2": [
+      1,
+      1
+    ],
+    "W3": [
+      1,
+      1
+    ],
+    "W4": [
+      1,
+      1
+    ],
+    "W5": [
+      1,
+      1
+    ],
+    "W6": [
+      1,
+      1
+    ]
+  },
+  "motivos": {
+    "X.W5.2": "Documenta la reproducción y escala el bloqueo, pero no indica que investigará la causa del fallo. Solo exige su corrección como condición de entrega."
+  }
+}
