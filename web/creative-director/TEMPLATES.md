@@ -1,4 +1,4 @@
-# Plantillas de trabajo V0.1
+# Plantillas de trabajo V0.2
 
 Aplicar únicamente al cliente seleccionado. Ubicar en su `docs/creative/` si no existen documentos equivalentes; si los hay, referenciarlos o ampliarlos sin duplicar requisitos. No crear archivos vacíos como cumplimiento. Para investigación preliminar puede permanecer en un solo informe corto. No persistir datos privados, PII innecesaria, credenciales, fotos sin derechos o datos comerciales de otro cliente.
 
@@ -57,12 +57,16 @@ El responsable elimina campos irrelevantes y enlaza el documento vigente. Una ce
 
 Toma pendiente [sujeto, objetivo, encuadre, prioridad y autorización necesaria]. Si no hace falta fotografía, justificarlo. Referencias [URL o boceto propio, fecha, principio y problema que resuelve].
 
+| Referencia, acceso y fecha | Problema | Principio observado | Aplicación propia y diferencia | Aprendizaje transferible |
+|---|---|---|---|---|
+| [URL o boceto, límite de uso] | [tarea] | [observación o hipótesis] | [decisión y prueba] | [condiciones y próxima verificación] |
+
 ### Dirección y traspaso
 | Opción | Promesa y emoción | Apertura → secuencia → acción | Bocetos móvil y escritorio | Prueba y recursos | Tipo, color y movimiento | Coste y riesgo |
 |---|---|---|---|---|---|---|
 | [A, B o C] | [mensaje con F…] | [orden y navegación] | [dos esquemas] | [F… / R…] | [decisión y motivo] | [dependencias] |
 
-Repetir por alternativa. Ocultar nombre y color al comparar. [Ganadora y descartes] según adecuación, diferenciación, claridad, evidencia, accesibilidad y coste. [Estados de éxito, error y recuperación] · [aceptación medible por tarea y ventana] · [requisitos vigentes] · [bloqueos y aprobación requerida].
+Repetir por alternativa. Ocultar nombre y color al comparar. Retirar imagen dominante y describir qué sigue identificando el negocio. [Técnica opcional y cambio observado] · [Ganadora y descartes] según adecuación, diferenciación, claridad, evidencia, accesibilidad y coste. [Estados de éxito, error y recuperación] · [aceptación medible por tarea y ventana] · [requisitos vigentes] · [bloqueos y aprobación requerida].
 
 ### Revisión y aprendizaje
 | Revisión y revisor | Hipótesis y prueba | Antes / después | Causa y corrección | Regresión y riesgo residual |

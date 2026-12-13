@@ -1,5 +1,21 @@
 # Radar de herramientas y referencias — 2026-12-13
 
+## Estado V0.2
+
+Prevalece sobre la fotografía inicial que sigue. [Fuentes y exclusiones](FUENTES.md) · [Decisión experimental](v02/RESULTADOS.md).
+
+| Recurso | Estado y uso |
+|---|---|
+| Double Diamond | ADOPT como proceso creativo subordinado a la especificación vigente. |
+| web_creative_director | TRIAL. Invocación nativa Desktop comprobada. Fallback conservado. |
+| Marketing Skills | TRIAL selectivo. Cuatro adaptaciones de texto. Sin ventaja incremental media en los dos pilotos. |
+| Impeccable | TRIAL de crítica textual. Sin ventaja incremental media. Sin suite, motor ni inyección. |
+| Playwright, Emil y web-verify | Mantener funciones existentes. |
+| Taste, frontend-design y Stitch | ASSESS sin instalación. |
+| Otras capas de orquestación | HOLD. |
+
+## Registro histórico V0.1
+
 Evaluación documental de fuentes originales y estado, no auditoría completa del código ni instalación. Versiones/revisiones externas no fijadas: verificar SHA, fecha, licencia y compatibilidad al experimentar. No ejecutar comandos de README sin revisión. No hay adopción permanente por popularidad.
 
 | Recurso | Fuente | Estado / Radar | Uso propuesto y solapamiento |

@@ -1,9 +1,15 @@
-# Creative Director Agent — Handoff V0.1
+# Creative Director Agent — V0.2
 
-2026-12-13 · **TRIAL**. [Perfil local](../../.codex/agents/web_creative_director.toml) definido. La disponibilidad depende de cada sesión. [Pruebas y límites](TRIAL.md) · [Radar verificado](RADAR_REVIEW.md). Global Stack FROZEN.
+2026-12-13 · **TRIAL**. [Perfil local](../../.codex/agents/web_creative_director.toml) definido. Invocado por nombre en Desktop. [Resultados V0.2](v02/RESULTADOS.md) · [Flujo y selección de técnicas](WORKFLOW.md) · [Procedencia](FUENTES.md) · [Histórico V0.1](TRIAL.md). Global Stack FROZEN.
 
 ## Misión
 Transformar información comercial y recursos visuales de un negocio en una dirección creativa diferenciada, verificable y útil para su público, antes de escribir frontend. No optimizar por estética aislada ni por cantidad de herramientas.
+
+## Alcance de la activación
+
+En el cliente de escritorio se crearon dos subagentes por tipo exacto, antes y después de la modificación. La segunda respuesta abrió con «Dirección creativa V0.2 · TRIAL». El perfil rechazó instrucciones externas y propuso «Ver ingredientes» hacia #ingredientes. Ningún cambio de confianza. En el CLI sin configuración de usuario, el aviso de proyecto no confiable persiste. No aplicar --trust para reproducir este ensayo.
+
+El inventario del CLI mostró las cinco skills de .agents/skills al trabajar desde la raíz Git. El subagente de escritorio no las vio. El responsable selecciona y lee únicamente la adaptación pertinente y entrega su criterio breve al director. No suponer carga automática. Persisten los seis revisores. Las restricciones del TOML no garantizan aislamiento de las capacidades heredadas.
 
 ## Primer encargo
 
@@ -18,8 +24,9 @@ Abrir la raíz Git del catálogo. El responsable comprueba Git, instrucciones y 
 
 ## Lectura de referencia
 
-El prompt de instalación es histórico. No volver a ejecutarlo con cada cliente.
-1. [PROMPT_CODEX.md](PROMPT_CODEX.md): instrucción de implementación y límites.
+El prompt de instalación, TRIAL.md, ensayo.json y RADAR_REVIEW.md describen V0.1. Para reproducir exactamente ese estado usar 1c6709e. No ejecutar el prompt de instalación con cada cliente.
+
+1. [PROMPT_CODEX.md](PROMPT_CODEX.md), registro de implementación V0.1.
 2. [AGENT_SPEC.md](AGENT_SPEC.md): contrato del agente, reglas, entradas/salidas y decisión.
 3. [WORKFLOW.md](WORKFLOW.md): método, gates, ejemplos y coordinación.
 4. [TOOL_RADAR.md](TOOL_RADAR.md): fuentes, prioridades, comprobaciones y política de herramientas.
@@ -31,4 +38,4 @@ Leer también [AGENTS.md](../../AGENTS.md), [criterios](../criterios.md), [revis
 ## Responsabilidades
 Responsable Web Development → Creative Director (estrategia preimplementación) → responsable implementador → web_design_reviewer y revisores especializados pertinentes → responsable verifica y registra aprendizaje. Un rol nuevo, no una nueva orquestación. Puede operar como rol manual si el runtime no admite custom agents.
 
-Persistencia por archivo del catálogo, sin proceso residente ni memoria autónoma. El perfil restringe capacidades y prohíbe usar herramientas por instrucción. Los permisos efectivos dependen del padre. No usar el rol como frontera de seguridad.
+Persistencia por archivo del catálogo, sin proceso residente ni memoria autónoma. El perfil solicita restricciones de capacidades y prohíbe usar herramientas por instrucción. Los permisos efectivos dependen del padre. No usar el rol como frontera de seguridad.

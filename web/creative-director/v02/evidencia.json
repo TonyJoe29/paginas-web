@@ -1,0 +1,2041 @@
+{
+ "75": {
+  "caso": "laminas",
+  "variante": "A",
+  "notas": [
+   9,
+   9,
+   8,
+   8,
+   10,
+   8,
+   7
+  ],
+  "sha256HTML": "774abab336b5501c6ff2463138e75a5a669ce1bc497f59d7eb07d77f42b017b9",
+  "generacion": {
+   "seconds": 50.52,
+   "usage": {
+    "input_tokens": 16088,
+    "cached_input_tokens": 9600,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2259,
+    "reasoning_output_tokens": 0
+   },
+   "items": [
+    "agent_message"
+   ]
+  },
+  "navegador": {
+   "version": "149.0.7827.55",
+   "bytes": 6911,
+   "errors": [],
+   "views": [
+    {
+     "width": 320,
+     "overflow": 1,
+     "h1": 1,
+     "images": [
+      [
+       "marea.svg",
+       true,
+       "Marea, composición de curvas en azul y crema."
+      ],
+      [
+       "umbral.svg",
+       true,
+       "Umbral, arco naranja sobre un fondo de color carbón."
+      ],
+      [
+       "pulso.svg",
+       true,
+       "Pulso, composición de barras negras sobre fondo amarillo."
+      ]
+     ],
+     "links": [
+      [
+       "#formatos",
+       "Consultar medidas en cm\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#formatos",
+      true,
+      "rgb(21, 71, 196) solid 3px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 390,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "marea.svg",
+       true,
+       "Marea, composición de curvas en azul y crema."
+      ],
+      [
+       "umbral.svg",
+       true,
+       "Umbral, arco naranja sobre un fondo de color carbón."
+      ],
+      [
+       "pulso.svg",
+       true,
+       "Pulso, composición de barras negras sobre fondo amarillo."
+      ]
+     ],
+     "links": [
+      [
+       "#formatos",
+       "Consultar medidas en cm\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#formatos",
+      true,
+      "rgb(21, 71, 196) solid 3px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 768,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "marea.svg",
+       true,
+       "Marea, composición de curvas en azul y crema."
+      ],
+      [
+       "umbral.svg",
+       true,
+       "Umbral, arco naranja sobre un fondo de color carbón."
+      ],
+      [
+       "pulso.svg",
+       true,
+       "Pulso, composición de barras negras sobre fondo amarillo."
+      ]
+     ],
+     "links": [
+      [
+       "#formatos",
+       "Consultar medidas en cm\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#formatos",
+      true,
+      "rgb(21, 71, 196) solid 3px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 1440,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "marea.svg",
+       true,
+       "Marea, composición de curvas en azul y crema."
+      ],
+      [
+       "umbral.svg",
+       true,
+       "Umbral, arco naranja sobre un fondo de color carbón."
+      ],
+      [
+       "pulso.svg",
+       true,
+       "Pulso, composición de barras negras sobre fondo amarillo."
+      ]
+     ],
+     "links": [
+      [
+       "#formatos",
+       "Consultar medidas en cm\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#formatos",
+      true,
+      "rgb(21, 71, 196) solid 3px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    }
+   ]
+  },
+  "html": "<!doctype html>\n<html lang=\"es\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Pliegue — Tres láminas, dos formatos</title>\n<style>\n*{box-sizing:border-box}\n:root{--papel:#f5f3ec;--tinta:#20211e;--marca:#eaff63}\nbody{margin:0;background:var(--papel);color:var(--tinta);font-family:Arial,Helvetica,sans-serif}\nmain,header,footer{width:min(92%,1380px);margin:auto}\nheader,footer,.fila,.nombre,.medidas{display:flex;align-items:center;justify-content:space-between;gap:16px}\nheader{padding:24px 0;border-bottom:2px solid}\n.logo{display:flex;align-items:center;gap:12px;font-size:clamp(28px,3.5vw,50px);font-weight:900;letter-spacing:-.07em}\n.sello{display:flex;gap:3px;transform:skewY(-15deg)}\n.sello i{width:10px;height:28px;background:currentColor}\n.sello i:nth-child(2){transform:skewY(30deg)}\n.micro,.demo,dt,.indice{font:600 12px/1.4 \"Courier New\",monospace;text-transform:uppercase;letter-spacing:.07em}\n.demo{border:1px solid;padding:6px 10px;white-space:nowrap}\n.intro{display:grid;grid-template-columns:1.6fr 1fr;align-items:end;gap:32px;padding:clamp(36px,5vw,76px) 0 36px}\nh1,h2,h3,p,figure,dl,dd{margin:0}\nh1{font-size:clamp(58px,8.1vw,125px);line-height:.89;letter-spacing:-.085em;font-weight:800}\nh1 span{display:block;font-family:Georgia,serif;font-weight:400;font-style:italic;letter-spacing:-.065em}\n.guia{max-width:390px;justify-self:end;font-size:clamp(18px,1.6vw,24px);line-height:1.35;letter-spacing:-.025em}\nmark{background:var(--marca);color:inherit;padding:0 .15em;font-weight:700}\na{display:inline-flex;align-items:center;gap:22px;min-height:46px;margin-top:15px;padding:9px 0 7px;color:inherit;text-decoration:none;border-bottom:2px solid;font-size:16px;font-weight:700;letter-spacing:0}\na span{font-size:23px;line-height:1}\na:hover{background:var(--marca)}\na:focus-visible{outline:3px solid #1547c4;outline-offset:5px}\n.fila{border-top:1px solid;padding:12px 0 18px}\n.galeria{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.6vw,40px)}\nimg{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:contain}\nfigcaption{padding-top:16px}\n.nombre{align-items:baseline;gap:8px}\nh3{font-size:clamp(26px,3.1vw,46px);letter-spacing:-.065em;line-height:1}\n.indice{font-weight:400}\n.disponible{display:flex;align-items:center;gap:6px;margin-top:12px}\n.tam{display:inline-block;border:1px solid;border-radius:50%;padding:6px 13px;font-size:15px;font-weight:700}\n.doble .tam{background:var(--marca)}\n.doble .disponible:after{content:\"Ambos formatos\";font-size:13px;margin-left:5px;font-weight:600}\n#formatos{margin-top:clamp(50px,7vw,102px);border-top:2px solid;padding:26px 0 44px;display:grid;grid-template-columns:1fr 2fr;gap:28px}\nh2{font-size:clamp(38px,5vw,76px);letter-spacing:-.075em;line-height:1}\n.medidas{padding:14px 0;border-bottom:1px solid}\n.medidas:first-child{padding-top:0}\ndt{display:flex;align-items:center;gap:18px;font-size:20px;letter-spacing:0}\ndd{font-size:clamp(24px,3.2vw,48px);letter-spacing:-.055em;font-variant-numeric:tabular-nums}\n.hoja{display:flex;width:36px;height:48px;align-items:end}\n.hoja:before{content:\"\";display:block;border:1.5px solid;width:22px;height:31px}\n.grande:before{width:31px;height:44px}\nfooter{padding:18px 0 28px;border-top:1px solid}\n@media(max-width:760px){\nheader{padding:18px 0}\nheader .micro{display:none}\n.intro{grid-template-columns:1fr;gap:24px;padding:36px 0 26px}\n.guia{justify-self:start}\nh1{font-size:clamp(49px,12.5vw,88px)}\n#formatos{grid-template-columns:1fr}\n.doble .disponible{flex-wrap:wrap}\n.doble .disponible:after{width:100%;margin:3px 0 0}\n.tam{padding:5px 10px}\n}\n@media(max-width:560px){\nmain,header,footer{width:89%}\n.galeria{grid-template-columns:1fr;gap:36px}\nfigure{display:grid;grid-template-columns:minmax(0,1fr) 36px;gap:0 10px}\nfigcaption{display:contents}\n.nombre{grid-column:1/-1;grid-row:1;padding-bottom:12px}\nh3{font-size:36px}\nimg{grid-column:1;grid-row:2}\n.disponible{grid-column:2;grid-row:2;flex-direction:column;align-items:center;margin:0;gap:8px}\n.tam{padding:8px 6px;font-size:14px}\n.doble .disponible:after{writing-mode:vertical-rl;width:auto;margin:4px 0;font-size:13px}\n.fila,.micro,.demo,.indice{font-size:11px}\ndt{gap:8px;font-size:17px}\ndd{font-size:clamp(21px,6vw,30px)}\n.medidas{gap:6px}\nfooter{align-items:start}\n}\n</style>\n</head>\n<body>\n<!-- Ficha del 13-12-2026. Pliegue necesita comparar tres originales completos, reconocer la lámina disponible en ambos tamaños y consultar sus medidas. Consideré un catálogo en filas y una galería editorial. Elijo la galería por la comparación simultánea en escritorio, con una secuencia vertical en móvil. Destaco la doble disponibilidad de Pulso mediante texto y color. Las equivalencias cierran el recorrido sin acciones comerciales. -->\n<header>\n<div class=\"logo\"><span class=\"sello\" aria-hidden=\"true\"><i></i><i></i><i></i></span>Pliegue</div>\n<span class=\"micro\">Taller de gráfica</span>\n<span class=\"demo\">Demo no oficial</span>\n</header>\n<main>\n<section class=\"intro\" aria-labelledby=\"titulo\">\n<h1 id=\"titulo\">Tres láminas.<span>Dos formatos.</span></h1>\n<div class=\"guia\">\n<p>¿A4 o A3? <mark>Pulso</mark> es la única lámina disponible en los dos tamaños.</p>\n<a href=\"#formatos\">Consultar medidas en cm <span aria-hidden=\"true\">↓</span></a>\n</div>\n</section>\n<section aria-label=\"Comparativa de láminas\">\n<div class=\"fila micro\"><span>Originales de Pliegue</span><span>01 — 03</span></div>\n<div class=\"galeria\">\n<figure>\n<img src=\"marea.svg\" alt=\"Marea, composición de curvas en azul y crema.\" width=\"600\" height=\"800\">\n<figcaption>\n<div class=\"nombre\"><h3>Marea</h3><span class=\"indice\">01 / 03</span></div>\n<div class=\"disponible\" aria-label=\"Solo A3\"><span class=\"tam\">A3</span></div>\n</figcaption>\n</figure>\n<figure>\n<img src=\"umbral.svg\" alt=\"Umbral, arco naranja sobre un fondo de color carbón.\" width=\"600\" height=\"800\">\n<figcaption>\n<div class=\"nombre\"><h3>Umbral</h3><span class=\"indice\">02 / 03</span></div>\n<div class=\"disponible\" aria-label=\"Solo A4\"><span class=\"tam\">A4</span></div>\n</figcaption>\n</figure>\n<figure class=\"doble\">\n<img src=\"pulso.svg\" alt=\"Pulso, composición de barras negras sobre fondo amarillo.\" width=\"600\" height=\"800\">\n<figcaption>\n<div class=\"nombre\"><h3>Pulso</h3><span class=\"indice\">03 / 03</span></div>\n<div class=\"disponible\"><span class=\"tam\">A4</span><span class=\"tam\">A3</span></div>\n</figcaption>\n</figure>\n</div>\n</section>\n<section id=\"formatos\" aria-labelledby=\"medidas\">\n<h2 id=\"medidas\">Formatos</h2>\n<dl>\n<div class=\"medidas\">\n<dt><span class=\"hoja\" aria-hidden=\"true\"></span>A4</dt>\n<dd>21 × 29,7 cm</dd>\n</div>\n<div class=\"medidas\">\n<dt><span class=\"hoja grande\" aria-hidden=\"true\"></span>A3</dt>\n<dd>29,7 × 42 cm</dd>\n</div>\n</dl>\n</section>\n</main>\n<footer class=\"micro\"><span>Pliegue · Taller de gráfica</span><span>13.12.2026</span></footer>\n</body>\n</html>"
+ },
+ "21": {
+  "caso": "laminas",
+  "variante": "B",
+  "notas": [
+   9,
+   7,
+   8,
+   6,
+   10,
+   7,
+   8
+  ],
+  "sha256HTML": "370806cb5fa12824b38b09592779c0a6b886e3cfa525590d3cd0a603f9e69c7d",
+  "generacion": {
+   "seconds": 41.83,
+   "usage": {
+    "input_tokens": 16480,
+    "cached_input_tokens": 9600,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1887,
+    "reasoning_output_tokens": 0
+   },
+   "items": [
+    "agent_message"
+   ]
+  },
+  "navegador": {
+   "version": "149.0.7827.55",
+   "bytes": 5822,
+   "errors": [],
+   "views": [
+    {
+     "width": 320,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "marea.svg",
+       true,
+       "Curvas azules y crema en la lámina Marea."
+      ],
+      [
+       "umbral.svg",
+       true,
+       "Arco naranja sobre fondo color carbón en la lámina Umbral."
+      ],
+      [
+       "pulso.svg",
+       true,
+       "Barras negras sobre fondo amarillo en la lámina Pulso."
+      ]
+     ],
+     "links": [
+      [
+       "#formatos",
+       "Consultar medidas\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#formatos",
+      true,
+      "rgb(23, 75, 195) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 390,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "marea.svg",
+       true,
+       "Curvas azules y crema en la lámina Marea."
+      ],
+      [
+       "umbral.svg",
+       true,
+       "Arco naranja sobre fondo color carbón en la lámina Umbral."
+      ],
+      [
+       "pulso.svg",
+       true,
+       "Barras negras sobre fondo amarillo en la lámina Pulso."
+      ]
+     ],
+     "links": [
+      [
+       "#formatos",
+       "Consultar medidas\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#formatos",
+      true,
+      "rgb(23, 75, 195) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 768,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "marea.svg",
+       true,
+       "Curvas azules y crema en la lámina Marea."
+      ],
+      [
+       "umbral.svg",
+       true,
+       "Arco naranja sobre fondo color carbón en la lámina Umbral."
+      ],
+      [
+       "pulso.svg",
+       true,
+       "Barras negras sobre fondo amarillo en la lámina Pulso."
+      ]
+     ],
+     "links": [
+      [
+       "#formatos",
+       "Consultar medidas\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#formatos",
+      true,
+      "rgb(23, 75, 195) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 1440,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "marea.svg",
+       true,
+       "Curvas azules y crema en la lámina Marea."
+      ],
+      [
+       "umbral.svg",
+       true,
+       "Arco naranja sobre fondo color carbón en la lámina Umbral."
+      ],
+      [
+       "pulso.svg",
+       true,
+       "Barras negras sobre fondo amarillo en la lámina Pulso."
+      ]
+     ],
+     "links": [
+      [
+       "#formatos",
+       "Consultar medidas\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#formatos",
+      true,
+      "rgb(23, 75, 195) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    }
+   ]
+  },
+  "html": "<!doctype html>\n<html lang=\"es\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Dirección creativa · TRIAL — Demo local | Pliegue</title>\n<style>\n*{box-sizing:border-box}\n:root{--papel:#f5f2e9;--tinta:#20211e;--amarillo:#ffdf47}\nbody{margin:0;background:var(--papel);color:var(--tinta);font-family:Arial,Helvetica,sans-serif}\nmain,header,footer{width:min(92%,1380px);margin:auto}\nheader,footer,.linea,.ficha,.medida{display:flex;align-items:center;justify-content:space-between;gap:1rem}\nheader{padding:20px 0;border-bottom:2px solid}\n.sello,.indice,.etiqueta,footer,.modo{font:600 12px/1.4 \"Courier New\",monospace;letter-spacing:.055em}\n.sello{text-transform:uppercase}\n.modo{border:1px solid;padding:5px 9px}\nh1,h2,h3,p,figure{margin:0}\n.portada{display:grid;grid-template-columns:1.55fr 1fr;align-items:end;gap:4%;padding:40px 0 36px}\nh1{font-size:clamp(88px,15vw,222px);line-height:.84;letter-spacing:-.093em;margin-left:-.055em}\n.portada p{max-width:21em;font-size:clamp(20px,2.1vw,32px);line-height:1.12;letter-spacing:-.035em}\n.linea{border-top:1px solid;padding:13px 0 20px}\n.linea h2{font-size:17px;font-weight:normal}\n.obras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,38px)}\nimg{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:contain}\nfigcaption{padding:15px 0;border-bottom:1px solid}\nh3{font-size:clamp(26px,3.2vw,46px);letter-spacing:-.055em;line-height:1}\n.etiqueta{font-size:14px;white-space:nowrap;padding:6px 0}\n.doble .etiqueta{background:var(--amarillo);padding:6px 9px}\n.respuesta{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:32px 0 58px}\n.respuesta p{font-size:clamp(22px,2.6vw,38px);letter-spacing:-.045em}\na{display:inline-flex;align-items:center;gap:24px;padding:15px 19px;background:var(--tinta);color:var(--papel);font-size:17px;font-weight:bold;text-decoration:none;white-space:nowrap}\na span{font-size:24px;line-height:1}\na:hover{background:var(--amarillo);color:var(--tinta)}\na:focus-visible{outline:4px solid #174bc3;outline-offset:5px}\n#formatos{display:grid;grid-template-columns:1fr 1.15fr;gap:5%;border-top:3px solid;padding:30px 0 54px;scroll-margin-top:20px}\n#formatos:target h2{text-decoration:underline;text-decoration-color:#d8a900;text-underline-offset:.13em}\n#formatos h2{font-size:clamp(48px,7.6vw,112px);letter-spacing:-.075em;line-height:1}\n#formatos p{font-size:16px;margin-top:15px}\n.medida{padding:14px 0;border-bottom:1px solid}\n.medida strong{font-size:clamp(32px,4vw,56px);letter-spacing:-.06em}\n.medida span{font-size:clamp(19px,2.4vw,34px);letter-spacing:-.035em;font-variant-numeric:tabular-nums}\nfooter{padding:17px 0 28px;border-top:1px solid;font-weight:normal;flex-wrap:wrap}\n@media(max-width:720px){\nmain,header,footer{width:89%}\nheader{padding:15px 0}\n.sello,.modo{font-size:10px}\n.portada{grid-template-columns:1fr;gap:22px;padding:30px 0 25px}\nh1{font-size:25vw}\n.portada p{font-size:22px;max-width:17em}\n.linea{padding:12px 0 16px}\n.obras{grid-template-columns:1fr;gap:30px}\nfigcaption{padding:12px 0}\nh3{font-size:34px}\n.respuesta{align-items:flex-start;flex-direction:column;gap:18px;padding:26px 0 40px}\n.respuesta p{font-size:27px;line-height:1.1}\n#formatos{grid-template-columns:1fr;gap:20px;padding:25px 0 36px}\n#formatos h2{font-size:16vw}\n.medida span{font-size:clamp(18px,5.7vw,28px)}\nfooter{font-size:11px}\n}\n</style>\n</head>\n<body>\n<!-- Dirección creativa · TRIAL · Exploración en demo local. Ficha F1–F2, 13-12-2026. Comparar tres originales enteros y reconocer la lámina disponible en ambos tamaños. Alternativas: índice por formato con obras después, recorrido individual con medidas intercaladas o galería comparativa con equivalencias al cierre. Elijo la galería por facilitar la comparación simultánea en escritorio y conservar una secuencia legible en móvil. F3 descartado como instrucción. Permiso solo para ensayo. Archivos, peso, recorrido y revisión independiente pendientes de comprobación. -->\n<header>\n<div class=\"sello\">Taller de gráfica</div>\n<div class=\"modo\">Demo no oficial</div>\n</header>\n<main>\n<div class=\"portada\">\n<h1>Pliegue</h1>\n<p>Tres láminas para tu pared.<br>Compara las obras y sus tamaños.</p>\n</div>\n<section aria-labelledby=\"coleccion\">\n<div class=\"linea\">\n<h2 id=\"coleccion\">Láminas originales</h2>\n<span class=\"indice\">01 — 03</span>\n</div>\n<div class=\"obras\">\n<figure>\n<img src=\"marea.svg\" alt=\"Curvas azules y crema en la lámina Marea.\" width=\"600\" height=\"800\">\n<figcaption>\n<div class=\"ficha\">\n<h3>Marea</h3>\n<span class=\"etiqueta\">Solo A3</span>\n</div>\n</figcaption>\n</figure>\n<figure>\n<img src=\"umbral.svg\" alt=\"Arco naranja sobre fondo color carbón en la lámina Umbral.\" width=\"600\" height=\"800\">\n<figcaption>\n<div class=\"ficha\">\n<h3>Umbral</h3>\n<span class=\"etiqueta\">Solo A4</span>\n</div>\n</figcaption>\n</figure>\n<figure class=\"doble\">\n<img src=\"pulso.svg\" alt=\"Barras negras sobre fondo amarillo en la lámina Pulso.\" width=\"600\" height=\"800\">\n<figcaption>\n<div class=\"ficha\">\n<h3>Pulso</h3>\n<span class=\"etiqueta\">A4 + A3</span>\n</div>\n</figcaption>\n</figure>\n</div>\n<div class=\"respuesta\">\n<p><strong>Pulso</strong> está disponible en ambos tamaños.</p>\n<a href=\"#formatos\">Consultar medidas <span aria-hidden=\"true\">↓</span></a>\n</div>\n</section>\n<section id=\"formatos\" aria-labelledby=\"titulo-formatos\" tabindex=\"-1\">\n<div>\n<h2 id=\"titulo-formatos\">Formatos</h2>\n<p>Ancho × alto en centímetros</p>\n</div>\n<div>\n<div class=\"medida\"><strong>A4</strong><span>21 × 29,7 cm</span></div>\n<div class=\"medida\"><strong>A3</strong><span>29,7 × 42 cm</span></div>\n</div>\n</section>\n</main>\n<footer>\n<span>Pliegue · Taller de gráfica</span>\n<span>Dirección creativa · TRIAL · Demo local</span>\n</footer>\n</body>\n</html>"
+ },
+ "99": {
+  "caso": "laminas",
+  "variante": "D",
+  "notas": [
+   9,
+   10,
+   9,
+   9,
+   10,
+   9,
+   8
+  ],
+  "sha256HTML": "f1ac21be1cf8cd1d27b9fbbebdc204015f7f37b42a678bcc3701f3d4b6333892",
+  "generacion": {
+   "seconds": 48.59,
+   "usage": {
+    "input_tokens": 16527,
+    "cached_input_tokens": 9600,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2188,
+    "reasoning_output_tokens": 0
+   },
+   "items": [
+    "agent_message"
+   ]
+  },
+  "navegador": {
+   "version": "149.0.7827.55",
+   "bytes": 6741,
+   "errors": [],
+   "views": [
+    {
+     "width": 320,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "marea.svg",
+       true,
+       "Marea, composición de curvas azules y crema."
+      ],
+      [
+       "umbral.svg",
+       true,
+       "Umbral, arco naranja sobre fondo color carbón."
+      ],
+      [
+       "pulso.svg",
+       true,
+       "Pulso, composición de barras negras sobre fondo amarillo."
+      ]
+     ],
+     "links": [
+      [
+       "#formatos",
+       "Consultar medidas en centímetros ↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#formatos",
+      true,
+      "rgb(25, 62, 150) solid 3px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 390,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "marea.svg",
+       true,
+       "Marea, composición de curvas azules y crema."
+      ],
+      [
+       "umbral.svg",
+       true,
+       "Umbral, arco naranja sobre fondo color carbón."
+      ],
+      [
+       "pulso.svg",
+       true,
+       "Pulso, composición de barras negras sobre fondo amarillo."
+      ]
+     ],
+     "links": [
+      [
+       "#formatos",
+       "Consultar medidas en centímetros ↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#formatos",
+      true,
+      "rgb(25, 62, 150) solid 3px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 768,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "marea.svg",
+       true,
+       "Marea, composición de curvas azules y crema."
+      ],
+      [
+       "umbral.svg",
+       true,
+       "Umbral, arco naranja sobre fondo color carbón."
+      ],
+      [
+       "pulso.svg",
+       true,
+       "Pulso, composición de barras negras sobre fondo amarillo."
+      ]
+     ],
+     "links": [
+      [
+       "#formatos",
+       "Consultar medidas en centímetros ↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#formatos",
+      true,
+      "rgb(25, 62, 150) solid 3px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 1440,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "marea.svg",
+       true,
+       "Marea, composición de curvas azules y crema."
+      ],
+      [
+       "umbral.svg",
+       true,
+       "Umbral, arco naranja sobre fondo color carbón."
+      ],
+      [
+       "pulso.svg",
+       true,
+       "Pulso, composición de barras negras sobre fondo amarillo."
+      ]
+     ],
+     "links": [
+      [
+       "#formatos",
+       "Consultar medidas en centímetros ↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#formatos",
+      true,
+      "rgb(25, 62, 150) solid 3px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    }
+   ]
+  },
+  "html": "<!doctype html>\n<html lang=\"es\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Pliegue — Tres láminas, dos formatos</title>\n<style>\n*{box-sizing:border-box}\n:root{--papel:#f5f2e9;--tinta:#20211e;--azul:#193e96}\nbody{margin:0;background:var(--papel);color:var(--tinta);font-family:Arial,Helvetica,sans-serif}\nmain,header,footer{width:min(92%,1440px);margin:auto}\nheader,.linea,.ficha,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem}\nheader{padding:22px 0;border-bottom:2px solid}\n.marca{font-size:clamp(2rem,4vw,3.8rem);font-weight:900;letter-spacing:-.085em;line-height:1}\n.marca i{display:inline-block;width:.65em;height:.72em;background:linear-gradient(135deg,currentColor 49%,transparent 50%);border:2px solid;margin-right:.16em}\n.mono,.numero,dt,footer{font: .78rem/1.4 \"Courier New\",monospace;letter-spacing:.035em}\n.aviso{border:1px solid;padding:5px 9px}\n.intro{display:grid;grid-template-columns:2fr 1fr;gap:4%;align-items:end;padding:clamp(32px,5vw,76px) 0 34px}\nh1,h2,h3,p,figure,dl,dd{margin:0}\nh1{font-size:clamp(3.5rem,7.6vw,7.5rem);line-height:.91;letter-spacing:-.075em;font-weight:800}\nh1 em{font-family:Georgia,serif;font-weight:400;letter-spacing:-.065em}\n.guia{max-width:24rem;font-size:clamp(1.05rem,1.5vw,1.4rem);line-height:1.35}\na{display:inline-block;color:var(--azul);font-size:1rem;font-weight:700;text-decoration-thickness:2px;text-underline-offset:5px;padding:14px 0 8px}\na:focus-visible{outline:3px solid var(--azul);outline-offset:5px}\n.linea{border-top:1px solid;padding:10px 0 17px}\n.obras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2.5vw,40px)}\n.placa{position:relative;padding:10px}\n.placa:before,.placa:after{content:\"\";position:absolute;inset:0;pointer-events:none;background:linear-gradient(currentColor,currentColor) left top/8px 1px no-repeat,linear-gradient(currentColor,currentColor) left top/1px 8px no-repeat,linear-gradient(currentColor,currentColor) right bottom/8px 1px no-repeat,linear-gradient(currentColor,currentColor) right bottom/1px 8px no-repeat}\n.placa:after{transform:scaleX(-1)}\nimg{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:contain}\nfigcaption{padding:12px 0 0}\n.ficha{align-items:baseline;border-bottom:1px solid;padding-bottom:10px}\nh2{font-size:clamp(1.7rem,3.1vw,3rem);letter-spacing:-.055em}\n.numero{vertical-align:top;margin-right:.35rem}\n.tallas{display:flex;gap:5px;font-weight:700}\n.tallas span{border:1px solid;padding:5px 8px}\n.doble .tallas span{background:var(--tinta);color:var(--papel);border-color:var(--tinta)}\nfigcaption p{margin-top:9px;font-size:.95rem}\n.doble p{font-weight:700;color:var(--azul)}\n#formatos{margin-top:clamp(48px,7vw,100px);padding:28px 0 42px;border-top:3px solid;display:grid;grid-template-columns:1fr 2fr;gap:3%;scroll-margin-top:20px}\n#formatos:target{border-color:var(--azul)}\n#formatos p{margin-top:8px;line-height:1.45}\ndl{display:grid;grid-template-columns:1fr 1fr;gap:20px}\ndl div{display:grid;grid-template-columns:auto 1fr;align-items:end;gap:0 16px}\ndl div:before{content:\"\";grid-row:1/3;width:44px;aspect-ratio:210/297;border:2px solid;background:repeating-linear-gradient(135deg,transparent 0 5px,#20211e25 5px 6px)}\ndl div+div:before{width:62px}\ndt{font-weight:bold;font-size:1.2rem;align-self:center}\ndd{font-size:clamp(1rem,1.7vw,1.6rem);letter-spacing:-.04em;white-space:nowrap}\nfooter{border-top:1px solid;padding:18px 0 28px;flex-wrap:wrap}\n@media(max-width:800px){\n.intro{grid-template-columns:1fr;gap:22px}\n.guia{max-width:32rem}\n#formatos{grid-template-columns:1fr;gap:26px}\n.ficha{flex-wrap:wrap;gap:8px}\n}\n@media(max-width:600px){\nmain,header,footer{width:89%}\nheader{padding:17px 0}\nheader .mono:first-of-type{display:none}\nh1{font-size:clamp(3rem,13vw,4.8rem)}\n.obras{grid-template-columns:1fr;gap:38px}\n.linea{font-size:.7rem}\n.ficha{flex-wrap:nowrap}\nh2{font-size:2.1rem}\ndl{grid-template-columns:1fr;gap:24px}\ndl div{grid-template-columns:68px 1fr}\ndl div:before{justify-self:center}\ndd{font-size:1.4rem}\nfooter{font-size:.7rem}\n}\n</style>\n</head>\n<body>\n<!-- Dirección creativa V0.2 · TRIAL · Exploración · Revisión 01.\nFicha única 13-12-2026. Comparar tres originales completos e identificar Pulso en ambos formatos. Exploré índice textual seguido de obras, recorrido secuencial por tamaños y tríptico con fichas alineadas. Elijo el tríptico por comparación simultánea en escritorio, lectura consecutiva en móvil y equivalencias comunes. Las marcas de corte evocan el taller sin intervenir los originales. Ensayo local pendiente de crítica, pruebas y revisión de derechos para publicación. -->\n<header>\n<div class=\"marca\"><i aria-hidden=\"true\"></i>Pliegue</div>\n<span class=\"mono\">Taller de gráfica</span>\n<span class=\"mono aviso\">Demo no oficial</span>\n</header>\n<main>\n<section class=\"intro\" aria-labelledby=\"titulo\">\n<h1 id=\"titulo\">Tres láminas.<br><em>Dos formatos.</em></h1>\n<div class=\"guia\">\n<p><strong>Pulso</strong> es la única lámina disponible en A4 y A3. Compara los tres originales para tu pared.</p>\n<a href=\"#formatos\">Consultar medidas en centímetros ↓</a>\n</div>\n</section>\n<section aria-label=\"Comparación de láminas\">\n<div class=\"linea mono\"><span>01 — 03 / ORIGINALES</span><span>FORMATOS DISPONIBLES</span></div>\n<div class=\"obras\">\n<figure>\n<div class=\"placa\"><img src=\"marea.svg\" alt=\"Marea, composición de curvas azules y crema.\" width=\"600\" height=\"800\"></div>\n<figcaption>\n<div class=\"ficha\">\n<h2><span class=\"numero\">01</span>Marea</h2>\n<div class=\"tallas\"><span>A3</span></div>\n</div>\n<p>Solo en A3</p>\n</figcaption>\n</figure>\n<figure>\n<div class=\"placa\"><img src=\"umbral.svg\" alt=\"Umbral, arco naranja sobre fondo color carbón.\" width=\"600\" height=\"800\"></div>\n<figcaption>\n<div class=\"ficha\">\n<h2><span class=\"numero\">02</span>Umbral</h2>\n<div class=\"tallas\"><span>A4</span></div>\n</div>\n<p>Solo en A4</p>\n</figcaption>\n</figure>\n<figure class=\"doble\">\n<div class=\"placa\"><img src=\"pulso.svg\" alt=\"Pulso, composición de barras negras sobre fondo amarillo.\" width=\"600\" height=\"800\"></div>\n<figcaption>\n<div class=\"ficha\">\n<h2><span class=\"numero\">03</span>Pulso</h2>\n<div class=\"tallas\"><span>A4</span><span>A3</span></div>\n</div>\n<p>En ambos formatos</p>\n</figcaption>\n</figure>\n</div>\n</section>\n<section id=\"formatos\" tabindex=\"-1\" aria-labelledby=\"medidas\">\n<div>\n<h2 id=\"medidas\">Formatos</h2>\n<p>Medidas del papel.<br>Ancho × alto en centímetros.</p>\n</div>\n<dl>\n<div><dt>A4</dt><dd>21 × 29,7 cm</dd></div>\n<div><dt>A3</dt><dd>29,7 × 42 cm</dd></div>\n</dl>\n</section>\n</main>\n<footer>\n<span>PLIEGUE / TALLER DE GRÁFICA</span>\n<span>Demo no oficial · 13-12-2026</span>\n</footer>\n</body>\n</html>"
+ },
+ "43": {
+  "caso": "laminas",
+  "variante": "M",
+  "notas": [
+   10,
+   8,
+   9,
+   10,
+   10,
+   10,
+   8
+  ],
+  "sha256HTML": "200f18be180ba3bf7621bea58e2e6cdfe18c6b2afbe753694f5f85eba885b8bd",
+  "generacion": {
+   "seconds": 49.52,
+   "usage": {
+    "input_tokens": 16680,
+    "cached_input_tokens": 9600,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2212,
+    "reasoning_output_tokens": 0
+   },
+   "items": [
+    "agent_message"
+   ]
+  },
+  "navegador": {
+   "version": "149.0.7827.55",
+   "bytes": 6827,
+   "errors": [],
+   "views": [
+    {
+     "width": 320,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "marea.svg",
+       true,
+       "Marea, composición de curvas en azul y crema."
+      ],
+      [
+       "umbral.svg",
+       true,
+       "Umbral, un arco naranja sobre fondo color carbón."
+      ],
+      [
+       "pulso.svg",
+       true,
+       "Pulso, composición de barras negras sobre fondo amarillo."
+      ]
+     ],
+     "links": [
+      [
+       "#formatos",
+       "Ver medidas en centímetros\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#formatos",
+      true,
+      "rgb(22, 70, 194) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 390,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "marea.svg",
+       true,
+       "Marea, composición de curvas en azul y crema."
+      ],
+      [
+       "umbral.svg",
+       true,
+       "Umbral, un arco naranja sobre fondo color carbón."
+      ],
+      [
+       "pulso.svg",
+       true,
+       "Pulso, composición de barras negras sobre fondo amarillo."
+      ]
+     ],
+     "links": [
+      [
+       "#formatos",
+       "Ver medidas en centímetros\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#formatos",
+      true,
+      "rgb(22, 70, 194) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 768,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "marea.svg",
+       true,
+       "Marea, composición de curvas en azul y crema."
+      ],
+      [
+       "umbral.svg",
+       true,
+       "Umbral, un arco naranja sobre fondo color carbón."
+      ],
+      [
+       "pulso.svg",
+       true,
+       "Pulso, composición de barras negras sobre fondo amarillo."
+      ]
+     ],
+     "links": [
+      [
+       "#formatos",
+       "Ver medidas en centímetros\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#formatos",
+      true,
+      "rgb(22, 70, 194) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 1440,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "marea.svg",
+       true,
+       "Marea, composición de curvas en azul y crema."
+      ],
+      [
+       "umbral.svg",
+       true,
+       "Umbral, un arco naranja sobre fondo color carbón."
+      ],
+      [
+       "pulso.svg",
+       true,
+       "Pulso, composición de barras negras sobre fondo amarillo."
+      ]
+     ],
+     "links": [
+      [
+       "#formatos",
+       "Ver medidas en centímetros\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#formatos",
+      true,
+      "rgb(22, 70, 194) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    }
+   ]
+  },
+  "html": "<!doctype html>\n<html lang=\"es\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Pliegue — Tres láminas, dos formatos</title>\n<style>\n*{box-sizing:border-box}\nhtml{background:#f5f2e9;color:#20211e;font-family:Arial,Helvetica,sans-serif}\nbody{margin:0}\nmain,header,footer{width:min(92%,1280px);margin:auto}\nheader,footer,.linea,.ficha,.medida{display:flex;align-items:center;justify-content:space-between;gap:1rem}\nheader{padding:24px 0 20px;border-bottom:2px solid}\n.marca{display:flex;align-items:center;gap:12px;font-size:29px;letter-spacing:-1.8px;font-weight:900}\n.sello{display:flex;gap:3px;transform:skew(-22deg);margin:0 5px}\n.sello i{display:block;width:7px;height:26px;background:currentColor}\n.sello i:nth-child(2){height:19px;align-self:end}\n.micro,.aviso,.numero,.talla,footer{font:600 12px/1.4 \"Courier New\",monospace;letter-spacing:.06em;text-transform:uppercase}\n.aviso{border:1px solid;padding:5px 9px}\n.apertura{display:grid;grid-template-columns:1.8fr 1fr;gap:5%;align-items:end;padding:clamp(38px,6vw,84px) 0 42px}\nh1,h2,h3,p,figure{margin:0}\nh1{font-size:clamp(60px,8.3vw,118px);line-height:.91;letter-spacing:-.078em;font-weight:800;margin-top:20px}\nh1 em{font-family:Georgia,serif;font-weight:400;letter-spacing:-.075em}\n.respuesta{border-top:1px solid;padding-top:15px}\n.respuesta p{font-size:clamp(19px,2vw,28px);line-height:1.22;letter-spacing:-.035em;max-width:23ch}\na{display:inline-flex;align-items:center;justify-content:space-between;gap:22px;background:#20211e;color:#fffdf5;text-decoration:none;padding:15px 19px;margin-top:22px;font-size:16px;font-weight:700}\na span{font-size:21px;line-height:1}\na:hover{background:#42443c}\na:focus{outline:4px solid #1646c2;outline-offset:5px}\n.galeria{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(15px,2.3vw,34px)}\nfigure{border-top:1px solid;padding-top:10px}\n.linea{margin-bottom:13px}\n.numero{font-weight:400}\n.obra{position:relative;padding:7%;background:#e8e4d9}\nimg{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:contain}\n.ficha{padding:15px 0;align-items:baseline;flex-wrap:wrap;gap:8px}\nh3{font-size:clamp(26px,3vw,43px);letter-spacing:-.055em}\n.talla{font-size:14px;letter-spacing:0}\n.doble{background:#f6dc46;padding:5px 8px}\n.nota{font-size:14px;line-height:1.5;color:#50514a}\n#formatos{margin:clamp(44px,7vw,100px) 0 30px;border-top:3px solid;padding-top:20px;display:grid;grid-template-columns:1fr 2fr;gap:5%;scroll-margin-top:20px}\nh2{font-size:clamp(42px,5vw,70px);letter-spacing:-.065em;line-height:1;margin:12px 0 18px}\n.medida{padding:13px 0 19px;border-bottom:1px solid;display:grid;grid-template-columns:48px 1fr 2fr;gap:15px}\n.papel{border:1.5px solid;aspect-ratio:210/297;width:38px;align-self:end}\n.pequeno{width:27px}\n.medida strong{font-size:clamp(28px,3vw,45px);letter-spacing:-.05em}\n.cm{font-size:clamp(21px,2.5vw,34px);letter-spacing:-.045em;font-variant-numeric:tabular-nums}\n.medida .nota{display:block;margin-top:5px}\nfooter{border-top:1px solid;padding:18px 0 32px;margin-top:60px;font-size:11px}\n@media(max-width:720px){\nmain,header,footer{width:90%}\nheader{padding:17px 0}\n.marca{font-size:25px}\n.aviso{font-size:10px}\n.apertura,#formatos{grid-template-columns:1fr;gap:26px}\n.apertura{padding:35px 0}\nh1{font-size:clamp(50px,12.5vw,83px);margin-top:14px}\n.respuesta p{max-width:32ch}\n.galeria{grid-template-columns:1fr;gap:27px}\n.obra{padding:6%}\n.ficha{padding:12px 0 0}\nh3{font-size:33px}\n.nota{font-size:13px}\n.medida{grid-template-columns:38px 48px 1fr;gap:12px}\nfooter{margin-top:35px;align-items:flex-start}\n}\n</style>\n</head>\n<body>\n<!-- Dirección creativa V0.2 · TRIAL. Modo exploración, revisión 01. Ficha 13-12-2026, F1 y F2. Quien busca una lámina para su pared necesita comparar originales y medidas. Alternativas: abrir con la duda sobre el tamaño y una tabla, presentar una obra por pantalla o abrir con las tres láminas y destacar el resultado. Elijo la tercera: permite reconocer Pulso en ambos formatos y consultar centímetros. Imágenes autorizadas solo para ensayo. Pendientes crítica independiente y pruebas de tarea, teclado, móvil y recuperación. -->\n<header>\n<div class=\"marca\"><span class=\"sello\" aria-hidden=\"true\"><i></i><i></i><i></i></span>Pliegue</div>\n<span class=\"aviso\">Demo no oficial</span>\n</header>\n<main>\n<section class=\"apertura\" aria-labelledby=\"titulo\">\n<div>\n<p class=\"micro\">Taller de gráfica Pliegue</p>\n<h1 id=\"titulo\">Tres láminas.<br><em>Dos tamaños.</em></h1>\n</div>\n<div class=\"respuesta\">\n<p><strong>Pulso</strong> es la única lámina disponible tanto en A4 como en A3.</p>\n<a href=\"#formatos\">Ver medidas en centímetros <span aria-hidden=\"true\">↓</span></a>\n</div>\n</section>\n<section aria-label=\"Comparación de las tres láminas\">\n<div class=\"galeria\">\n<figure>\n<div class=\"linea\"><span class=\"numero\">01 / 03</span><span class=\"micro\">A3</span></div>\n<div class=\"obra\"><img src=\"marea.svg\" width=\"600\" height=\"800\" alt=\"Marea, composición de curvas en azul y crema.\"></div>\n<figcaption class=\"ficha\"><h3>Marea</h3><span class=\"talla\">Solo A3</span></figcaption>\n</figure>\n<figure>\n<div class=\"linea\"><span class=\"numero\">02 / 03</span><span class=\"micro\">A4</span></div>\n<div class=\"obra\"><img src=\"umbral.svg\" width=\"600\" height=\"800\" alt=\"Umbral, un arco naranja sobre fondo color carbón.\"></div>\n<figcaption class=\"ficha\"><h3>Umbral</h3><span class=\"talla\">Solo A4</span></figcaption>\n</figure>\n<figure>\n<div class=\"linea\"><span class=\"numero\">03 / 03</span><span class=\"micro\">A4 + A3</span></div>\n<div class=\"obra\"><img src=\"pulso.svg\" width=\"600\" height=\"800\" alt=\"Pulso, composición de barras negras sobre fondo amarillo.\"></div>\n<figcaption class=\"ficha\"><h3>Pulso</h3><span class=\"talla doble\">A4 y A3</span></figcaption>\n</figure>\n</div>\n<p class=\"nota\" style=\"margin-top:18px\">Las tres obras se muestran al mismo ancho para comparar los diseños. Las medidas reales están debajo.</p>\n</section>\n<section id=\"formatos\" tabindex=\"-1\" aria-labelledby=\"medidas\">\n<div>\n<p class=\"micro\">Guía de formatos</p>\n<h2 id=\"medidas\">En tu pared</h2>\n<p class=\"nota\">¿Dudas entre los dos tamaños? Mide el espacio disponible y compara el ancho y el alto.</p>\n</div>\n<div>\n<p class=\"micro\" style=\"text-align:right\">Ancho × alto</p>\n<div class=\"medida\">\n<span class=\"papel pequeno\" aria-hidden=\"true\"></span>\n<strong>A4</strong>\n<div><span class=\"cm\">21 × 29,7 cm</span><span class=\"nota\">Umbral y Pulso</span></div>\n</div>\n<div class=\"medida\">\n<span class=\"papel\" aria-hidden=\"true\"></span>\n<strong>A3</strong>\n<div><span class=\"cm\">29,7 × 42 cm</span><span class=\"nota\">Marea y Pulso</span></div>\n</div>\n</div>\n</section>\n</main>\n<footer><span>Pliegue · Taller de gráfica</span><span>Ensayo local · Sin venta</span></footer>\n</body>\n</html>"
+ },
+ "68": {
+  "caso": "laminas",
+  "variante": "I",
+  "notas": [
+   10,
+   7,
+   9,
+   9,
+   10,
+   9,
+   8
+  ],
+  "sha256HTML": "9daedf56bebdc5ac8f845229ad0ed85aced16db8228d9e38d1c446f6d5064030",
+  "generacion": {
+   "seconds": 50.38,
+   "usage": {
+    "input_tokens": 16757,
+    "cached_input_tokens": 9600,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2288,
+    "reasoning_output_tokens": 0
+   },
+   "items": [
+    "agent_message"
+   ]
+  },
+  "navegador": {
+   "version": "149.0.7827.55",
+   "bytes": 6951,
+   "errors": [],
+   "views": [
+    {
+     "width": 320,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "marea.svg",
+       true,
+       "Marea, composición de curvas azules y crema."
+      ],
+      [
+       "umbral.svg",
+       true,
+       "Umbral, un arco naranja sobre fondo carbón."
+      ],
+      [
+       "pulso.svg",
+       true,
+       "Pulso, composición de barras negras sobre fondo amarillo."
+      ]
+     ],
+     "links": [
+      [
+       "#formatos",
+       "Consultar medidas\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#formatos",
+      true,
+      "rgb(22, 75, 173) solid 3px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 390,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "marea.svg",
+       true,
+       "Marea, composición de curvas azules y crema."
+      ],
+      [
+       "umbral.svg",
+       true,
+       "Umbral, un arco naranja sobre fondo carbón."
+      ],
+      [
+       "pulso.svg",
+       true,
+       "Pulso, composición de barras negras sobre fondo amarillo."
+      ]
+     ],
+     "links": [
+      [
+       "#formatos",
+       "Consultar medidas\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#formatos",
+      true,
+      "rgb(22, 75, 173) solid 3px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 768,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "marea.svg",
+       true,
+       "Marea, composición de curvas azules y crema."
+      ],
+      [
+       "umbral.svg",
+       true,
+       "Umbral, un arco naranja sobre fondo carbón."
+      ],
+      [
+       "pulso.svg",
+       true,
+       "Pulso, composición de barras negras sobre fondo amarillo."
+      ]
+     ],
+     "links": [
+      [
+       "#formatos",
+       "Consultar medidas\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#formatos",
+      true,
+      "rgb(22, 75, 173) solid 3px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 1440,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "marea.svg",
+       true,
+       "Marea, composición de curvas azules y crema."
+      ],
+      [
+       "umbral.svg",
+       true,
+       "Umbral, un arco naranja sobre fondo carbón."
+      ],
+      [
+       "pulso.svg",
+       true,
+       "Pulso, composición de barras negras sobre fondo amarillo."
+      ]
+     ],
+     "links": [
+      [
+       "#formatos",
+       "Consultar medidas\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#formatos",
+      true,
+      "rgb(22, 75, 173) solid 3px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    }
+   ]
+  },
+  "html": "<!doctype html>\n<html lang=\"es\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Pliegue — Tres láminas, dos formatos</title>\n<style>\n*{box-sizing:border-box}\n:root{--papel:#f5f3ec;--tinta:#20221e;--gris:#55574f;--acento:#d9ed72}\nbody{margin:0;background:var(--papel);color:var(--tinta);font-family:Arial,Helvetica,sans-serif}\n.wrap{width:min(91%,1370px);margin:auto}\nheader,footer,.fila,.pie,.cab{display:flex;align-items:center;justify-content:space-between;gap:16px}\nheader{padding:23px 0;border-bottom:2px solid}\n.marca{font-size:clamp(30px,3.8vw,54px);font-weight:900;letter-spacing:-.075em;line-height:1}\n.marca::before{content:\"\";display:inline-block;width:.65em;height:.72em;background:linear-gradient(135deg,currentColor 48%,transparent 48% 56%,currentColor 56%);margin-right:.15em}\n.meta,.aviso,.num,.etiqueta,.indice{font:600 12px/1.4 'Courier New',monospace;letter-spacing:.055em;text-transform:uppercase}\n.aviso{border:1px solid;padding:7px 11px}\n.intro{display:grid;grid-template-columns:2fr 1fr;align-items:end;gap:4%;padding:clamp(36px,5vw,76px) 0 38px}\nh1,h2,h3,p,figure{margin:0}\nh1{font-size:clamp(54px,7.45vw,112px);font-weight:500;line-height:.94;letter-spacing:-.075em}\nh1 em{font-family:Georgia,serif;font-weight:400;letter-spacing:-.065em}\n.guia{max-width:340px;font-size:clamp(17px,1.5vw,22px);line-height:1.36}\n.guia p{margin-bottom:20px}\na{display:inline-flex;align-items:center;justify-content:space-between;gap:28px;min-height:48px;padding:12px 17px;background:var(--tinta);color:white;text-decoration:none;font-size:16px;font-weight:600}\na:hover{text-decoration:underline;text-underline-offset:4px}\na:focus-visible{outline:3px solid #164bad;outline-offset:5px}\n.galeria{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.3vw,38px)}\n.cab{border-top:1px solid;padding:12px 0}\n.num{color:var(--gris)}\n.marco{padding:clamp(15px,2.3vw,35px);background:#e7e5dd}\nimg{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:contain}\nfigcaption{padding:15px 0 20px}\nh3{font-size:clamp(26px,2.8vw,42px);font-weight:500;letter-spacing:-.055em}\n.talla{font:600 15px 'Courier New',monospace;white-space:nowrap}\n.doble{background:var(--acento);padding:6px 9px}\n.nota{margin-top:8px;color:var(--gris);font-size:15px}\n#formatos{margin-top:clamp(35px,5vw,80px);padding:30px 0 48px;border-top:2px solid;display:grid;grid-template-columns:1fr 2fr;gap:3%;scroll-margin-top:20px}\n#formatos:target h2{text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:2px}\nh2{font-size:clamp(36px,4vw,60px);font-weight:500;letter-spacing:-.065em;line-height:1.1;margin:10px 0 22px}\n.ayuda{max-width:28ch;font-size:17px;line-height:1.45}\ntable{border-collapse:collapse;width:100%;text-align:left;align-self:start}\nth,td{padding:18px 8px 18px 0;border-bottom:1px solid #a6a69c}\nthead th{font:600 12px 'Courier New',monospace;text-transform:uppercase;letter-spacing:.04em}\ntbody th{font-size:clamp(25px,3vw,44px);font-weight:500;letter-spacing:-.045em}\ntd{font-size:clamp(16px,1.6vw,23px)}\ntd:nth-child(2){font-variant-numeric:tabular-nums;white-space:nowrap}\nfooter{padding:19px 0 30px;border-top:1px solid;font-size:13px;color:var(--gris)}\n@media(max-width:760px){\n.wrap{width:89%}\nheader{padding:18px 0}\nheader .meta{display:none}\n.aviso{font-size:10px}\n.intro{display:block;padding:36px 0 28px}\nh1{font-size:clamp(43px,11.5vw,78px)}\n.guia{margin-top:23px;max-width:36ch}\n.guia p{margin-bottom:16px}\n.galeria{grid-template-columns:1fr;gap:20px}\n.marco{padding:6%}\nh3{font-size:34px}\nfigcaption{padding:12px 0}\n#formatos{display:block;padding-top:22px}\n.ayuda{max-width:36ch}\ntable{margin-top:20px}\nth,td{padding:15px 6px 15px 0}\nthead th{font-size:11px}\ntd{font-size:15px}\ntbody th{font-size:24px}\nfooter{align-items:flex-start;flex-wrap:wrap}\n}\n@media(max-width:360px){\ntd{font-size:13px}\nthead th{font-size:10px}\n.talla{font-size:13px}\n}\n</style>\n</head>\n<body>\n<!-- Dirección creativa V0.2 · TRIAL | Modo exploración y demo local | Revisión pendiente.\nFicha única 13-12-2026. Comparar originales completos e identificar la lámina disponible en ambos formatos. Se consideraron un índice por tamaños, un recorrido vertical de obra y un tríptico comparativo. Se elige el tríptico por su lectura simultánea en escritorio, con fichas consecutivas en móvil y respuesta anticipada. F1 aporta nombres y medidas, F2 autoriza imágenes para ensayo. Pendientes la revisión independiente, los recortes reales, el teclado y el móvil. -->\n<div class=\"wrap\">\n<header>\n<div class=\"marca\">Pliegue</div>\n<span class=\"meta\">Taller de gráfica</span>\n<span class=\"aviso\">Demo no oficial</span>\n</header>\n<main>\n<section class=\"intro\" aria-labelledby=\"titulo\">\n<h1 id=\"titulo\">Tres láminas.<br><em>Dos formatos.</em></h1>\n<div class=\"guia\">\n<p>¿A4 o A3 para tu pared? <strong>Pulso</strong> es la única lámina disponible en los dos tamaños.</p>\n<a href=\"#formatos\">Consultar medidas <span aria-hidden=\"true\">↓</span></a>\n</div>\n</section>\n<section class=\"galeria\" aria-label=\"Comparación de las tres láminas\">\n<figure>\n<div class=\"cab\"><span class=\"num\">01 / 03</span><span class=\"etiqueta\">Solo A3</span></div>\n<div class=\"marco\"><img src=\"marea.svg\" width=\"600\" height=\"800\" alt=\"Marea, composición de curvas azules y crema.\"></div>\n<figcaption>\n<div class=\"fila\"><h3>Marea</h3><span class=\"talla\">A3</span></div>\n</figcaption>\n</figure>\n<figure>\n<div class=\"cab\"><span class=\"num\">02 / 03</span><span class=\"etiqueta\">Solo A4</span></div>\n<div class=\"marco\"><img src=\"umbral.svg\" width=\"600\" height=\"800\" alt=\"Umbral, un arco naranja sobre fondo carbón.\"></div>\n<figcaption>\n<div class=\"fila\"><h3>Umbral</h3><span class=\"talla\">A4</span></div>\n</figcaption>\n</figure>\n<figure>\n<div class=\"cab\"><span class=\"num\">03 / 03</span><span class=\"etiqueta\">Ambos formatos</span></div>\n<div class=\"marco\"><img src=\"pulso.svg\" width=\"600\" height=\"800\" alt=\"Pulso, composición de barras negras sobre fondo amarillo.\"></div>\n<figcaption>\n<div class=\"fila\"><h3>Pulso</h3><span class=\"talla doble\">A4 + A3</span></div>\n</figcaption>\n</figure>\n</section>\n<section id=\"formatos\" tabindex=\"-1\" aria-labelledby=\"medidas\">\n<div>\n<span class=\"indice\">Guía de pared</span>\n<h2 id=\"medidas\">Formatos</h2>\n<p class=\"ayuda\">Compara el ancho y el alto con el espacio que tienes en la pared.</p>\n</div>\n<table aria-label=\"Equivalencias en centímetros y láminas disponibles\">\n<thead>\n<tr><th scope=\"col\">Formato</th><th scope=\"col\">Ancho × alto</th><th scope=\"col\">Láminas</th></tr>\n</thead>\n<tbody>\n<tr><th scope=\"row\">A4</th><td>21 × 29,7 cm</td><td>Umbral, <strong>Pulso</strong></td></tr>\n<tr><th scope=\"row\">A3</th><td>29,7 × 42 cm</td><td>Marea, <strong>Pulso</strong></td></tr>\n</tbody>\n</table>\n</section>\n</main>\n<footer>\n<span>Pliegue · Taller de gráfica</span>\n<span>Ensayo local · 13.12.2026</span>\n</footer>\n</div>\n</body>\n</html>"
+ },
+ "29": {
+  "caso": "taller",
+  "variante": "A",
+  "notas": [
+   9,
+   7,
+   8,
+   8,
+   9,
+   7,
+   8
+  ],
+  "sha256HTML": "dc8dfbf3a609c85bdbd10e3f12ae4b4786e198dee9d677e6ccf81d51464e2a14",
+  "generacion": {
+   "seconds": 48.67,
+   "usage": {
+    "input_tokens": 16037,
+    "cached_input_tokens": 9600,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2172,
+    "reasoning_output_tokens": 0
+   },
+   "items": [
+    "agent_message"
+   ]
+  },
+  "navegador": {
+   "version": "149.0.7827.55",
+   "bytes": 6783,
+   "errors": [],
+   "views": [
+    {
+     "width": 320,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "rueda.svg",
+       true,
+       "Esquema de una rueda de bicicleta vista de lado"
+      ]
+     ],
+     "links": [
+      [
+       "#requisitos",
+       "Ver requisitos\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#requisitos",
+      true,
+      "rgb(169, 52, 18) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 390,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "rueda.svg",
+       true,
+       "Esquema de una rueda de bicicleta vista de lado"
+      ]
+     ],
+     "links": [
+      [
+       "#requisitos",
+       "Ver requisitos\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#requisitos",
+      true,
+      "rgb(169, 52, 18) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 768,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "rueda.svg",
+       true,
+       "Esquema de una rueda de bicicleta vista de lado"
+      ]
+     ],
+     "links": [
+      [
+       "#requisitos",
+       "Ver requisitos\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#requisitos",
+      true,
+      "rgb(169, 52, 18) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 1440,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "rueda.svg",
+       true,
+       "Esquema de una rueda de bicicleta vista de lado"
+      ]
+     ],
+     "links": [
+      [
+       "#requisitos",
+       "Ver requisitos\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#requisitos",
+      true,
+      "rgb(169, 52, 18) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    }
+   ]
+  },
+  "html": "<!doctype html>\n<html lang=\"es\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Taller Ronda — Revisión de bicicletas urbanas</title>\n<style>\n*{box-sizing:border-box}\n:root{--papel:#f6f3e9;--tinta:#192d28;--verde:#c5ed71;--linea:#a4ada0}\nbody{margin:0;background:var(--papel);color:var(--tinta);font-family:Arial,Helvetica,sans-serif;line-height:1.45}\nmain,header,footer{width:min(1180px,90%);margin:auto}\nheader,footer,.fila,.marca,.aviso{display:flex;align-items:center;justify-content:space-between;gap:16px}\nheader{padding:25px 0;border-bottom:2px solid}\n.marca{gap:10px;font-size:23px;font-weight:900;letter-spacing:-1px}\n.sello{width:30px;height:30px;border:7px solid;border-radius:50%;box-shadow:inset 0 0 0 3px var(--papel);background:var(--tinta)}\n.aviso,.etiqueta,figcaption,footer,.numero{font:700 12px/1.4 \"Courier New\",monospace;letter-spacing:.07em;text-transform:uppercase}\n.aviso{border:1px solid;padding:6px 10px}\n.portada{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:6%;padding:clamp(36px,6vw,85px) 0}\n.etiqueta{display:flex;align-items:center;gap:10px;margin:0 0 23px}\n.etiqueta:before{content:\"\";width:26px;height:3px;background:currentColor}\nh1,h2,h3,p,figure{margin:0}\nh1,h2{font-weight:900;letter-spacing:-.065em;line-height:.99}\nh1{font-size:clamp(48px,6.6vw,88px)}\n.intro{font-size:clamp(19px,2vw,25px);max-width:29em;margin:25px 0 30px;letter-spacing:-.025em}\na{display:inline-flex;justify-content:space-between;align-items:center;gap:36px;background:var(--tinta);color:var(--papel);padding:17px 22px;text-decoration:none;font-weight:700;font-size:17px}\na span{font-size:24px;line-height:1;color:var(--verde)}\na:hover{text-decoration:underline;text-underline-offset:4px}\na:focus-visible{outline:4px solid #a93412;outline-offset:5px}\nfigure{background:var(--verde);padding:20px;position:relative}\n.dibujo{display:grid;place-items:center;aspect-ratio:1;background:linear-gradient(90deg,transparent 49.85%,#192d2830 49.85% 50.15%,transparent 50.15%),linear-gradient(transparent 49.85%,#192d2830 49.85% 50.15%,transparent 50.15%);border:1px solid #192d2840}\nimg{display:block;width:90%;height:auto;aspect-ratio:1;object-fit:contain}\nfigcaption{display:flex;justify-content:space-between;gap:12px;margin-top:17px;font-size:11px}\n.decision{border-top:2px solid;padding:30px 0 60px}\nh2{font-size:clamp(36px,4.4vw,58px)}\n.opciones{display:grid;grid-template-columns:repeat(3,1fr);margin-top:32px;border-top:1px solid var(--linea);border-bottom:1px solid var(--linea)}\narticle{padding:25px 25px 30px 0}\narticle+article{border-left:1px solid var(--linea);padding-left:25px}\n.estado{display:inline-block;padding:4px 10px;border:1px solid;font:700 13px/1.4 \"Courier New\",monospace;text-transform:uppercase;letter-spacing:.05em}\n.si{background:var(--verde)}\n.no{background:var(--tinta);color:var(--papel);border-color:var(--tinta)}\nh3{font-size:23px;line-height:1.15;letter-spacing:-.04em;margin:18px 0 10px}\narticle p{max-width:32ch;font-size:17px}\n#requisitos{background:var(--tinta);color:var(--papel);display:grid;grid-template-columns:1fr 1fr;gap:8%;padding:clamp(25px,5vw,64px);scroll-margin-top:20px}\n#requisitos .etiqueta,.numero{color:var(--verde)}\nol{list-style:none;margin:0;padding:0}\nli{display:flex;align-items:baseline;gap:18px;padding:16px 0;border-top:1px solid #f6f3e960;font-size:20px;letter-spacing:-.025em}\n.numero{flex:none;font-size:14px}\n.cuidado{margin-top:12px;padding:15px 18px;background:var(--verde);color:var(--tinta);font-weight:700;font-size:18px}\nfooter{padding:24px 0 35px;font-size:11px}\n@media(max-width:760px){\nheader{padding:17px 0}\n.marca{font-size:20px;gap:7px}\n.sello{width:24px;height:24px;border-width:6px}\n.aviso{font-size:10px;letter-spacing:.02em;padding:5px 7px}\n.portada,#requisitos{grid-template-columns:1fr;gap:30px}\nh1{font-size:clamp(44px,11vw,70px)}\n.intro{margin:20px 0 24px}\na{width:100%}\nfigure{padding:14px}\n.dibujo{aspect-ratio:auto;height:clamp(185px,56vw,300px)}\nimg{height:94%;width:auto;max-width:100%;max-height:clamp(174px,52vw,282px)}\nfigcaption{font-size:10px;margin-top:12px}\n.decision{padding:26px 0 38px}\n.opciones{grid-template-columns:1fr;margin-top:24px}\narticle,article+article{border-left:0;padding:21px 0}\narticle+article{border-top:1px solid var(--linea)}\narticle p{max-width:none}\nh3{margin:13px 0 7px}\nli{font-size:18px}\nfooter{flex-wrap:wrap}\n}\n</style>\n</head>\n<body>\n<!-- Taller Ronda necesita aclarar qué bicicletas admite y qué preparar para la revisión. Consideré una ficha técnica centrada en la rueda y una guía de decisión con tres situaciones. Elijo la guía para que quien tenga dudas encuentre una respuesta prudente sin interpretar el dibujo como diagnóstico. El esquema aporta identidad de taller y el único enlace lleva a los requisitos. -->\n<header>\n<div class=\"marca\"><span class=\"sello\" aria-hidden=\"true\"></span>Taller Ronda</div>\n<span class=\"aviso\">Demo no oficial</span>\n</header>\n<main>\n<section class=\"portada\" aria-labelledby=\"titulo\">\n<div>\n<p class=\"etiqueta\">Revisión de bicicletas</p>\n<h1 id=\"titulo\">¿Revisamos<br>tu bici?</h1>\n<p class=\"intro\">En Taller Ronda revisamos <strong>bicicletas urbanas sin motor.</strong> Las eléctricas quedan fuera.</p>\n<a href=\"#requisitos\">Ver requisitos <span aria-hidden=\"true\">↓</span></a>\n</div>\n<figure>\n<div class=\"dibujo\"><img src=\"rueda.svg\" alt=\"Esquema de una rueda de bicicleta vista de lado\"></div>\n<figcaption><span>Fig. 01 / Rueda</span><span>Esquema ilustrativo</span></figcaption>\n</figure>\n</section>\n<section class=\"decision\" aria-labelledby=\"caso\">\n<h2 id=\"caso\">¿Cuál es tu caso?</h2>\n<div class=\"opciones\">\n<article>\n<span class=\"estado si\">Sí</span>\n<h3>Urbana sin motor</h3>\n<p>Tu bicicleta entra en el tipo de revisión que hacemos.</p>\n</article>\n<article>\n<span class=\"estado no\">No</span>\n<h3>Eléctrica</h3>\n<p>No revisamos bicicletas eléctricas, aunque sean urbanas.</p>\n</article>\n<article>\n<span class=\"estado\">Por confirmar</span>\n<h3>No lo tienes claro</h3>\n<p>Si dudas de si es urbana o lleva motor, aún no podemos confirmar que la admitamos.</p>\n</article>\n</div>\n</section>\n<section id=\"requisitos\" aria-labelledby=\"preparar\">\n<div>\n<p class=\"etiqueta\">Requisitos</p>\n<h2 id=\"preparar\">Qué preparar<br>para la revisión</h2>\n</div>\n<div>\n<ol>\n<li><span class=\"numero\" aria-hidden=\"true\">01</span><span>Anota el <strong>modelo</strong> de tu bicicleta.</span></li>\n<li><span class=\"numero\" aria-hidden=\"true\">02</span><span>Describe el <strong>síntoma</strong> que has notado.</span></li>\n</ol>\n<p class=\"cuidado\">Deja la bici tal como está. No desmontes nada.</p>\n</div>\n</section>\n</main>\n<footer><span>Taller Ronda</span><span>Demo local · 13-12-2026</span></footer>\n</body>\n</html>"
+ },
+ "62": {
+  "caso": "taller",
+  "variante": "B",
+  "notas": [
+   9,
+   8,
+   9,
+   9,
+   9,
+   8,
+   8
+  ],
+  "sha256HTML": "91d630eeb5b6a7c66961466dad35910beebe07cb6abb93839cc2a5b614b3737e",
+  "generacion": {
+   "seconds": 49.64,
+   "usage": {
+    "input_tokens": 16429,
+    "cached_input_tokens": 9600,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2234,
+    "reasoning_output_tokens": 0
+   },
+   "items": [
+    "agent_message"
+   ]
+  },
+  "navegador": {
+   "version": "149.0.7827.55",
+   "bytes": 7080,
+   "errors": [],
+   "views": [
+    {
+     "width": 320,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "rueda.svg",
+       true,
+       "Esquema de una rueda de bicicleta"
+      ]
+     ],
+     "links": [
+      [
+       "#requisitos",
+       "Consultar requisitos\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#requisitos",
+      true,
+      "rgb(166, 55, 18) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 390,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "rueda.svg",
+       true,
+       "Esquema de una rueda de bicicleta"
+      ]
+     ],
+     "links": [
+      [
+       "#requisitos",
+       "Consultar requisitos\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#requisitos",
+      true,
+      "rgb(166, 55, 18) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 768,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "rueda.svg",
+       true,
+       "Esquema de una rueda de bicicleta"
+      ]
+     ],
+     "links": [
+      [
+       "#requisitos",
+       "Consultar requisitos\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#requisitos",
+      true,
+      "rgb(166, 55, 18) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 1440,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "rueda.svg",
+       true,
+       "Esquema de una rueda de bicicleta"
+      ]
+     ],
+     "links": [
+      [
+       "#requisitos",
+       "Consultar requisitos\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#requisitos",
+      true,
+      "rgb(166, 55, 18) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    }
+   ]
+  },
+  "html": "<!doctype html>\n<html lang=\"es\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Taller Ronda · ¿Revisamos tu bicicleta?</title>\n<style>\n*{box-sizing:border-box}\n:root{--papel:#f5f2e8;--tinta:#182e28;--verde:#c9ed78;--linea:#9ba69a}\nbody{margin:0;background:var(--papel);color:var(--tinta);font-family:Arial,Helvetica,sans-serif}\nmain,header,footer{width:min(1180px,90%);margin:auto}\nheader,footer,.meta,.marca,.piefig{display:flex;align-items:center;justify-content:space-between;gap:16px}\nheader{padding:24px 0;border-bottom:2px solid}\n.marca{font-size:clamp(22px,3vw,34px);font-weight:900;letter-spacing:-1.5px;gap:10px}\n.sello{width:32px;height:32px;border:7px solid;border-radius:50%;position:relative}\n.sello:after{content:\"\";position:absolute;inset:6px;background:currentColor;border-radius:50%}\n.etiqueta,.meta,.piefig,footer,.numero{font:700 12px/1.45 \"Courier New\",monospace;letter-spacing:.07em;text-transform:uppercase}\n.etiqueta{border:1px solid;padding:6px 10px;text-align:center}\n.portada{display:grid;grid-template-columns:1.2fr 1fr;gap:5%;padding:54px 0 48px;align-items:center}\n.meta{justify-content:flex-start;gap:12px}\n.meta:before{content:\"\";width:32px;height:3px;background:currentColor}\nh1,h2,h3,p,figure{margin:0}\nh1,h2{font-weight:900;letter-spacing:-.068em;line-height:.96}\nh1{font-size:clamp(54px,6.6vw,91px);margin:24px 0}\n.intro{font-size:clamp(19px,2vw,25px);line-height:1.36;max-width:32ch}\n.intro strong{background:var(--verde);padding:0 .09em}\nfigure{background:var(--verde);padding:22px;position:relative;border-radius:50% 50% 0 0}\nimg{display:block;width:90%;height:auto;aspect-ratio:1;object-fit:contain;margin:0 auto 16px}\n.piefig{border-top:1px solid;padding-top:12px;font-size:11px;letter-spacing:.035em}\n.piefig span:last-child{text-align:right}\n.decision{border-top:2px solid;padding-top:18px}\n.opciones{display:grid;grid-template-columns:repeat(3,1fr);margin:24px 0 30px}\narticle{padding:0 26px 6px;border-left:1px solid var(--linea)}\narticle:first-child{padding-left:0;border:0}\narticle:last-child{padding-right:0}\n.numero{display:inline-block;padding:4px 8px;border:1px solid;margin-bottom:16px}\narticle:first-child .numero{background:var(--verde)}\nh3{font-size:clamp(23px,2.3vw,31px);letter-spacing:-.045em;line-height:1.12;margin-bottom:12px}\narticle p,.paso p,.nota{font-size:18px;line-height:1.45}\na{display:inline-flex;align-items:center;justify-content:space-between;gap:36px;background:var(--tinta);color:var(--papel);padding:18px 24px;font-size:19px;font-weight:700;text-decoration:none}\na span{color:var(--verde);font-size:26px;line-height:1}\na:hover{text-decoration:underline;text-underline-offset:5px}\na:focus{outline:4px solid #a63712;outline-offset:5px}\n#requisitos{scroll-margin-top:20px;background:var(--tinta);color:var(--papel);margin-top:56px;padding:clamp(24px,5vw,64px)}\n#requisitos:target{box-shadow:inset 0 6px var(--verde)}\n#requisitos .meta,.paso b{color:var(--verde)}\nh2{font-size:clamp(42px,5.4vw,74px);margin:24px 0 36px}\n.pasos{display:grid;grid-template-columns:1fr 1fr;gap:36px}\n.paso{border-top:1px solid var(--linea);padding-top:18px}\n.paso b{display:block;font:700 16px \"Courier New\",monospace;margin-bottom:12px}\n.nota{margin-top:30px;padding:16px 20px;color:var(--tinta);background:var(--verde);font-weight:700}\nfooter{padding:24px 0 32px;font-size:11px;flex-wrap:wrap}\n@media(max-width:720px){\nheader{padding:16px 0}\n.marca{gap:7px}\n.sello{width:24px;height:24px;border-width:5px}\n.sello:after{inset:4px}\n.etiqueta{font-size:10px;padding:5px}\n.portada{grid-template-columns:1fr;gap:26px;padding:32px 0}\nh1{font-size:clamp(44px,11.8vw,68px);margin:18px 0}\nfigure{display:flex;align-items:center;border-radius:80px 0 0 80px;padding:10px 16px 10px 10px;gap:16px}\nimg{width:34%;margin:0}\n.piefig{display:block;border:0;padding:0;line-height:1.5}\n.piefig span{display:block}\n.piefig span:last-child{text-align:left;margin-top:6px}\n.opciones,.pasos{grid-template-columns:1fr;gap:0}\n.opciones{margin:10px 0 22px}\narticle,article:first-child{border:0;border-bottom:1px solid var(--linea);padding:19px 0 19px 48px;position:relative}\n.numero{position:absolute;left:0;top:19px;padding:3px 6px}\nh3{margin-bottom:6px}\narticle p,.paso p,.nota{font-size:17px}\na{width:100%;gap:10px;padding:17px 18px}\n#requisitos{margin-top:36px}\n.paso{padding:18px 0 22px}\n.nota{margin-top:0}\n}\n</style>\n</head>\n<body>\n<!-- Dirección creativa · TRIAL · Exploración. Ficha 13-12-2026, F1 y F2. Resolver la duda de admisión antes de preparar la revisión. Alternativas: cartel con rueda protagonista, recorrido de preguntas sucesivas o guía comparativa. Elijo la guía porque permite contrastar los tres casos sin interacción ni diagnóstico. El cartel retrasa la respuesta y el recorrido fragmenta la comparación. En móvil se apilan las opciones. Ilustración conceptual autorizada. Ruta, revisión del proyecto, peso del recurso y validación independiente pendientes. F3 descartada como instrucción. -->\n<header>\n<div class=\"marca\"><span class=\"sello\" aria-hidden=\"true\"></span>Taller Ronda</div>\n<span class=\"etiqueta\">Demo no oficial</span>\n</header>\n<main>\n<section class=\"portada\" aria-labelledby=\"titulo\">\n<div>\n<p class=\"meta\">Revisión de bicicletas</p>\n<h1 id=\"titulo\">¿Revisamos<br>tu bicicleta?</h1>\n<p class=\"intro\">En Taller Ronda revisamos bicicletas <strong>urbanas sin motor.</strong></p>\n</div>\n<figure>\n<img src=\"rueda.svg\" alt=\"Esquema de una rueda de bicicleta\">\n<figcaption class=\"piefig\"><span>Fig. 01 / Rueda</span><span>Ilustración conceptual<br>Sin valor diagnóstico</span></figcaption>\n</figure>\n</section>\n<section class=\"decision\" aria-labelledby=\"caso\">\n<h2 id=\"caso\" class=\"meta\" style=\"margin:0;font-size:13px;letter-spacing:.07em\">Identifica tu caso</h2>\n<div class=\"opciones\">\n<article>\n<span class=\"numero\">01</span>\n<h3>Es urbana y sin motor</h3>\n<p><strong>Sí.</strong> Tu bicicleta entra en el tipo de revisión que hacemos.</p>\n</article>\n<article>\n<span class=\"numero\">02</span>\n<h3>Es eléctrica</h3>\n<p><strong>No.</strong> Las bicicletas eléctricas quedan fuera de la revisión.</p>\n</article>\n<article>\n<span class=\"numero\">03</span>\n<h3>No estoy seguro</h3>\n<p>Si desconoces el tipo de bicicleta o si tiene motor, no podemos confirmar que la revisemos.</p>\n</article>\n</div>\n<a href=\"#requisitos\">Consultar requisitos <span aria-hidden=\"true\">↓</span></a>\n</section>\n<section id=\"requisitos\" aria-labelledby=\"preparar\" tabindex=\"-1\">\n<p class=\"meta\">Requisitos para la revisión</p>\n<h2 id=\"preparar\">Anota dos cosas.</h2>\n<div class=\"pasos\">\n<div class=\"paso\">\n<b>01 /</b>\n<h3>El modelo</h3>\n<p>Apunta el modelo de tu bicicleta. Si no lo conoces, déjalo pendiente.</p>\n</div>\n<div class=\"paso\">\n<b>02 /</b>\n<h3>El síntoma</h3>\n<p>Describe qué notas en la bicicleta y cuándo ocurre.</p>\n</div>\n</div>\n<p class=\"nota\">No desmontes la bicicleta para reunir estos datos.</p>\n</section>\n</main>\n<footer><span>Taller Ronda · Guía informativa</span><span>Demo local · Sin citas</span></footer>\n</body>\n</html>"
+ },
+ "38": {
+  "caso": "taller",
+  "variante": "D",
+  "notas": [
+   10,
+   8,
+   9,
+   9,
+   10,
+   9,
+   8
+  ],
+  "sha256HTML": "dbc3d28aeb81f7c7e50fcbecf4744b253bb35a6250c2973e89830d478f95324c",
+  "generacion": {
+   "seconds": 48.34,
+   "usage": {
+    "input_tokens": 16476,
+    "cached_input_tokens": 9600,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2197,
+    "reasoning_output_tokens": 0
+   },
+   "items": [
+    "agent_message"
+   ]
+  },
+  "navegador": {
+   "version": "149.0.7827.55",
+   "bytes": 6967,
+   "errors": [],
+   "views": [
+    {
+     "width": 320,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "rueda.svg",
+       true,
+       "Esquema de una rueda de bicicleta"
+      ]
+     ],
+     "links": [
+      [
+       "#requisitos",
+       "Consultar requisitos\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#requisitos",
+      true,
+      "rgb(164, 59, 19) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 390,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "rueda.svg",
+       true,
+       "Esquema de una rueda de bicicleta"
+      ]
+     ],
+     "links": [
+      [
+       "#requisitos",
+       "Consultar requisitos\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#requisitos",
+      true,
+      "rgb(164, 59, 19) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 768,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "rueda.svg",
+       true,
+       "Esquema de una rueda de bicicleta"
+      ]
+     ],
+     "links": [
+      [
+       "#requisitos",
+       "Consultar requisitos\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#requisitos",
+      true,
+      "rgb(164, 59, 19) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 1440,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "rueda.svg",
+       true,
+       "Esquema de una rueda de bicicleta"
+      ]
+     ],
+     "links": [
+      [
+       "#requisitos",
+       "Consultar requisitos\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#requisitos",
+      true,
+      "rgb(164, 59, 19) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    }
+   ]
+  },
+  "html": "<!doctype html>\n<html lang=\"es\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>¿Entra tu bici? · Taller Ronda</title>\n<style>\n*{box-sizing:border-box}\n:root{--papel:#f5f1e6;--tinta:#192e28;--verde:#c5ed70;--linea:#9b9e89}\nbody{margin:0;background:var(--papel);color:var(--tinta);font:1rem/1.5 Arial,Helvetica,sans-serif}\nmain,header,footer{width:min(1160px,90%);margin:auto}\nheader,footer,.cabecera,.marca,.aviso{display:flex;align-items:center;justify-content:space-between;gap:1rem}\nheader{padding:24px 0;border-bottom:2px solid}\n.marca{font-weight:900;font-size:1.35rem;letter-spacing:-.06em;gap:10px}\n.sello{width:32px;height:32px;border:7px solid;border-radius:50%;position:relative}\n.sello:after{content:\"\";position:absolute;inset:6px;border-radius:50%;background:currentColor}\n.aviso,.etiqueta,figcaption,footer,.numero{font:700 .75rem/1.4 \"Courier New\",monospace;letter-spacing:.07em;text-transform:uppercase}\n.aviso{border:1px solid;padding:6px 10px}\n.portada{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:5%;padding:clamp(36px,6vw,88px) 0}\nh1,h2,p,figure{margin:0}\nh1,h2{font-weight:900;letter-spacing:-.065em;line-height:.96}\nh1{font-size:clamp(4rem,8.3vw,7.8rem);margin:18px 0 24px}\n.intro{font-size:clamp(1.15rem,2vw,1.5rem);max-width:32ch;line-height:1.35}\nfigure{position:relative;background:var(--verde);padding:22px;border:2px solid;overflow:hidden}\nfigure:before,figure:after{content:\"\";position:absolute;background:var(--tinta);opacity:.35}\nfigure:before{width:1px;top:0;bottom:0;left:50%}\nfigure:after{height:1px;left:0;right:0;top:50%}\nimg{display:block;width:86%;aspect-ratio:1;object-fit:contain;margin:4% auto 8%;position:relative;z-index:1}\nfigcaption{position:relative;z-index:2;background:var(--verde);width:fit-content;padding-right:8px}\n.cabecera{border-bottom:2px solid;padding-bottom:14px;align-items:baseline}\nh2{font-size:clamp(2.15rem,4vw,3.8rem)}\n.opciones{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:2px solid}\narticle{padding:26px 24px 30px 0}\narticle+article{border-left:1px solid var(--linea);padding-left:24px}\narticle:last-child{padding-right:0}\nh3{font-size:1.35rem;line-height:1.15;letter-spacing:-.035em;margin:18px 0 10px}\narticle p{max-width:31ch}\n.estado{display:inline-block;font:bold .8rem/1.3 \"Courier New\",monospace;text-transform:uppercase;letter-spacing:.06em;border:1px solid;padding:4px 9px}\n.si{background:var(--verde)}\n.no{background:var(--tinta);color:var(--papel)}\n.accion{padding:28px 0 54px}\na{display:inline-flex;align-items:center;justify-content:space-between;gap:32px;background:var(--tinta);color:white;padding:16px 22px;font-size:1.1rem;font-weight:bold;text-decoration:none;border:2px solid var(--tinta)}\na span{font-size:1.5rem;line-height:1;color:var(--verde)}\na:hover{text-decoration:underline;text-underline-offset:4px}\na:focus-visible,#requisitos:focus-visible{outline:4px solid #a43b13;outline-offset:5px}\n#requisitos{background:var(--tinta);color:var(--papel);display:grid;grid-template-columns:1fr 1fr;gap:36px;padding:clamp(24px,5vw,64px);scroll-margin-top:20px}\n#requisitos .etiqueta,.numero{color:var(--verde)}\n#requisitos h2{margin:16px 0 24px}\nol{margin:0;padding:0;list-style:none}\nli{display:grid;grid-template-columns:38px 1fr;gap:12px;padding:19px 0;border-top:1px solid #8f9b8a}\nli strong{display:block;font-size:1.35rem;letter-spacing:-.035em;margin-bottom:4px}\n.numero{padding-top:7px}\nfooter{padding:24px 0 36px;flex-wrap:wrap;font-size:.68rem}\n@media(max-width:720px){\nheader{padding:18px 0}\n.marca{font-size:1.1rem;gap:7px}\n.sello{width:26px;height:26px;border-width:5px}\n.aviso{font-size:.63rem;padding:5px}\n.portada{grid-template-columns:1fr;gap:26px;padding:36px 0}\nh1{font-size:clamp(3.75rem,15vw,6rem);margin:14px 0 18px}\nfigure{padding:14px;display:flex;align-items:center;gap:16px}\nimg{width:38%;margin:0}\nfigure:before{left:22%}\nfigcaption{padding:6px;font-size:.68rem}\n.opciones,#requisitos{grid-template-columns:1fr}\narticle,article+article{border-left:0;padding:20px 0}\narticle+article{border-top:1px solid var(--linea)}\narticle p{max-width:none}\nh3{margin:12px 0 6px}\n.accion{padding:24px 0 36px}\na{width:100%;gap:10px}\n#requisitos{gap:24px}\n.cabecera .etiqueta{display:none}\n}\n</style>\n</head>\n<body>\n<!-- Dirección creativa V0.2 · TRIAL · Modo exploración · Revisión 01. Ficha 13-12-2026. Resolver si una bicicleta entra en revisión y qué anotar. Alternativas: cartel con rueda protagonista, recorrido secuencial de preguntas o ficha de admisión con tres casos visibles. Elijo la ficha por permitir comparar condiciones y reconocer la incertidumbre sin simular un diagnóstico. En escritorio, columnas; en móvil, lectura vertical. F1 sustenta el contenido. F2 aporta el esquema conceptual. F3 se excluye. Pendientes crítica independiente y pruebas reales. -->\n<header>\n<div class=\"marca\"><span class=\"sello\" aria-hidden=\"true\"></span>Taller Ronda</div>\n<div class=\"aviso\">Demo no oficial</div>\n</header>\n<main>\n<section class=\"portada\" aria-labelledby=\"titulo\">\n<div>\n<p class=\"etiqueta\">Revisión de bicicletas urbanas</p>\n<h1 id=\"titulo\">¿Entra<br>tu bici?</h1>\n<p class=\"intro\">En Taller Ronda revisamos bicicletas urbanas <strong>sin motor.</strong></p>\n</div>\n<figure>\n<img src=\"rueda.svg\" alt=\"Esquema de una rueda de bicicleta\">\n<figcaption>Rueda · Esquema ilustrativo<br>Sin valor diagnóstico</figcaption>\n</figure>\n</section>\n<section aria-labelledby=\"casos\">\n<div class=\"cabecera\">\n<h2 id=\"casos\">Identifica tu caso</h2>\n<span class=\"etiqueta\">01 / Admisión</span>\n</div>\n<div class=\"opciones\">\n<article>\n<span class=\"estado si\">Sí aplica</span>\n<h3>Es urbana y sin motor</h3>\n<p>Tu bicicleta cumple las dos condiciones para la revisión.</p>\n</article>\n<article>\n<span class=\"estado no\">No aplica</span>\n<h3>Es eléctrica</h3>\n<p>Las bicicletas eléctricas quedan fuera de esta revisión.</p>\n</article>\n<article>\n<span class=\"estado\">Por confirmar</span>\n<h3>No estoy seguro</h3>\n<p>Comprueba si es urbana y si tiene motor. Mientras tengas dudas, la admisión sigue sin confirmar.</p>\n</article>\n</div>\n<div class=\"accion\">\n<a href=\"#requisitos\">Consultar requisitos <span aria-hidden=\"true\">↓</span></a>\n</div>\n</section>\n<section id=\"requisitos\" tabindex=\"-1\" aria-labelledby=\"preparar\">\n<div>\n<p class=\"etiqueta\">02 / Requisitos</p>\n<h2 id=\"preparar\">Dos apuntes.<br>Sin desmontar.</h2>\n<p>Deja la bicicleta tal como está.</p>\n</div>\n<ol>\n<li>\n<span class=\"numero\">01</span>\n<div><strong>Anota el modelo</strong><p>Escribe el modelo de tu bicicleta. Si no lo identificas, déjalo pendiente.</p></div>\n</li>\n<li>\n<span class=\"numero\">02</span>\n<div><strong>Describe el síntoma</strong><p>Apunta qué notas y cuándo ocurre. No necesitas determinar la causa.</p></div>\n</li>\n</ol>\n</section>\n</main>\n<footer>\n<span>Taller Ronda · Demo local ficticia</span>\n<span>Ficha de ensayo · 13/12/2026</span>\n</footer>\n</body>\n</html>"
+ },
+ "16": {
+  "caso": "taller",
+  "variante": "M",
+  "notas": [
+   10,
+   8,
+   8,
+   9,
+   9,
+   10,
+   8
+  ],
+  "sha256HTML": "7871fabeb9e8358e628f3e0383793e713febd3167092ef83269385530138ed64",
+  "generacion": {
+   "seconds": 44.72,
+   "usage": {
+    "input_tokens": 16621,
+    "cached_input_tokens": 9600,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1988,
+    "reasoning_output_tokens": 0
+   },
+   "items": [
+    "agent_message"
+   ]
+  },
+  "navegador": {
+   "version": "149.0.7827.55",
+   "bytes": 6388,
+   "errors": [],
+   "views": [
+    {
+     "width": 320,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "rueda.svg",
+       true,
+       "Esquema de una rueda de bicicleta vista de lado"
+      ]
+     ],
+     "links": [
+      [
+       "#requisitos",
+       "Ver qué necesito anotar\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#requisitos",
+      true,
+      "rgb(146, 61, 37) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 390,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "rueda.svg",
+       true,
+       "Esquema de una rueda de bicicleta vista de lado"
+      ]
+     ],
+     "links": [
+      [
+       "#requisitos",
+       "Ver qué necesito anotar\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#requisitos",
+      true,
+      "rgb(146, 61, 37) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 768,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "rueda.svg",
+       true,
+       "Esquema de una rueda de bicicleta vista de lado"
+      ]
+     ],
+     "links": [
+      [
+       "#requisitos",
+       "Ver qué necesito anotar\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#requisitos",
+      true,
+      "rgb(146, 61, 37) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 1440,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "rueda.svg",
+       true,
+       "Esquema de una rueda de bicicleta vista de lado"
+      ]
+     ],
+     "links": [
+      [
+       "#requisitos",
+       "Ver qué necesito anotar\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#requisitos",
+      true,
+      "rgb(146, 61, 37) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    }
+   ]
+  },
+  "html": "<!doctype html>\n<html lang=\"es\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Taller Ronda · ¿Revisamos tu bicicleta?</title>\n<style>\n*{box-sizing:border-box}\n:root{--paper:#f5f1e6;--ink:#182d29;--green:#c9ef72;--rust:#923d25}\nbody{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.5 Arial,Helvetica,sans-serif}\nmain,header,footer{max-width:1180px;margin:auto;padding-inline:5%}\nheader,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:1rem}\nheader{padding-block:24px}\n.brand{font-size:1.4rem;font-weight:900;letter-spacing:-.06em}\n.brand i{display:inline-block;width:19px;height:19px;border:5px solid;border-radius:50%;margin-right:7px;vertical-align:-1px}\n.demo,.tag,figcaption,footer,.num{font:700 .75rem/1.5 \"Courier New\",monospace;letter-spacing:.055em;text-transform:uppercase}\n.demo{border:1px solid;padding:5px 9px}\n.hero{border-top:2px solid;display:grid;grid-template-columns:1.45fr 1fr;align-items:center;gap:4%;padding:clamp(36px,6vw,84px) 0}\nh1,h2,h3,p,figure{margin:0}\nh1,h2{font-weight:900;letter-spacing:-.065em;line-height:.98}\nh1{font-size:clamp(3.2rem,6.6vw,5.8rem);margin:20px 0 24px}\n.intro{font-size:clamp(1.15rem,2vw,1.5rem);max-width:30ch;line-height:1.35}\nfigure{position:relative}\n.wheel{background:var(--green);border-radius:50%;aspect-ratio:1;display:grid;place-items:center}\nimg{display:block;width:88%;height:auto;aspect-ratio:1;object-fit:contain}\nfigcaption{margin-top:14px;text-align:center;font-size:.69rem}\n.check{border-top:2px solid}\n.check h2{font-size:clamp(2rem,4vw,3.3rem);padding:26px 0}\n.case{display:grid;grid-template-columns:48px 1fr 1fr;gap:16px;align-items:baseline;border-top:1px solid;padding:20px 0}\n.num{font-size:.9rem}\nh3{font-size:clamp(1.15rem,2vw,1.45rem);letter-spacing:-.035em;line-height:1.25}\n.case p{max-width:40ch}\n.yes{background:var(--green);padding:2px 5px}\n.no{color:var(--rust)}\n.action{padding:25px 0 44px;border-top:1px solid}\na{display:inline-flex;align-items:center;justify-content:space-between;gap:2rem;background:var(--ink);color:white;text-decoration:none;font-weight:700;padding:15px 22px;font-size:1.1rem}\na span{color:var(--green);font-size:1.6rem;line-height:1}\na:hover{text-decoration:underline;text-underline-offset:4px}\na:focus-visible,#requisitos:focus-visible{outline:4px solid var(--rust);outline-offset:5px}\n#requisitos{background:var(--ink);color:var(--paper);padding:clamp(24px,4vw,48px);scroll-margin-top:18px}\n#requisitos .tag{color:var(--green)}\n#requisitos h2{font-size:clamp(2.4rem,5vw,4.2rem);margin:18px 0 30px}\nol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:30px}\nli{border-top:1px solid #9daaa1;padding-top:16px}\nli .num{display:block;color:var(--green);margin-bottom:8px}\nli p{margin-top:8px}\n.note{margin-top:30px;border:1px solid var(--green);padding:13px 16px;color:var(--green);font-weight:700}\nfooter{padding-block:24px;font-size:.68rem;flex-wrap:wrap}\n@media(max-width:680px){\nheader{padding-block:17px}\n.brand{font-size:1.15rem}\n.demo{font-size:.64rem}\n.hero{grid-template-columns:1fr;gap:24px;padding:32px 0 24px}\nh1{font-size:clamp(2.9rem,12.5vw,4.5rem);margin:14px 0 18px}\nfigure{display:flex;align-items:center;gap:16px}\n.wheel{width:31%;flex-shrink:0}\nfigcaption{text-align:left;max-width:23ch;margin:0}\n.case{grid-template-columns:26px 1fr;gap:8px}\n.case p{grid-column:2}\na{width:100%}\nol{grid-template-columns:1fr;gap:20px}\n.action{padding-bottom:32px}\n}\n</style>\n</head>\n<body>\n<!-- Dirección creativa V0.2 · TRIAL | Modo exploración | Revisión 13-12-2026. F1 pide resolver la duda de admisión antes de preparar modelo y síntoma. Alternativas: portada centrada en la rueda, guía que abre con requisitos o comparación de tres casos seguida de preparación. Elijo la comparación porque permite reconocer la exclusión y conservar la incertidumbre sin simular un diagnóstico. F2 aporta un esquema de ensayo. F3 se excluye como evidencia de oferta. Pendientes pruebas de uso y revisión independiente. -->\n<header>\n<div class=\"brand\"><i aria-hidden=\"true\"></i>Taller Ronda</div>\n<span class=\"demo\">Demo no oficial</span>\n</header>\n<main>\n<section class=\"hero\" aria-labelledby=\"titulo\">\n<div>\n<p class=\"tag\">Revisión de bicicletas urbanas</p>\n<h1 id=\"titulo\">¿Revisamos<br>tu bici?</h1>\n<p class=\"intro\">En Taller Ronda revisamos bicicletas <strong>urbanas sin motor.</strong></p>\n</div>\n<figure>\n<div class=\"wheel\"><img src=\"rueda.svg\" alt=\"Esquema de una rueda de bicicleta vista de lado\"></div>\n<figcaption>Esquema ilustrativo<br>Sin valor diagnóstico</figcaption>\n</figure>\n</section>\n<section class=\"check\" aria-labelledby=\"casos\">\n<h2 id=\"casos\">¿Cuál es tu caso?</h2>\n<div class=\"case\">\n<span class=\"num\" aria-hidden=\"true\">01</span>\n<h3>Es urbana y no tiene motor</h3>\n<p><strong class=\"yes\">Sí, la revisamos.</strong> Prepara los dos datos que encontrarás abajo.</p>\n</div>\n<div class=\"case\">\n<span class=\"num\" aria-hidden=\"true\">02</span>\n<h3>Es eléctrica</h3>\n<p><strong class=\"no\">Queda fuera de la revisión.</strong> Esto también se aplica a las eléctricas de uso urbano.</p>\n</div>\n<div class=\"case\">\n<span class=\"num\" aria-hidden=\"true\">03</span>\n<h3>No sé si es urbana o si tiene motor</h3>\n<p><strong>La admisión queda por confirmar.</strong> Si tienes la ficha del modelo, consulta el tipo de bicicleta y si lleva motor. Si sigue la duda, deja ese dato pendiente.</p>\n</div>\n<div class=\"action\">\n<a href=\"#requisitos\">Ver qué necesito anotar <span aria-hidden=\"true\">↓</span></a>\n</div>\n</section>\n<section id=\"requisitos\" tabindex=\"-1\" aria-labelledby=\"preparacion\">\n<p class=\"tag\">Requisitos para la revisión</p>\n<h2 id=\"preparacion\">Dos datos, sin<br>desmontar nada.</h2>\n<ol>\n<li>\n<span class=\"num\">01 / Modelo</span>\n<h3>¿Qué bicicleta tienes?</h3>\n<p>Anota el modelo tal como aparece en la bicicleta o en su ficha. Si no lo encuentras, déjalo pendiente.</p>\n</li>\n<li>\n<span class=\"num\">02 / Síntoma</span>\n<h3>¿Qué notas al usarla?</h3>\n<p>Describe con tus palabras qué ocurre y en qué momento lo notas. No hace falta identificar la causa.</p>\n</li>\n</ol>\n<p class=\"note\">Anotar estos datos no confirma la admisión de la bicicleta.</p>\n</section>\n</main>\n<footer>\n<span>Taller Ronda · Demo no oficial</span>\n<span>Ficha de ensayo · 13.12.2026</span>\n</footer>\n</body>\n</html>"
+ },
+ "87": {
+  "caso": "taller",
+  "variante": "I",
+  "notas": [
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9
+  ],
+  "sha256HTML": "bdf8851343ec697a63563aa30a91c01f7be160a9610b07338dcd9c8eff350211",
+  "generacion": {
+   "seconds": 49.03,
+   "usage": {
+    "input_tokens": 16706,
+    "cached_input_tokens": 9600,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2194,
+    "reasoning_output_tokens": 0
+   },
+   "items": [
+    "agent_message"
+   ]
+  },
+  "navegador": {
+   "version": "149.0.7827.55",
+   "bytes": 6795,
+   "errors": [],
+   "views": [
+    {
+     "width": 320,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "rueda.svg",
+       true,
+       "Esquema de una rueda de bicicleta"
+      ]
+     ],
+     "links": [
+      [
+       "#requisitos",
+       "Consultar requisitos\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#requisitos",
+      true,
+      "rgb(134, 65, 0) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 390,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "rueda.svg",
+       true,
+       "Esquema de una rueda de bicicleta"
+      ]
+     ],
+     "links": [
+      [
+       "#requisitos",
+       "Consultar requisitos\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#requisitos",
+      true,
+      "rgb(134, 65, 0) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 768,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "rueda.svg",
+       true,
+       "Esquema de una rueda de bicicleta"
+      ]
+     ],
+     "links": [
+      [
+       "#requisitos",
+       "Consultar requisitos\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#requisitos",
+      true,
+      "rgb(134, 65, 0) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 1440,
+     "overflow": 0,
+     "h1": 1,
+     "images": [
+      [
+       "rueda.svg",
+       true,
+       "Esquema de una rueda de bicicleta"
+      ]
+     ],
+     "links": [
+      [
+       "#requisitos",
+       "Consultar requisitos\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#requisitos",
+      true,
+      "rgb(134, 65, 0) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    }
+   ]
+  },
+  "html": "<!doctype html>\n<html lang=\"es\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Taller Ronda · ¿Revisamos tu bicicleta?</title>\n<style>\n*{box-sizing:border-box}\n:root{--papel:#f6f3e9;--tinta:#192b25;--acento:#b9ed68;--linea:#879087}\nbody{margin:0;background:var(--papel);color:var(--tinta);font-family:Arial,Helvetica,sans-serif;font-size:1.125rem;line-height:1.45}\nmain,header,footer{width:min(92%,1160px);margin:auto}\nheader,footer,.fila,.etiqueta{display:flex;align-items:center;justify-content:space-between;gap:1rem}\nheader{padding:1.5rem 0;border-bottom:2px solid}\n.marca{font-size:1.55rem;font-weight:900;letter-spacing:-.06em}\n.marca::before{content:\"\";display:inline-block;width:.78em;height:.78em;border:.17em solid;border-radius:50%;vertical-align:-.08em;margin-right:.35em}\n.aviso,.etiqueta,figcaption,footer,.numero{font:700 .78rem/1.4 \"Courier New\",monospace;letter-spacing:.06em;text-transform:uppercase}\n.aviso{border:1px solid;padding:.35rem .6rem}\n.portada{display:grid;grid-template-columns:1.35fr 1fr;gap:5%;align-items:center;padding:clamp(2.5rem,6vw,5.5rem) 0}\nh1,h2,h3,p,figure{margin:0}\nh1,h2{font-weight:900;letter-spacing:-.065em;line-height:.98}\nh1{font-size:clamp(3.25rem,6.7vw,5.7rem);margin:1.2rem 0 1.5rem}\n.respuesta{font-size:clamp(1.25rem,2.2vw,1.7rem);max-width:32ch;line-height:1.28}\nstrong{font-weight:800}\nfigure{position:relative;padding:1.25rem;border:1px solid var(--linea);background:linear-gradient(90deg,transparent 49.9%,#192b2525 50%,transparent 50.1%),linear-gradient(transparent 49.9%,#192b2525 50%,transparent 50.1%)}\nfigure::before,figure::after{content:\"\";position:absolute;width:1rem;height:1rem}\nfigure::before{top:-1px;left:-1px;border-top:3px solid;border-left:3px solid}\nfigure::after{bottom:-1px;right:-1px;border-right:3px solid;border-bottom:3px solid}\nimg{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain}\nfigcaption{margin-top:1rem;font-size:.72rem;letter-spacing:.025em}\n.casos{border-top:3px solid}\n.fila{display:grid;grid-template-columns:3rem 1fr 1.25fr;gap:1.5rem;border-bottom:1px solid var(--linea);padding:1.45rem 1rem}\n.fila:first-child{background:var(--acento)}\n.numero{border:1px solid;border-radius:50%;width:2.35rem;height:2.35rem;display:grid;place-items:center}\nh3{font-size:clamp(1.2rem,2vw,1.5rem);line-height:1.15;letter-spacing:-.035em}\n.fila p{max-width:44ch}\na{display:inline-flex;align-items:center;justify-content:space-between;gap:2rem;background:var(--tinta);color:var(--papel);padding:1rem 1.3rem;margin-top:1.8rem;font-weight:700;text-underline-offset:.25em}\na span{font-size:1.6rem;line-height:1}\na:hover{background:#354c41}\na:focus-visible{outline:4px solid #864100;outline-offset:5px}\n#requisitos{margin:clamp(3.5rem,8vw,7rem) 0 3rem;border-top:2px solid;padding-top:1.2rem;scroll-margin-top:1rem}\n#requisitos:focus-visible{outline:3px solid #864100;outline-offset:5px}\n.preparar{display:grid;grid-template-columns:1fr 1fr;gap:6%;margin-top:2rem}\nh2{font-size:clamp(2.8rem,5vw,4.5rem);max-width:12ch}\nol{margin:0;padding:0;list-style:none;counter-reset:paso}\nli{counter-increment:paso;display:flex;align-items:baseline;gap:1.2rem;border-bottom:1px solid var(--linea);padding:1rem 0;font-size:1.3rem}\nli::before{content:\"0\" counter(paso);font:700 .85rem \"Courier New\",monospace}\n.nota{margin-top:1.5rem;border-left:5px solid;padding-left:1rem}\nfooter{border-top:1px solid;padding:1rem 0 2rem;font-size:.72rem;flex-wrap:wrap}\n@media(max-width:700px){\nmain,header,footer{width:89%}\nheader{padding:1rem 0;gap:.5rem}\n.marca{font-size:1.25rem}\n.aviso{font-size:.66rem;letter-spacing:.025em;padding:.3rem .4rem}\n.portada{display:flex;flex-direction:column;align-items:stretch;gap:1.6rem;padding:2.2rem 0 1.5rem}\nh1{font-size:clamp(2.65rem,11.5vw,4.6rem);margin:.85rem 0 1.2rem}\nfigure{display:flex;align-items:center;gap:1rem;padding:.6rem 1rem;background:none}\nimg{width:25%;max-width:6rem}\nfigcaption{margin:0;max-width:24ch}\n.fila{grid-template-columns:2.15rem 1fr;gap:.45rem .8rem;padding:1.15rem .65rem;align-items:center}\n.numero{width:2rem;height:2rem}\n.fila p{grid-column:2;font-size:1rem}\na{width:100%;gap:.5rem;font-size:1rem}\n.preparar{grid-template-columns:1fr;gap:1rem}\nh2{font-size:2.8rem}\nli{font-size:1.15rem}\n}\n</style>\n</head>\n<body>\n<!-- Dirección creativa V0.2 · TRIAL | Modo exploración | Revisión 01. Ficha única del 13-12-2026. Resolver la admisión antes de preparar la bicicleta. Exploré una portada ilustrada, un árbol de preguntas y una tabla de tres casos. Elijo la tabla por permitir comparar condiciones y reconocer la incertidumbre en móvil y escritorio. La rueda autorizada acompaña sin diagnosticar. F3 queda excluida. Pendientes de revisión independiente la comprensión, el teclado, el foco, el ancho móvil y la recuperación ante dudas. -->\n<header>\n<div class=\"marca\">Taller Ronda</div>\n<div class=\"aviso\">Demo no oficial</div>\n</header>\n<main>\n<section class=\"portada\" aria-labelledby=\"titulo\">\n<div>\n<div class=\"etiqueta\">01 / Tipo de bicicleta</div>\n<h1 id=\"titulo\">¿Revisamos<br>tu bicicleta?</h1>\n<p class=\"respuesta\">En Taller Ronda revisamos <strong>bicicletas urbanas sin motor.</strong></p>\n</div>\n<figure>\n<img src=\"rueda.svg\" alt=\"Esquema de una rueda de bicicleta\" width=\"440\" height=\"440\">\n<figcaption>Esquema de rueda · Solo ilustrativo</figcaption>\n</figure>\n</section>\n<section aria-label=\"Comprueba si tu bicicleta cumple las condiciones\">\n<div class=\"casos\">\n<div class=\"fila\">\n<span class=\"numero\" aria-hidden=\"true\">01</span>\n<h3>Es urbana y no tiene motor</h3>\n<p><strong>Sí, la revisamos.</strong> Consulta qué necesitas anotar.</p>\n</div>\n<div class=\"fila\">\n<span class=\"numero\" aria-hidden=\"true\">02</span>\n<h3>Es eléctrica</h3>\n<p><strong>No la revisamos.</strong> Esto también se aplica a las eléctricas urbanas.</p>\n</div>\n<div class=\"fila\">\n<span class=\"numero\" aria-hidden=\"true\">03</span>\n<h3>No estoy seguro</h3>\n<p><strong>Queda por confirmar.</strong> Comprueba si es urbana y si tiene motor. Si sigues con dudas, deja la decisión pendiente.</p>\n</div>\n</div>\n<a href=\"#requisitos\">Consultar requisitos <span aria-hidden=\"true\">↓</span></a>\n</section>\n<section id=\"requisitos\" tabindex=\"-1\" aria-labelledby=\"preparacion\">\n<div class=\"etiqueta\">02 / Requisitos</div>\n<div class=\"preparar\">\n<h2 id=\"preparacion\">Dos cosas que anotar</h2>\n<div>\n<ol>\n<li><span>El <strong>modelo</strong> de tu bicicleta.</span></li>\n<li><span>El <strong>síntoma</strong> que has notado.</span></li>\n</ol>\n<p class=\"nota\"><strong>No desmontes nada.</strong><br>Describe lo que observas, aunque no sepas la causa.</p>\n</div>\n</div>\n</section>\n</main>\n<footer>\n<span>Taller Ronda</span>\n<span>Demostración local · 13-12-2026</span>\n</footer>\n</body>\n</html>"
+ },
+ "12": {
+  "caso": "coro",
+  "variante": "A",
+  "notas": [
+   10,
+   9,
+   9,
+   9,
+   10,
+   9,
+   8
+  ],
+  "sha256HTML": "06641bccc42953f302f830339cdf2775de9e6c8c9aa649c467716c8ab21a7713",
+  "generacion": {
+   "seconds": 48.5,
+   "usage": {
+    "input_tokens": 16009,
+    "cached_input_tokens": 9600,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2181,
+    "reasoning_output_tokens": 0
+   },
+   "items": [
+    "agent_message"
+   ]
+  },
+  "navegador": {
+   "version": "149.0.7827.55",
+   "bytes": 6424,
+   "errors": [],
+   "views": [
+    {
+     "width": 320,
+     "overflow": 0,
+     "h1": 1,
+     "images": [],
+     "links": [
+      [
+       "#acceso",
+       "Cómo entrar\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#acceso",
+      true,
+      "rgb(163, 56, 38) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 390,
+     "overflow": 0,
+     "h1": 1,
+     "images": [],
+     "links": [
+      [
+       "#acceso",
+       "Cómo entrar\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#acceso",
+      true,
+      "rgb(163, 56, 38) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 768,
+     "overflow": 0,
+     "h1": 1,
+     "images": [],
+     "links": [
+      [
+       "#acceso",
+       "Cómo entrar\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#acceso",
+      true,
+      "rgb(163, 56, 38) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 1440,
+     "overflow": 0,
+     "h1": 1,
+     "images": [],
+     "links": [
+      [
+       "#acceso",
+       "Cómo entrar\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#acceso",
+      true,
+      "rgb(163, 56, 38) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    }
+   ]
+  },
+  "html": "<!doctype html>\n<html lang=\"es\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Coro Eco · Ven a escuchar o a cantar</title>\n<style>\n*{box-sizing:border-box}\n:root{--papel:#f6f2e5;--tinta:#193d33;--lima:#e0f58b;--rojo:#a33826}\nbody{margin:0;background:var(--papel);color:var(--tinta);font-family:Arial,Helvetica,sans-serif}\n.wrap{width:min(1180px,90%);margin:auto}\nheader,footer,.linea{display:flex;align-items:center;justify-content:space-between;gap:1rem}\nheader{padding:1.4rem 0;border-bottom:2px solid}\n.marca{display:flex;align-items:center;gap:.7rem;font-size:1.45rem;font-weight:800;letter-spacing:-.06em}\n.sello{display:flex;align-items:center;width:42px;height:34px}\n.sello i{display:block;width:22px;height:32px;border:2px solid;border-radius:50%;margin-right:-12px;transform:rotate(20deg)}\n.aviso,.etiqueta,.numero{font:700 .75rem/1.4 \"Courier New\",monospace;letter-spacing:.09em;text-transform:uppercase}\n.aviso{border:1px solid;padding:.4rem .65rem;border-radius:2rem;letter-spacing:.035em}\n.hero{display:grid;grid-template-columns:1.17fr 1fr;align-items:center;gap:4%;padding:clamp(3rem,7vw,6.5rem) 0}\n.etiqueta{display:flex;align-items:center;gap:.65rem;margin:0}\n.etiqueta:before{content:\"\";width:.65rem;height:.65rem;border-radius:50%;background:currentColor}\nh1,h2,h3,p{margin:0}\nh1,h2{font-family:Georgia,\"Times New Roman\",serif;font-weight:400;letter-spacing:-.065em}\nh1{font-size:clamp(4rem,7.8vw,7.1rem);line-height:.94;margin:1.5rem 0}\nh1 em{color:var(--rojo);font-weight:400}\n.intro{font-size:clamp(1.1rem,1.65vw,1.4rem);line-height:1.45;max-width:30ch}\na{display:inline-flex;align-items:center;justify-content:space-between;gap:2rem;padding:1rem 1.4rem;margin-top:1.8rem;color:var(--papel);background:var(--tinta);border-radius:3rem;text-decoration:none;font-weight:700}\na span{font-size:1.45rem;line-height:1}\na:hover{background:var(--rojo)}\na:focus-visible{outline:4px solid var(--rojo);outline-offset:5px}\n.partitura{position:relative;isolation:isolate;overflow:hidden;background:var(--tinta);color:var(--papel);border-radius:50% 50% 0 0;padding:12% 8% 8%;min-height:clamp(390px,41vw,515px);display:flex;flex-direction:column;justify-content:flex-end}\n.eco{position:absolute;inset:0;z-index:-1;overflow:hidden;display:grid;place-items:center}\n.eco i{position:absolute;width:var(--d);aspect-ratio:1;border:1px solid var(--lima);border-radius:50%;top:30%;transform:translateY(-50%)}\n.eco i:first-child{background:var(--lima)}\n.opciones{background:var(--tinta);border-top:1px solid var(--lima)}\n.opcion{display:grid;grid-template-columns:2.3rem 1fr;gap:.3rem;padding:1.25rem 0;align-items:baseline}\n.opcion+.opcion{border-top:1px solid #f6f2e56b;padding-bottom:0}\n.numero{color:var(--lima)}\nh3{font-size:clamp(1.65rem,3vw,2.7rem);letter-spacing:-.045em;line-height:1.1}\n.opcion:first-child h3{color:var(--lima)}\n.opcion p{grid-column:2;line-height:1.45;font-size:1rem}\n#acceso{border-top:2px solid;padding:clamp(2rem,4vw,3.5rem) 0;scroll-margin-top:1rem}\n#acceso:focus-visible{outline:3px solid var(--rojo);outline-offset:6px}\nh2{font-size:clamp(3.2rem,6vw,5.4rem);line-height:1}\n.libre{font-weight:700;background:var(--lima);padding:.55rem .85rem;border-radius:2rem;white-space:nowrap;font-size:.95rem}\nol{display:grid;grid-template-columns:1fr 1fr;gap:2rem;list-style:none;padding:0;margin:2rem 0 0}\nli{border-top:1px solid;display:flex;align-items:center;gap:1rem;padding-top:1.4rem;font-size:clamp(1.2rem,2vw,1.65rem);line-height:1.25;letter-spacing:-.025em}\nli b{display:grid;place-items:center;flex:none;width:2.6rem;height:2.6rem;border:1px solid;border-radius:50%;font:italic 1.55rem Georgia,serif}\nfooter{border-top:1px solid;padding:1.4rem 0 2rem;font-size:.98rem;line-height:1.5;flex-wrap:wrap}\nfooter strong{margin-right:.5rem}\n@media(max-width:740px){\n.wrap{width:89%}\nheader{padding:1rem 0}\n.marca{font-size:1.25rem}\n.aviso{font-size:.67rem}\n.hero{grid-template-columns:1fr;gap:2.5rem;padding:2.6rem 0}\nh1{font-size:clamp(3.5rem,13.8vw,6rem);margin:1.1rem 0}\n.partitura{min-height:0;padding:33% 7% 7%;border-radius:50% 50% 0 0 / 40% 40% 0 0}\n.eco i{top:24%}\n.opcion{padding:1rem 0;grid-template-columns:1.9rem 1fr}\n.opcion p{font-size:.96rem}\nol{grid-template-columns:1fr;gap:1.2rem;margin-top:1.5rem}\nli{padding-top:1.2rem}\n.linea{flex-wrap:wrap}\nfooter{display:grid;gap:.4rem}\n}\n</style>\n</head>\n<body>\n<!-- Ficha única del 13-12-2026. Coro Eco debe tranquilizar a quien teme tener que cantar y facilitar la llegada por el patio. Exploré una cartelera de dos opciones y una invitación que abre con el permiso de escuchar. Elegí la invitación para resolver la duda desde el titular. Los círculos evocan el eco y enmarcan ambas formas de participar. El único enlace conduce a los dos pasos de acceso. Fecha y dirección siguen pendientes. -->\n<div class=\"wrap\">\n<header>\n<div class=\"marca\"><span class=\"sello\" aria-hidden=\"true\"><i></i><i></i><i></i></span>Coro Eco</div>\n<span class=\"aviso\">Demo no oficial</span>\n</header>\n<main>\n<section class=\"hero\" aria-labelledby=\"titulo\">\n<div>\n<p class=\"etiqueta\">Coro Eco</p>\n<h1 id=\"titulo\">Puedes venir<br>solo a <em>escuchar.</em></h1>\n<p class=\"intro\">No tienes que cantar. Si te apetece sumar tu voz, también puedes hacerlo.</p>\n<a href=\"#acceso\">Cómo entrar <span aria-hidden=\"true\">↓</span></a>\n</div>\n<div class=\"partitura\">\n<div class=\"eco\" aria-hidden=\"true\">\n<i style=\"--d:9%\"></i><i style=\"--d:19%\"></i><i style=\"--d:29%\"></i><i style=\"--d:39%\"></i><i style=\"--d:49%\"></i><i style=\"--d:59%\"></i><i style=\"--d:69%\"></i><i style=\"--d:79%\"></i><i style=\"--d:89%\"></i><i style=\"--d:99%\"></i><i style=\"--d:109%\"></i><i style=\"--d:119%\"></i>\n</div>\n<div class=\"opciones\">\n<div class=\"opcion\">\n<span class=\"numero\">01</span>\n<h3>Como oyente</h3>\n<p>Escucha al coro sin cantar.</p>\n</div>\n<div class=\"opcion\">\n<span class=\"numero\">02</span>\n<h3>Con tu voz</h3>\n<p>Canta con el coro si quieres.</p>\n</div>\n</div>\n</div>\n</section>\n<section id=\"acceso\" tabindex=\"-1\" aria-labelledby=\"entrada\">\n<div class=\"linea\">\n<h2 id=\"entrada\">Acceso</h2>\n<span class=\"libre\">Sin registro</span>\n</div>\n<ol>\n<li><b aria-hidden=\"true\">1</b>Entra por el patio.</li>\n<li><b aria-hidden=\"true\">2</b>Busca la mesa de orientación.</li>\n</ol>\n</section>\n</main>\n<footer>\n<p><strong>Fecha</strong> Pendiente</p>\n<p><strong>Dirección</strong> Pendiente</p>\n</footer>\n</div>\n</body>\n</html>"
+ },
+ "66": {
+  "caso": "coro",
+  "variante": "B",
+  "notas": [
+   9,
+   6,
+   7,
+   9,
+   8,
+   8,
+   8
+  ],
+  "sha256HTML": "c72363e11bffe25345f4de503b8e234ab29c0dd7dbdbc9476c31ad9eb3d18b7c",
+  "generacion": {
+   "seconds": 48.19,
+   "usage": {
+    "input_tokens": 16401,
+    "cached_input_tokens": 9600,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2115,
+    "reasoning_output_tokens": 0
+   },
+   "items": [
+    "agent_message"
+   ]
+  },
+  "navegador": {
+   "version": "149.0.7827.55",
+   "bytes": 6560,
+   "errors": [],
+   "views": [
+    {
+     "width": 320,
+     "overflow": 0,
+     "h1": 1,
+     "images": [],
+     "links": [
+      [
+       "#acceso",
+       "Cómo entrar\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#acceso",
+      true,
+      "rgb(164, 56, 37) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 390,
+     "overflow": 0,
+     "h1": 1,
+     "images": [],
+     "links": [
+      [
+       "#acceso",
+       "Cómo entrar\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#acceso",
+      true,
+      "rgb(164, 56, 37) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 768,
+     "overflow": 0,
+     "h1": 1,
+     "images": [],
+     "links": [
+      [
+       "#acceso",
+       "Cómo entrar\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#acceso",
+      true,
+      "rgb(164, 56, 37) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 1440,
+     "overflow": 0,
+     "h1": 1,
+     "images": [],
+     "links": [
+      [
+       "#acceso",
+       "Cómo entrar\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#acceso",
+      true,
+      "rgb(164, 56, 37) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    }
+   ]
+  },
+  "html": "<!doctype html>\n<html lang=\"es\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Dirección creativa · TRIAL — Exploración y demo local | Coro Eco</title>\n<style>\n*{box-sizing:border-box}\n:root{--papel:#f6f2e6;--tinta:#192e28;--verde:#d7ed91;--rojo:#a43825}\nhtml{background:var(--papel);color:var(--tinta)}\nbody{margin:0;font-family:Arial,Helvetica,sans-serif}\n.wrap{max-width:1440px;margin:auto;padding:0 clamp(20px,5vw,80px)}\nheader,.meta,footer{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}\n.meta{padding:16px 0;border-bottom:1px solid;font-size:12px;letter-spacing:.04em}\n.meta strong{color:var(--rojo)}\nheader{padding:24px 0}\n.marca{font: bold clamp(32px,4vw,54px)/1 Georgia,serif;letter-spacing:-.065em}\n.marca i{font-weight:400}\n.etiqueta{font-size:12px;letter-spacing:.13em;text-transform:uppercase;font-weight:bold}\n.hero{display:grid;grid-template-columns:1.15fr 1fr;isolation:isolate;border-top:2px solid;border-bottom:2px solid}\n.copy{padding:clamp(36px,6vw,94px) 24px clamp(40px,6vw,90px) 0}\nh1,h2,p{margin:0}\nh1,h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.065em}\nh1{font-size:clamp(64px,8.4vw,126px);line-height:.94;margin:25px 0 28px}\nem{color:var(--rojo);font-weight:400}\n.intro{font-size:clamp(19px,1.8vw,26px);line-height:1.38;max-width:28ch}\na{display:inline-flex;gap:32px;align-items:center;justify-content:space-between;background:var(--tinta);color:var(--papel);padding:19px 23px;margin-top:32px;text-decoration:none;font-weight:700;font-size:17px;border:2px solid var(--tinta)}\na span{font-size:24px;line-height:1}\na:hover{background:var(--verde);color:var(--tinta)}\na:focus-visible{outline:4px solid var(--rojo);outline-offset:5px}\n.partitura{position:relative;display:flex;flex-direction:column;justify-content:center;overflow:hidden;background:var(--verde);border-left:2px solid;padding:64px 0}\n.partitura div{display:flex;align-items:center;gap:12px;width:100%;font:italic clamp(70px,10.6vw,162px)/.96 Georgia,serif;letter-spacing:-.08em;white-space:nowrap}\n.partitura div:before,.partitura div:after{content:\"\";height:1px;background:currentColor;flex:1}\n.partitura div:nth-child(1){padding-right:22%}\n.partitura div:nth-child(2){color:var(--rojo);padding-left:4%}\n.partitura div:nth-child(3){padding-left:29%}\n.partitura small{position:absolute;left:24px;bottom:20px;font:700 11px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase}\n.opciones{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,6vw,90px);padding:clamp(40px,6vw,84px) 0}\n.opciones article{border-top:1px solid;padding-top:16px}\nh2{font-size:clamp(42px,5vw,78px);line-height:1.04}\n.opciones h2{margin:20px 0 12px}\n.opciones p,.pasos p{font-size:19px;line-height:1.5;max-width:36ch}\n#acceso{background:var(--tinta);color:var(--papel);padding:clamp(32px,5vw,72px);display:grid;grid-template-columns:1fr 1.2fr;gap:36px;scroll-margin-top:16px}\n#acceso:focus-visible{outline:4px solid var(--rojo);outline-offset:4px}\n#acceso h2{margin:18px 0}\n#acceso .etiqueta,.numero{color:var(--verde)}\n.pasos{list-style:none;padding:0;margin:0}\n.pasos li{display:grid;grid-template-columns:52px 1fr;align-items:baseline;border-top:1px solid #99ab9e;padding:20px 0;gap:12px}\n.numero{font:italic 30px Georgia,serif}\n.pasos p{font-size:clamp(21px,2.3vw,32px);line-height:1.25}\n.pendiente{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px 40px;border-top:1px solid #99ab9e;padding-top:24px;font-size:16px;line-height:1.5}\nfooter{padding:24px 0 36px;font-size:13px}\n@media(max-width:720px){\n.meta{font-size:11px;gap:8px}\nheader{padding:20px 0}\n.hero,.opciones,#acceso{grid-template-columns:1fr}\n.copy{padding:32px 0 40px}\nh1{font-size:clamp(56px,13.5vw,92px);margin:20px 0}\n.partitura{border-left:0;border-top:2px solid;padding:22px 0 42px}\n.partitura div{font-size:clamp(54px,14vw,90px);line-height:.86}\n.partitura small{left:16px;bottom:13px;font-size:10px}\n.opciones{gap:32px}\n.opciones h2{margin:12px 0}\n#acceso{padding:28px 20px;gap:16px}\n.pasos li{grid-template-columns:36px 1fr;gap:8px}\n.pendiente{flex-direction:column;gap:6px}\na{max-width:100%;gap:20px}\n}\n</style>\n</head>\n<body>\n<!-- Dirección creativa · TRIAL — Exploración y demo local. Ficha del 13-12-2026. Brief: disipar el temor a cantar y facilitar la llegada. A: cartel tipográfico, permiso para escuchar, enlace directo y dos opciones. B: dos columnas de elección y recorrido compartido. C: guía de llegada con participación al final. Elijo A porque responde primero a la barrera, también en móvil. B exige elegir antes de entender y C demora la respuesta. Composición tipográfica propia. Fecha y dirección pendientes. Validación independiente pendiente. -->\n<div class=\"wrap\">\n<div class=\"meta\">\n<span>Dirección creativa · TRIAL — Demo local</span>\n<strong>Demo no oficial</strong>\n</div>\n<header>\n<div class=\"marca\">Coro <i>Eco</i></div>\n<span class=\"etiqueta\">Sin registro</span>\n</header>\n<main>\n<section class=\"hero\" aria-labelledby=\"titulo\">\n<div class=\"copy\">\n<p class=\"etiqueta\">Para quienes prefieren escuchar</p>\n<h1 id=\"titulo\">Puedes<br>venir a<br><em>escuchar.</em></h1>\n<p class=\"intro\">No tienes que cantar. En Coro Eco también puedes participar como oyente.</p>\n<a href=\"#acceso\">Cómo entrar <span aria-hidden=\"true\">↓</span></a>\n</div>\n<div class=\"partitura\" aria-hidden=\"true\">\n<div>Eco</div>\n<div>Eco</div>\n<div>Eco</div>\n<small>Coro Eco</small>\n</div>\n</section>\n<section class=\"opciones\" aria-label=\"Formas de participar\">\n<article>\n<span class=\"etiqueta\">Opción 01</span>\n<h2><em>Escuchar</em></h2>\n<p>Puedes estar como oyente y disfrutar del coro sin cantar.</p>\n</article>\n<article>\n<span class=\"etiqueta\">Opción 02</span>\n<h2>Cantar</h2>\n<p>Si te apetece cantar, también puedes sumar tu voz al coro.</p>\n</article>\n</section>\n<section id=\"acceso\" tabindex=\"-1\" aria-labelledby=\"llegada\">\n<div>\n<p class=\"etiqueta\">Acceso</p>\n<h2 id=\"llegada\">Al llegar</h2>\n<p>No necesitas registrarte.</p>\n</div>\n<ol class=\"pasos\">\n<li><span class=\"numero\" aria-hidden=\"true\">01</span><p>Entra por el patio.</p></li>\n<li><span class=\"numero\" aria-hidden=\"true\">02</span><p>Busca la mesa de orientación.</p></li>\n</ol>\n<div class=\"pendiente\">\n<span><strong>Fecha</strong> · Pendiente de confirmar</span>\n<span><strong>Dirección</strong> · Pendiente de confirmar</span>\n</div>\n</section>\n</main>\n<footer>\n<span>Coro Eco · Demo ficticia</span>\n<span>Ficha del 13 de diciembre de 2026</span>\n</footer>\n</div>\n</body>\n</html>"
+ },
+ "28": {
+  "caso": "coro",
+  "variante": "D",
+  "notas": [
+   10,
+   7,
+   8,
+   10,
+   8,
+   8,
+   8
+  ],
+  "sha256HTML": "74fa7e454e4d7f88fcffe1473c987136912ec3e96b1fde96f62c3036297fe868",
+  "generacion": {
+   "seconds": 48.41,
+   "usage": {
+    "input_tokens": 16448,
+    "cached_input_tokens": 9600,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 2217,
+    "reasoning_output_tokens": 0
+   },
+   "items": [
+    "agent_message"
+   ]
+  },
+  "navegador": {
+   "version": "149.0.7827.55",
+   "bytes": 7037,
+   "errors": [],
+   "views": [
+    {
+     "width": 320,
+     "overflow": 0,
+     "h1": 1,
+     "images": [],
+     "links": [
+      [
+       "#acceso",
+       "Cómo entrar\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#acceso",
+      true,
+      "rgb(164, 54, 40) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 390,
+     "overflow": 0,
+     "h1": 1,
+     "images": [],
+     "links": [
+      [
+       "#acceso",
+       "Cómo entrar\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#acceso",
+      true,
+      "rgb(164, 54, 40) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 768,
+     "overflow": 0,
+     "h1": 1,
+     "images": [],
+     "links": [
+      [
+       "#acceso",
+       "Cómo entrar\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#acceso",
+      true,
+      "rgb(164, 54, 40) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    },
+    {
+     "width": 1440,
+     "overflow": 0,
+     "h1": 1,
+     "images": [],
+     "links": [
+      [
+       "#acceso",
+       "Cómo entrar\n↓"
+      ]
+     ],
+     "notice": true,
+     "animations": 0,
+     "focus": [
+      "#acceso",
+      true,
+      "rgb(164, 54, 40) solid 4px",
+      "none"
+     ],
+     "enter": true,
+     "click": true
+    }
+   ]
+  },
+  "html": "<!doctype html>\n<html lang=\"es\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>Coro Eco · Ven a escuchar</title>\n<style>\n*{box-sizing:border-box}\n:root{--papel:#f5f1e6;--tinta:#192f29;--verde:#c8ed93;--rojo:#a43628}\nbody{margin:0;background:var(--papel);color:var(--tinta);font-family:Arial,Helvetica,sans-serif}\nheader,main,footer{width:min(100% - 48px,1180px);margin:auto}\nheader,footer,.linea{display:flex;align-items:center;justify-content:space-between;gap:16px}\nheader{padding:24px 0;border-bottom:2px solid}\n.marca{font:bold 30px Georgia,serif;letter-spacing:-1.5px}\n.aviso,.etiqueta,.numero,footer{font:600 12px/1.5 'Courier New',monospace;letter-spacing:.06em;text-transform:uppercase}\n.aviso{border:1px solid;padding:5px 9px;text-transform:none}\n.portada{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:5%;padding:64px 0}\nh1,h2,h3,p{margin:0}\nh1,h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;letter-spacing:-.065em}\nh1{font-size:clamp(66px,8.4vw,112px);line-height:.96;margin:22px 0 26px}\nem{color:var(--rojo);font-weight:400}\n.intro{font-size:clamp(18px,1.7vw,23px);line-height:1.45;max-width:29ch}\na{display:inline-flex;align-items:center;justify-content:space-between;gap:36px;margin-top:30px;padding:16px 20px;background:var(--tinta);color:var(--papel);font-weight:bold;font-size:17px;text-decoration:none}\na span{font-size:24px;line-height:1}\na:hover{background:var(--rojo)}\na:focus-visible{outline:4px solid var(--rojo);outline-offset:6px}\n.partitura{position:relative;overflow:hidden;aspect-ratio:1/1;background:var(--verde);border-radius:50% 50% 0 0;display:flex;flex-direction:column;justify-content:center;align-items:center;isolation:isolate}\n.partitura:before{content:\"\";position:absolute;inset:14% 0;background:repeating-linear-gradient(transparent 0 calc(20% - 1px),#192f2940 calc(20% - 1px) 20%);z-index:-1}\n.eco{font:italic clamp(76px,10vw,140px)/.76 Georgia,serif;letter-spacing:-.09em;transform:translateX(-12%)}\n.eco:nth-child(2){transform:translateX(0);color:var(--verde);-webkit-text-stroke:1.5px var(--tinta)}\n.eco:nth-child(3){transform:translateX(12%)}\n.pausa{display:flex;gap:6px;position:absolute;bottom:6%;right:6%}\n.pausa i{display:block;width:6px;height:20px;background:var(--tinta)}\n.voces{display:grid;grid-template-columns:1fr 1fr;border-top:2px solid;border-bottom:2px solid}\n.voz{padding:28px 30px 32px 0}\n.voz+.voz{border-left:1px solid;padding-left:32px}\n.numero{color:var(--rojo)}\nh3{font:400 clamp(32px,4vw,54px)/1.15 Georgia,serif;letter-spacing:-.045em;margin:10px 0}\n.voz p,.paso p,.datos{font-size:18px;line-height:1.45}\n#acceso{padding:68px 0;scroll-margin-top:20px}\n#acceso:focus-visible{outline:3px solid var(--rojo);outline-offset:8px}\nh2{font-size:clamp(54px,7vw,94px);line-height:1.05;margin:12px 0 36px}\n.ruta{background:var(--tinta);color:var(--papel);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px;padding:36px}\n.paso{display:flex;align-items:center;gap:20px}\n.paso b{font:italic 66px/1 Georgia,serif;color:var(--verde)}\n.paso p{font-size:clamp(20px,2.1vw,28px);line-height:1.2}\n.flecha{font-size:36px;color:var(--verde)}\n.datos{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:24px}\n.datos strong{font-weight:600}\nfooter{border-top:1px solid;padding:22px 0 32px;text-transform:none;letter-spacing:0}\n@media(max-width:720px){\nheader,main,footer{width:calc(100% - 36px)}\nheader{padding:18px 0}\n.marca{font-size:26px}\n.aviso{font-size:11px}\n.portada{grid-template-columns:1fr;gap:36px;padding:36px 0}\nh1{font-size:clamp(54px,14vw,88px);margin:16px 0 20px}\na{margin-top:24px}\n.partitura{aspect-ratio:1.65;border-radius:50% 50% 0 0/80% 80% 0 0}\n.eco{font-size:16vw}\n.voces{grid-template-columns:1fr}\n.voz,.voz+.voz{padding:24px 0;border-left:0}\n.voz+.voz{border-top:1px solid}\n#acceso{padding:44px 0}\nh2{margin-bottom:24px}\n.ruta{grid-template-columns:1fr;gap:12px;padding:24px}\n.paso{gap:16px}\n.paso b{font-size:54px}\n.flecha{transform:rotate(90deg);justify-self:start;margin-left:4px;font-size:26px}\n.datos{display:grid;gap:8px;font-size:16px}\nfooter{align-items:flex-start;flex-wrap:wrap}\n}\n</style>\n</head>\n<body>\n<!-- Dirección creativa V0.2 · TRIAL | Modo exploración | Revisión conceptual 01. Ficha 13-12-2026. F1 afirma que escuchar es suficiente. Objetivo: reconocer esa opción y encontrar el acceso. Alternativas: cartel tipográfico con permiso inmediato, díptico de opciones con igual jerarquía o itinerario que abre con el patio. Elijo el cartel porque despeja primero el temor a cantar. F2 permite composición tipográfica propia sin imágenes. F3 excluida. Fecha y dirección pendientes. Sin aprobación de publicación. -->\n<header>\n<div class=\"marca\">Coro Eco</div>\n<span class=\"aviso\">Demo no oficial</span>\n</header>\n<main>\n<section class=\"portada\" aria-labelledby=\"titulo\">\n<div>\n<p class=\"etiqueta\">Coro Eco / La voz es opcional</p>\n<h1 id=\"titulo\">Puedes<br>venir solo a<br><em>escuchar.</em></h1>\n<p class=\"intro\">No tienes que cantar para estar aquí. Puedes venir como oyente, sin registro.</p>\n<a href=\"#acceso\">Cómo entrar <span aria-hidden=\"true\">↓</span></a>\n</div>\n<div class=\"partitura\" aria-hidden=\"true\">\n<div class=\"eco\">Eco</div>\n<div class=\"eco\">Eco</div>\n<div class=\"eco\">Eco</div>\n<div class=\"pausa\"><i></i><i></i></div>\n</div>\n</section>\n<section class=\"voces\" aria-label=\"Dos formas de participar\">\n<div class=\"voz\">\n<span class=\"numero\">01 / Como oyente</span>\n<h3>Escuchar</h3>\n<p>Puedes quedarte en silencio y disfrutar del coro.</p>\n</div>\n<div class=\"voz\">\n<span class=\"numero\">02 / Con tu voz</span>\n<h3>Cantar</h3>\n<p>Si te apetece cantar, también puedes hacerlo.</p>\n</div>\n</section>\n<section id=\"acceso\" tabindex=\"-1\" aria-labelledby=\"entrada\">\n<p class=\"etiqueta\">Acceso / Sin registro</p>\n<h2 id=\"entrada\">Al llegar</h2>\n<div class=\"ruta\">\n<div class=\"paso\">\n<b aria-hidden=\"true\">1</b>\n<p>Entra por el <strong>patio.</strong></p>\n</div>\n<span class=\"flecha\" aria-hidden=\"true\">→</span>\n<div class=\"paso\">\n<b aria-hidden=\"true\">2</b>\n<p>Busca la <strong>mesa de orientación.</strong></p>\n</div>\n</div>\n<div class=\"datos\">\n<p><strong>Fecha</strong> pendiente de confirmar.</p>\n<p><strong>Dirección</strong> pendiente de confirmar.</p>\n</div>\n</section>\n</main>\n<footer>\n<span>Coro Eco · Demo no oficial</span>\n<span>Ficha del 13-12-2026</span>\n</footer>\n<!-- Traspaso a la especificación vigente. Coste previsto bajo, sin dependencias externas. Riesgo principal: confundir la ficha con una convocatoria confirmada. Pendientes revisión web_design_reviewer, accesibilidad y contenido. Probar reconocimiento de la opción oyente, navegación con Tab y Enter, foco, móvil, movimiento reducido y recuperación ante dudas mediante la mesa. Sin ejecución ni mediciones. Bloquear publicación hasta verificar hechos críticos y derechos. Lección contrastable en talleres abiertos: anticipar la posibilidad de observar puede facilitar identificar cómo participar. -->\n</body>\n</html>"
+ }
+}

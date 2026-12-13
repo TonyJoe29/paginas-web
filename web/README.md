@@ -47,6 +47,6 @@ Estos controles tienen alcance local. No aíslan scripts arbitrarios, no detecta
 
 Crea una carpeta hermana de vertice. Conserva su propia especificación. Las instrucciones y perfiles del catálogo son compartidos. Para una demo estática compatible adapta [web.json](../vertice/web.json) con entradas, rutas, presupuestos y nombres de comprobaciones propios. El adaptador actual requiere build.mjs que genere dist, server.mjs que reciba WEB_TEST_PORT y anuncie su URL por IPC, y dos suites en pruebas que consuman WEB_TEST_URL y WEB_RUN_ID. Consulta [el contrato de evidencia](controles.mjs) y los ejemplos en vertice/pruebas. Ejecuta `npm run verify -- nombre-del-sitio`. Para otra tecnología, conserva las revisiones y crea su adaptador específico sin presuponer compatibilidad.
 
-## Dirección creativa (TRIAL V0.1)
+## Dirección creativa (TRIAL V0.2)
 
 Para negocio nuevo, rediseño o dudas de posicionamiento, solicita [web_creative_director](creative-director/README.md) antes del frontend. Si el perfil no aparece, aplica su contrato manualmente. En ajustes menores conserva la dirección aprobada. El responsable integra y los seis perfiles existentes conservan la revisión independiente.
