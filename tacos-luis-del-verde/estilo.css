@@ -1,0 +1,64 @@
+*{box-sizing:border-box}
+body,h1,h2,p,figure,ul{margin:0}
+a{color:inherit;text-underline-offset:.25em}
+nav a, .boton{display:inline-flex;align-items:center;justify-content:center;min-height:46px;text-decoration:none}
+summary{cursor:pointer}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+@media(prefers-reduced-motion:no-preference){
+ html{scroll-behavior:smooth}
+ a,summary{transition:color .2s,background-color .2s}
+ details[open] p{animation:entrada .25s ease-out}
+ @keyframes entrada{from{opacity:.6;transform:translateY(5px)}}
+}
+@font-face{font-family:Anton;src:url(anton.woff2) format("woff2");font-display:swap}
+:root{--negro:#1c1b17;--maiz:#ffcb45;--papel:#fff1ce;--salsa:#fa522e}
+body{background:var(--negro);color:var(--papel);font:18px/1.5 Arial,sans-serif}
+header,footer,nav,.marca{display:flex;align-items:center;justify-content:space-between}
+header,footer{padding:18px 5%;border-bottom:1px solid #ffffff40}
+.marca,.tel,h1,h2,li,.boton{font:400 1.4rem/1 Anton,Impact,sans-serif;text-decoration:none}
+.marca{gap:8px}
+.marca svg{color:var(--salsa)}
+nav{gap:3vw;font-weight:bold;font-size:16px}
+.tel,.mapa{color:var(--maiz)}
+a:hover{text-decoration:underline}
+.hero,#carta,#visita{display:grid;grid-template-columns:1fr 1fr}
+.letras{align-self:center;padding:5vw}
+.folio,.aviso{font:bold 14px/1.4 'Courier New',monospace;text-transform:uppercase;letter-spacing:.1em}
+.folio{color:var(--maiz)}
+h1{font-size:9.25vw;line-height:1.02;margin:2vw 0}
+em{font-style:normal;color:var(--maiz)}
+.intro,#carta p,#visita p{max-width:36ch}
+.boton,.mapa{display:inline-flex;align-items:center;min-height:52px;margin-top:26px;font-size:18px}
+.boton{background:var(--maiz);color:var(--negro);padding:6px 22px;gap:26px;text-transform:uppercase}
+.boton:focus-visible{outline-color:var(--salsa)}
+.boton:hover{background:var(--papel)}
+.mapa{margin-left:5%;font-size:16px}
+figure{position:relative}
+img{position:absolute;width:100%;height:100%;object-fit:cover}
+figcaption{position:absolute;bottom:15px;right:14px;font-size:13px;padding:5px 10px;background:#1c1b17ed}
+.sello{width:23%;position:absolute;top:6%;right:6%;transform:rotate(12deg);fill:var(--salsa)}
+text{font:17px Anton;text-anchor:middle;fill:var(--negro)}
+.aviso{text-align:center;padding-bottom:12px;color:var(--maiz)}
+.aviso:before{content:"";display:block;height:24px;background:repeating-conic-gradient(var(--maiz) 0 25%,transparent 0 50%) 0/24px 24px;margin-bottom:12px}
+#carta,#visita{padding:6vw 5%;gap:5vw}
+#carta{background:var(--papel);color:var(--negro)}
+#carta .folio{color:#a6280c}
+h2{font-size:clamp(42px,6vw,100px);margin:20px 0;text-transform:uppercase}
+ul{padding:0;list-style:none}
+li{font-size:clamp(30px,3vw,60px);border-bottom:2px solid;padding:14px 0}
+li:before{content:"✷";font:22px Arial;color:#a6280c;margin-right:18px}
+summary{padding:14px 0;color:var(--maiz)}
+footer{gap:24px;font-size:14px;border-top:1px solid #ffffff40}
+@media(max-width:740px){
+header{flex-wrap:wrap;padding-bottom:0}
+nav{order:3;width:100%}
+.marca,.tel{font-size:17px}
+.marca svg{width:27px}
+.hero,#carta,#visita{grid-template-columns:1fr}
+.letras{padding:7vw 5%}
+h1{font-size:20vw;margin:18px 0}
+figure{height:75vw}
+.aviso,.folio{font-size:12px}
+.boton{padding:5px 16px;gap:14px}
+#carta,#visita{padding:50px 5%;gap:40px}
+}

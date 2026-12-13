@@ -1,0 +1,475 @@
+{
+  "runId": "fe2b6a164cc5db4c187fe2c59ede5a6b37e20a4b9534dab8767b480dbd998a00",
+  "baseURL": "http://127.0.0.1:49692/",
+  "fecha": "2026-12-13T18:50:34.648Z",
+  "navegador": "149.0.7827.55",
+  "bytes": 321795,
+  "paginas": [
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "ancho": 1440,
+      "lcpMs": 228,
+      "cls": 0,
+      "alt": "Dos tacos de carne asada con limón sobre un plato oscuro",
+      "imagen": 1280,
+      "destinos": [
+        "#inicio",
+        "#carta",
+        "#horario",
+        "#visita",
+        "tel:+526699328736",
+        "#carta",
+        "https://www.google.com/maps/search/?api=1&query=Tacos+Luis+Del+Verde+Mazatl%C3%A1n&query_place_id=ChIJGYextZhTn4YR7TsDkWPEmlk",
+        "https://www.google.com/maps/search/?api=1&query=Tacos+Luis+Del+Verde+Mazatl%C3%A1n&query_place_id=ChIJGYextZhTn4YR7TsDkWPEmlk",
+        "tel:+526699328736",
+        "#inicio"
+      ],
+      "pequenos": [
+        "669 932 8736",
+        "Volver arriba ↑"
+      ]
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "ancho": 768,
+      "lcpMs": 172,
+      "cls": 0,
+      "alt": "Dos tacos de carne asada con limón sobre un plato oscuro",
+      "imagen": 1280,
+      "destinos": [
+        "#inicio",
+        "#carta",
+        "#horario",
+        "#visita",
+        "tel:+526699328736",
+        "#carta",
+        "https://www.google.com/maps/search/?api=1&query=Tacos+Luis+Del+Verde+Mazatl%C3%A1n&query_place_id=ChIJGYextZhTn4YR7TsDkWPEmlk",
+        "https://www.google.com/maps/search/?api=1&query=Tacos+Luis+Del+Verde+Mazatl%C3%A1n&query_place_id=ChIJGYextZhTn4YR7TsDkWPEmlk",
+        "tel:+526699328736",
+        "#inicio"
+      ],
+      "pequenos": [
+        "669 932 8736",
+        "Volver arriba ↑"
+      ]
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "ancho": 390,
+      "lcpMs": 184,
+      "cls": 0,
+      "alt": "Dos tacos de carne asada con limón sobre un plato oscuro",
+      "imagen": 1280,
+      "destinos": [
+        "#inicio",
+        "#carta",
+        "#horario",
+        "#visita",
+        "tel:+526699328736",
+        "#carta",
+        "https://www.google.com/maps/search/?api=1&query=Tacos+Luis+Del+Verde+Mazatl%C3%A1n&query_place_id=ChIJGYextZhTn4YR7TsDkWPEmlk",
+        "https://www.google.com/maps/search/?api=1&query=Tacos+Luis+Del+Verde+Mazatl%C3%A1n&query_place_id=ChIJGYextZhTn4YR7TsDkWPEmlk",
+        "tel:+526699328736",
+        "#inicio"
+      ],
+      "pequenos": [
+        "669 932 8736"
+      ]
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "ancho": 320,
+      "lcpMs": 172,
+      "cls": 0,
+      "alt": "Dos tacos de carne asada con limón sobre un plato oscuro",
+      "imagen": 1280,
+      "destinos": [
+        "#inicio",
+        "#carta",
+        "#horario",
+        "#visita",
+        "tel:+526699328736",
+        "#carta",
+        "https://www.google.com/maps/search/?api=1&query=Tacos+Luis+Del+Verde+Mazatl%C3%A1n&query_place_id=ChIJGYextZhTn4YR7TsDkWPEmlk",
+        "https://www.google.com/maps/search/?api=1&query=Tacos+Luis+Del+Verde+Mazatl%C3%A1n&query_place_id=ChIJGYextZhTn4YR7TsDkWPEmlk",
+        "tel:+526699328736",
+        "#inicio"
+      ],
+      "pequenos": [
+        "669 932 8736"
+      ]
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "ancho": 390,
+      "cls": 0,
+      "alt": "Dos tacos de carne asada con limón sobre un plato oscuro",
+      "imagen": 1280,
+      "destinos": [
+        "#inicio",
+        "#carta",
+        "#horario",
+        "#visita",
+        "tel:+526699328736",
+        "#carta",
+        "https://www.google.com/maps/search/?api=1&query=Tacos+Luis+Del+Verde+Mazatl%C3%A1n&query_place_id=ChIJGYextZhTn4YR7TsDkWPEmlk",
+        "https://www.google.com/maps/search/?api=1&query=Tacos+Luis+Del+Verde+Mazatl%C3%A1n&query_place_id=ChIJGYextZhTn4YR7TsDkWPEmlk",
+        "tel:+526699328736",
+        "#inicio"
+      ],
+      "pequenos": [
+        "669 932 8736"
+      ]
+    }
+  ],
+  "enlaces": [
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#inicio",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#carta",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#horario",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#visita",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "tel:+526699328736",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#carta",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "https://www.google.com/maps/search/?api=1&query=Tacos+Luis+Del+Verde+Mazatl%C3%A1n&query_place_id=ChIJGYextZhTn4YR7TsDkWPEmlk",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "https://www.google.com/maps/search/?api=1&query=Tacos+Luis+Del+Verde+Mazatl%C3%A1n&query_place_id=ChIJGYextZhTn4YR7TsDkWPEmlk",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "tel:+526699328736",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#inicio",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#inicio",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#carta",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#horario",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#visita",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "tel:+526699328736",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#carta",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "https://www.google.com/maps/search/?api=1&query=Tacos+Luis+Del+Verde+Mazatl%C3%A1n&query_place_id=ChIJGYextZhTn4YR7TsDkWPEmlk",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "https://www.google.com/maps/search/?api=1&query=Tacos+Luis+Del+Verde+Mazatl%C3%A1n&query_place_id=ChIJGYextZhTn4YR7TsDkWPEmlk",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "tel:+526699328736",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#inicio",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#inicio",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#carta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#horario",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#visita",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "tel:+526699328736",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#carta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "https://www.google.com/maps/search/?api=1&query=Tacos+Luis+Del+Verde+Mazatl%C3%A1n&query_place_id=ChIJGYextZhTn4YR7TsDkWPEmlk",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "https://www.google.com/maps/search/?api=1&query=Tacos+Luis+Del+Verde+Mazatl%C3%A1n&query_place_id=ChIJGYextZhTn4YR7TsDkWPEmlk",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "tel:+526699328736",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#inicio",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#inicio",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#carta",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#horario",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#visita",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "tel:+526699328736",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#carta",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "https://www.google.com/maps/search/?api=1&query=Tacos+Luis+Del+Verde+Mazatl%C3%A1n&query_place_id=ChIJGYextZhTn4YR7TsDkWPEmlk",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "https://www.google.com/maps/search/?api=1&query=Tacos+Luis+Del+Verde+Mazatl%C3%A1n&query_place_id=ChIJGYextZhTn4YR7TsDkWPEmlk",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "tel:+526699328736",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#inicio",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#inicio",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#carta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#horario",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#visita",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "tel:+526699328736",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#carta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "https://www.google.com/maps/search/?api=1&query=Tacos+Luis+Del+Verde+Mazatl%C3%A1n&query_place_id=ChIJGYextZhTn4YR7TsDkWPEmlk",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "https://www.google.com/maps/search/?api=1&query=Tacos+Luis+Del+Verde+Mazatl%C3%A1n&query_place_id=ChIJGYextZhTn4YR7TsDkWPEmlk",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "tel:+526699328736",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#inicio",
+      "ok": true
+    }
+  ],
+  "errores": [],
+  "interacciones": [
+    {
+      "prueba": "Movimiento reducido",
+      "width": 390,
+      "resultado": {
+        "reduce": true,
+        "fotogramas": 30,
+        "activas": []
+      }
+    },
+    {
+      "prueba": "Movimiento reducido",
+      "width": 320,
+      "resultado": {
+        "reduce": true,
+        "fotogramas": 33,
+        "activas": []
+      }
+    }
+  ],
+  "checks": [
+    "Navegación, destinos, foco y desplegables 1440 JS=true",
+    "Navegación, destinos, foco y desplegables 768 JS=true",
+    "Navegación, destinos, foco y desplegables 390 JS=true",
+    "Navegación, destinos, foco y desplegables 320 JS=true",
+    "Navegación, destinos, foco y desplegables 390 JS=false",
+    "GET /docs/ rechazado",
+    "GET /../package.json rechazado",
+    "POST / rechazado"
+  ],
+  "result": {
+    "vistas": 5,
+    "recorridos": 8,
+    "enlaces": 50,
+    "lcpMax": 228,
+    "clsMax": 0
+  }
+}
