@@ -1,0 +1,24 @@
+{
+  "sitio": "estrato",
+  "runId": "4e54205a-91a5-42fc-bb6c-7472d5f0b140",
+  "inicio": "2026-12-13T03:30:22.957Z",
+  "node": "v22.12.0",
+  "estado": "controles automáticos superados",
+  "fase": "evidencia",
+  "revision": "5cb36bd",
+  "huella": "90d4589409cf055326a5ebdd947eeac09c25e0c0fc5e7ac1545225da5bbe4d15",
+  "paquete": {
+    "archivos": 13,
+    "codigo": 11902,
+    "imagen": 427766
+  },
+  "mediciones": {
+    "vistas": 4,
+    "recorridos": 21,
+    "enlaces": 44,
+    "lcpMax": 216,
+    "clsMax": 0
+  },
+  "navegador": "149.0.7827.55",
+  "fin": "2026-12-13T03:30:51.818Z"
+}

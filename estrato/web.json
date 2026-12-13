@@ -1,0 +1,45 @@
+{
+  "modo": "demo-local",
+  "entradas": [
+    "package.json",
+    "build.mjs",
+    "server.mjs",
+    "src",
+    "img",
+    "pruebas/motor.mjs",
+    "pruebas/browser.mjs",
+    "pruebas/recorridos.mjs"
+  ],
+  "rutas": [
+    "/"
+  ],
+  "presupuesto": {
+    "imagen": 500000,
+    "codigo": 50000,
+    "lcp": 2500,
+    "cls": 0.1
+  },
+  "recorridos": [
+    "404 /no-existe",
+    "404 /src/main.css",
+    "404 /package.json",
+    "404 /privado.ps1",
+    "Cabeceras locales",
+    "CSP de formularios y conexiones",
+    "Tres escenas y retorno",
+    "Cronología",
+    "Patios",
+    "Lámina 3",
+    "Lámina 4",
+    "Lámina 5",
+    "Lámina 6",
+    "Lámina 7",
+    "Lámina 8",
+    "Ampliación contenida",
+    "Restablecer escala",
+    "Servicio obligatorio",
+    "Confirmación de consulta",
+    "Reinicio",
+    "Sin peticiones externas ni envío"
+  ]
+}

@@ -1,0 +1,12 @@
+.casa-archivo{color:#211f1c;background:#f6f5ef;margin:2rem 0;min-width:0;padding:clamp(10px,2vw,28px)}
+.casa-tabs,.casa-pie{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.casa-tabs{padding-bottom:12px}
+.casa-archivo button{cursor:pointer;color:inherit;background:none;border:1px solid #aaa89f;font:500 14px Arial,sans-serif;min-height:44px;min-width:44px;padding:0 12px;border-radius:0;letter-spacing:normal;text-transform:none}
+.casa-archivo button:disabled{opacity:.4;cursor:default}
+.casa-archivo button:hover:not(:disabled),.casa-tabs button[aria-pressed=true]{background:#98351f;color:white;border-color:#98351f}
+.casa-archivo :focus-visible{outline:3px solid #18547e;outline-offset:1px}
+#casa-marco{overflow:auto;height:clamp(220px,55vw,72vh);background:#fff}
+#casa-hoja{display:block;width:100%;height:100%;max-width:none;object-fit:contain}
+.casa-pie{justify-content:space-between;padding:12px 0;font:14px/1.4 Arial,sans-serif;gap:12px;border-bottom:1px solid #aaa89f}
+#casa-nota{font:normal clamp(18px,2vw,26px)/1.36 Arial,sans-serif;color:inherit;max-width:60ch;margin:1em 0 0;text-transform:none;letter-spacing:normal}
+@media(scripting:none){.casa-tabs,.casa-pie div{display:none}}

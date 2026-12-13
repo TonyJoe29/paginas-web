@@ -1,0 +1,700 @@
+{
+  "runId": "4e54205a-91a5-42fc-bb6c-7472d5f0b140",
+  "fecha": "2026-12-13T03:30:23.984Z",
+  "navegador": "149.0.7827.55",
+  "baseURL": "http://127.0.0.1:62372/",
+  "condiciones": "Chromium sin interfaz, servidor local, sin limitación de CPU o red, DPR 1. Tamaños emulados. LCP y CLS de carga. Eventos de laboratorio, sin INP de campo.",
+  "paginas": [
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "titulo": "ESTRATO — Arquitectura y construcción",
+      "idioma": "es",
+      "descripcion": "ESTRATO, estudio ficticio de arquitectura y construcción. Tres lecturas de arquitectura mexicana entre el agua, la vivienda y el clima.",
+      "h1": [
+        "Gran Acuario Mar de Cortés"
+      ],
+      "ancho": 1440,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 204,
+      "cls": 0,
+      "eventos": [],
+      "bytesCarga": 333008
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "titulo": "ESTRATO — Arquitectura y construcción",
+      "idioma": "es",
+      "descripcion": "ESTRATO, estudio ficticio de arquitectura y construcción. Tres lecturas de arquitectura mexicana entre el agua, la vivienda y el clima.",
+      "h1": [
+        "Gran Acuario Mar de Cortés"
+      ],
+      "ancho": 768,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 216,
+      "cls": 0,
+      "eventos": [],
+      "bytesCarga": 761074
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "titulo": "ESTRATO — Arquitectura y construcción",
+      "idioma": "es",
+      "descripcion": "ESTRATO, estudio ficticio de arquitectura y construcción. Tres lecturas de arquitectura mexicana entre el agua, la vivienda y el clima.",
+      "h1": [
+        "Gran Acuario Mar de Cortés"
+      ],
+      "ancho": 390,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "lcpMs": 172,
+      "cls": 0,
+      "eventos": [],
+      "bytesCarga": 333008
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "titulo": "ESTRATO — Arquitectura y construcción",
+      "idioma": "es",
+      "descripcion": "ESTRATO, estudio ficticio de arquitectura y construcción. Tres lecturas de arquitectura mexicana entre el agua, la vivienda y el clima.",
+      "h1": [
+        "Gran Acuario Mar de Cortés"
+      ],
+      "ancho": 390,
+      "altAusente": 0,
+      "camposSinEtiqueta": 0,
+      "bytesCarga": 755332
+    }
+  ],
+  "interacciones": [
+    {
+      "prueba": "Teclado y portada 1440",
+      "resultado": {
+        "foco": "<a class=\"logo\" href=\"#inicio\"><svg width=\"42\" height=\"36\" viewBox=\"0 0 42 36\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M0 10 29 1h13L13 10zm0 ",
+        "initial": "Gran Acuario Mar de Cortés",
+        "eventos": [
+          {
+            "nombre": "keydown",
+            "ms": 16,
+            "id": 2019
+          },
+          {
+            "nombre": "keyup",
+            "ms": 16,
+            "id": 2019
+          },
+          {
+            "nombre": "keydown",
+            "ms": 24,
+            "id": 2026
+          },
+          {
+            "nombre": "keypress",
+            "ms": 24,
+            "id": 2026
+          },
+          {
+            "nombre": "click",
+            "ms": 24,
+            "id": 2026
+          },
+          {
+            "nombre": "keyup",
+            "ms": 40,
+            "id": 2026
+          },
+          {
+            "nombre": "keydown",
+            "ms": 24,
+            "id": 2033
+          },
+          {
+            "nombre": "keypress",
+            "ms": 24,
+            "id": 2033
+          },
+          {
+            "nombre": "keyup",
+            "ms": 24,
+            "id": 2033
+          },
+          {
+            "nombre": "click",
+            "ms": 24,
+            "id": 2033
+          },
+          {
+            "nombre": "pointerdown",
+            "ms": 16,
+            "id": 2040
+          },
+          {
+            "nombre": "pointerup",
+            "ms": 16,
+            "id": 2040
+          },
+          {
+            "nombre": "click",
+            "ms": 16,
+            "id": 2040
+          },
+          {
+            "nombre": "pointerdown",
+            "ms": 24,
+            "id": 2047
+          },
+          {
+            "nombre": "pointerup",
+            "ms": 24,
+            "id": 2047
+          },
+          {
+            "nombre": "click",
+            "ms": 24,
+            "id": 2047
+          },
+          {
+            "nombre": "pointerdown",
+            "ms": 16,
+            "id": 2054
+          },
+          {
+            "nombre": "pointerup",
+            "ms": 16,
+            "id": 2054
+          },
+          {
+            "nombre": "click",
+            "ms": 16,
+            "id": 2054
+          },
+          {
+            "nombre": "pointerdown",
+            "ms": 24,
+            "id": 2061
+          },
+          {
+            "nombre": "pointerup",
+            "ms": 24,
+            "id": 2061
+          },
+          {
+            "nombre": "click",
+            "ms": 24,
+            "id": 2061
+          }
+        ]
+      }
+    },
+    {
+      "prueba": "Teclado y portada 768",
+      "resultado": {
+        "foco": "<a class=\"logo\" href=\"#inicio\"><svg width=\"42\" height=\"36\" viewBox=\"0 0 42 36\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M0 10 29 1h13L13 10zm0 ",
+        "initial": "Gran Acuario Mar de Cortés",
+        "eventos": [
+          {
+            "nombre": "keydown",
+            "ms": 16,
+            "id": 3638
+          },
+          {
+            "nombre": "keypress",
+            "ms": 16,
+            "id": 3638
+          },
+          {
+            "nombre": "click",
+            "ms": 16,
+            "id": 3638
+          },
+          {
+            "nombre": "keyup",
+            "ms": 24,
+            "id": 3638
+          },
+          {
+            "nombre": "keydown",
+            "ms": 24,
+            "id": 3645
+          },
+          {
+            "nombre": "keypress",
+            "ms": 24,
+            "id": 3645
+          },
+          {
+            "nombre": "keyup",
+            "ms": 24,
+            "id": 3645
+          },
+          {
+            "nombre": "click",
+            "ms": 24,
+            "id": 3645
+          },
+          {
+            "nombre": "pointerdown",
+            "ms": 24,
+            "id": 3652
+          },
+          {
+            "nombre": "pointerup",
+            "ms": 24,
+            "id": 3652
+          },
+          {
+            "nombre": "click",
+            "ms": 24,
+            "id": 3652
+          },
+          {
+            "nombre": "pointerdown",
+            "ms": 16,
+            "id": 3659
+          },
+          {
+            "nombre": "pointerup",
+            "ms": 16,
+            "id": 3659
+          },
+          {
+            "nombre": "click",
+            "ms": 16,
+            "id": 3659
+          },
+          {
+            "nombre": "pointerdown",
+            "ms": 16,
+            "id": 3666
+          },
+          {
+            "nombre": "pointerup",
+            "ms": 16,
+            "id": 3666
+          },
+          {
+            "nombre": "click",
+            "ms": 16,
+            "id": 3666
+          },
+          {
+            "nombre": "pointerdown",
+            "ms": 16,
+            "id": 3673
+          },
+          {
+            "nombre": "pointerup",
+            "ms": 16,
+            "id": 3673
+          },
+          {
+            "nombre": "click",
+            "ms": 16,
+            "id": 3673
+          }
+        ]
+      }
+    },
+    {
+      "prueba": "Teclado y portada 390",
+      "resultado": {
+        "foco": "<a class=\"logo\" href=\"#inicio\"><svg width=\"42\" height=\"36\" viewBox=\"0 0 42 36\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M0 10 29 1h13L13 10zm0 ",
+        "initial": "Gran Acuario Mar de Cortés",
+        "eventos": [
+          {
+            "nombre": "keyup",
+            "ms": 16,
+            "id": 7725
+          },
+          {
+            "nombre": "keyup",
+            "ms": 24,
+            "id": 7739
+          },
+          {
+            "nombre": "click",
+            "ms": 24,
+            "id": 7739
+          },
+          {
+            "nombre": "pointerdown",
+            "ms": 16,
+            "id": 7746
+          },
+          {
+            "nombre": "pointerup",
+            "ms": 16,
+            "id": 7746
+          },
+          {
+            "nombre": "click",
+            "ms": 16,
+            "id": 7746
+          },
+          {
+            "nombre": "pointerdown",
+            "ms": 24,
+            "id": 7753
+          },
+          {
+            "nombre": "pointerup",
+            "ms": 24,
+            "id": 7753
+          },
+          {
+            "nombre": "click",
+            "ms": 24,
+            "id": 7753
+          },
+          {
+            "nombre": "pointerdown",
+            "ms": 16,
+            "id": 7760
+          },
+          {
+            "nombre": "pointerup",
+            "ms": 16,
+            "id": 7760
+          },
+          {
+            "nombre": "click",
+            "ms": 16,
+            "id": 7760
+          },
+          {
+            "nombre": "pointerdown",
+            "ms": 16,
+            "id": 7767
+          },
+          {
+            "nombre": "pointerup",
+            "ms": 16,
+            "id": 7767
+          },
+          {
+            "nombre": "click",
+            "ms": 16,
+            "id": 7767
+          }
+        ]
+      }
+    },
+    {
+      "prueba": "Movimiento reducido",
+      "resultado": {
+        "reduce": true,
+        "fotogramas": 331,
+        "activas": []
+      }
+    }
+  ],
+  "errores": [],
+  "enlaces": [
+    {
+      "href": "http://127.0.0.1:62372/#inicio",
+      "ok": true,
+      "width": 1440,
+      "js": true
+    },
+    {
+      "href": "http://127.0.0.1:62372/#indice",
+      "ok": true,
+      "width": 1440,
+      "js": true
+    },
+    {
+      "href": "http://127.0.0.1:62372/#estudio",
+      "ok": true,
+      "width": 1440,
+      "js": true
+    },
+    {
+      "href": "http://127.0.0.1:62372/#servicios",
+      "ok": true,
+      "width": 1440,
+      "js": true
+    },
+    {
+      "href": "http://127.0.0.1:62372/#contacto",
+      "ok": true,
+      "width": 1440,
+      "js": true
+    },
+    {
+      "href": "http://127.0.0.1:62372/#acuario",
+      "ok": true,
+      "width": 1440,
+      "js": true
+    },
+    {
+      "href": "http://127.0.0.1:62372/#casa",
+      "ok": true,
+      "width": 1440,
+      "js": true
+    },
+    {
+      "href": "http://127.0.0.1:62372/#urbina",
+      "ok": true,
+      "width": 1440,
+      "js": true
+    },
+    {
+      "href": "https://tatianabilbao.com/projects/mazatlan-aquarium",
+      "ok": true,
+      "width": 1440,
+      "js": true,
+      "externo": "dominio permitido, sin visita"
+    },
+    {
+      "href": "https://www.debate.com.mx/mazatlan/Meten-el-acelerador-a-construccion-del-nuevo-Acuario-de-Mazatlan-20210520-0017.html",
+      "ok": true,
+      "width": 1440,
+      "js": true,
+      "externo": "dominio permitido, sin visita"
+    },
+    {
+      "href": "https://www.archdaily.com/1022557/urbina-65-house-eparquitectos",
+      "ok": true,
+      "width": 1440,
+      "js": true,
+      "externo": "dominio permitido, sin visita"
+    },
+    {
+      "href": "http://127.0.0.1:62372/#inicio",
+      "ok": true,
+      "width": 768,
+      "js": true
+    },
+    {
+      "href": "http://127.0.0.1:62372/#indice",
+      "ok": true,
+      "width": 768,
+      "js": true
+    },
+    {
+      "href": "http://127.0.0.1:62372/#estudio",
+      "ok": true,
+      "width": 768,
+      "js": true
+    },
+    {
+      "href": "http://127.0.0.1:62372/#servicios",
+      "ok": true,
+      "width": 768,
+      "js": true
+    },
+    {
+      "href": "http://127.0.0.1:62372/#contacto",
+      "ok": true,
+      "width": 768,
+      "js": true
+    },
+    {
+      "href": "http://127.0.0.1:62372/#acuario",
+      "ok": true,
+      "width": 768,
+      "js": true
+    },
+    {
+      "href": "http://127.0.0.1:62372/#casa",
+      "ok": true,
+      "width": 768,
+      "js": true
+    },
+    {
+      "href": "http://127.0.0.1:62372/#urbina",
+      "ok": true,
+      "width": 768,
+      "js": true
+    },
+    {
+      "href": "https://tatianabilbao.com/projects/mazatlan-aquarium",
+      "ok": true,
+      "width": 768,
+      "js": true,
+      "externo": "dominio permitido, sin visita"
+    },
+    {
+      "href": "https://www.debate.com.mx/mazatlan/Meten-el-acelerador-a-construccion-del-nuevo-Acuario-de-Mazatlan-20210520-0017.html",
+      "ok": true,
+      "width": 768,
+      "js": true,
+      "externo": "dominio permitido, sin visita"
+    },
+    {
+      "href": "https://www.archdaily.com/1022557/urbina-65-house-eparquitectos",
+      "ok": true,
+      "width": 768,
+      "js": true,
+      "externo": "dominio permitido, sin visita"
+    },
+    {
+      "href": "http://127.0.0.1:62372/#inicio",
+      "ok": true,
+      "width": 390,
+      "js": true
+    },
+    {
+      "href": "http://127.0.0.1:62372/#indice",
+      "ok": true,
+      "width": 390,
+      "js": true
+    },
+    {
+      "href": "http://127.0.0.1:62372/#estudio",
+      "ok": true,
+      "width": 390,
+      "js": true
+    },
+    {
+      "href": "http://127.0.0.1:62372/#servicios",
+      "ok": true,
+      "width": 390,
+      "js": true
+    },
+    {
+      "href": "http://127.0.0.1:62372/#contacto",
+      "ok": true,
+      "width": 390,
+      "js": true
+    },
+    {
+      "href": "http://127.0.0.1:62372/#acuario",
+      "ok": true,
+      "width": 390,
+      "js": true
+    },
+    {
+      "href": "http://127.0.0.1:62372/#casa",
+      "ok": true,
+      "width": 390,
+      "js": true
+    },
+    {
+      "href": "http://127.0.0.1:62372/#urbina",
+      "ok": true,
+      "width": 390,
+      "js": true
+    },
+    {
+      "href": "https://tatianabilbao.com/projects/mazatlan-aquarium",
+      "ok": true,
+      "width": 390,
+      "js": true,
+      "externo": "dominio permitido, sin visita"
+    },
+    {
+      "href": "https://www.debate.com.mx/mazatlan/Meten-el-acelerador-a-construccion-del-nuevo-Acuario-de-Mazatlan-20210520-0017.html",
+      "ok": true,
+      "width": 390,
+      "js": true,
+      "externo": "dominio permitido, sin visita"
+    },
+    {
+      "href": "https://www.archdaily.com/1022557/urbina-65-house-eparquitectos",
+      "ok": true,
+      "width": 390,
+      "js": true,
+      "externo": "dominio permitido, sin visita"
+    },
+    {
+      "href": "http://127.0.0.1:62372/#inicio",
+      "ok": true,
+      "width": 390,
+      "js": false
+    },
+    {
+      "href": "http://127.0.0.1:62372/#indice",
+      "ok": true,
+      "width": 390,
+      "js": false
+    },
+    {
+      "href": "http://127.0.0.1:62372/#estudio",
+      "ok": true,
+      "width": 390,
+      "js": false
+    },
+    {
+      "href": "http://127.0.0.1:62372/#servicios",
+      "ok": true,
+      "width": 390,
+      "js": false
+    },
+    {
+      "href": "http://127.0.0.1:62372/#contacto",
+      "ok": true,
+      "width": 390,
+      "js": false
+    },
+    {
+      "href": "http://127.0.0.1:62372/#acuario",
+      "ok": true,
+      "width": 390,
+      "js": false
+    },
+    {
+      "href": "http://127.0.0.1:62372/#casa",
+      "ok": true,
+      "width": 390,
+      "js": false
+    },
+    {
+      "href": "http://127.0.0.1:62372/#urbina",
+      "ok": true,
+      "width": 390,
+      "js": false
+    },
+    {
+      "href": "https://tatianabilbao.com/projects/mazatlan-aquarium",
+      "ok": true,
+      "width": 390,
+      "js": false,
+      "externo": "dominio permitido, sin visita"
+    },
+    {
+      "href": "https://www.debate.com.mx/mazatlan/Meten-el-acelerador-a-construccion-del-nuevo-Acuario-de-Mazatlan-20210520-0017.html",
+      "ok": true,
+      "width": 390,
+      "js": false,
+      "externo": "dominio permitido, sin visita"
+    },
+    {
+      "href": "https://www.archdaily.com/1022557/urbina-65-house-eparquitectos",
+      "ok": true,
+      "width": 390,
+      "js": false,
+      "externo": "dominio permitido, sin visita"
+    }
+  ],
+  "capturas": [
+    "inicio-1440.jpg",
+    "inicio-1440-scroll.jpg",
+    "inicio-1440-completa.jpg",
+    "transicion-1440.jpg",
+    "dibujo-1440.jpg",
+    "patio-1440.jpg",
+    "inicio-768.jpg",
+    "inicio-768-scroll.jpg",
+    "inicio-768-completa.jpg",
+    "transicion-768.jpg",
+    "dibujo-768.jpg",
+    "patio-768.jpg",
+    "inicio-390.jpg",
+    "inicio-390-scroll.jpg",
+    "inicio-390-completa.jpg",
+    "transicion-390.jpg",
+    "dibujo-390.jpg",
+    "patio-390.jpg",
+    "inicio-390-sin-js.jpg"
+  ]
+}

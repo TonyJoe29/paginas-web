@@ -1,0 +1,27 @@
+{
+  "runId": "4e54205a-91a5-42fc-bb6c-7472d5f0b140",
+  "baseURL": "http://127.0.0.1:62372/",
+  "checks": [
+    "404 /no-existe",
+    "404 /src/main.css",
+    "404 /package.json",
+    "404 /privado.ps1",
+    "Cabeceras locales",
+    "CSP de formularios y conexiones",
+    "Tres escenas y retorno",
+    "Cronología",
+    "Patios",
+    "Lámina 3",
+    "Lámina 4",
+    "Lámina 5",
+    "Lámina 6",
+    "Lámina 7",
+    "Lámina 8",
+    "Ampliación contenida",
+    "Restablecer escala",
+    "Servicio obligatorio",
+    "Confirmación de consulta",
+    "Reinicio",
+    "Sin peticiones externas ni envío"
+  ]
+}
