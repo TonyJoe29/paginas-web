@@ -34,3 +34,39 @@ Aplicar únicamente al cliente seleccionado. Ubicar en su `docs/creative/` si no
 - Causa, corrección, repetición, regresiones y riesgo residual.
 - Decisión: continuar, corregir, bloquear o rollback. Estado de publicación separado.
 - Lección candidata (en término general, sin datos del cliente), condiciones de transferencia y próxima prueba.
+
+## Ficha compacta para copiar y completar
+
+El responsable elimina campos irrelevantes y enlaza el documento vigente. Una celda sin evidencia queda pendiente. Para un ajuste menor documentar el cambio, su motivo y la regresión a comprobar.
+
+### Investigación y decisión comercial
+[Cliente y revisión] · [fecha, responsable, modo de ejecución y finalidad] · [especificación y checkpoint] · [presupuesto y restricciones]
+
+| ID | Fuente y fecha | Dato / estado y confianza | Impacto en la decisión | Verificación pendiente |
+|---|---|---|---|---|
+| F1 | [origen] | [hecho, afirmación, observación, hipótesis o pendiente] | [mensaje permitido] | [quién y cómo] |
+
+[Audiencia] necesita [tarea] frente a [alternativa]. Barrera [ ]. Oferta y prueba [F…]. Capacidad [ ]. Objetivo [ ]. Acción y destino [ ]. Recuperación si falla [ ]. Proxy y condición de éxito [ ]. Exclusiones y preguntas críticas [ ].
+
+### Auditoría visual
+[Abundante, parcial o ninguno] · [límite de peso] · [alternativa sin imágenes]
+
+| ID y origen fechado | Tipo y derechos / crédito | Uso, recorte móvil, alt | Formato y peso | Elegido o excluido y razón |
+|---|---|---|---|---|
+| R1 [fuente] | [permiso para qué uso] | [función] | [medido o estimado] | [estado] |
+
+Toma pendiente [sujeto, objetivo, encuadre, prioridad y autorización necesaria]. Si no hace falta fotografía, justificarlo. Referencias [URL o boceto propio, fecha, principio y problema que resuelve].
+
+### Dirección y traspaso
+| Opción | Promesa y emoción | Apertura → secuencia → acción | Bocetos móvil y escritorio | Prueba y recursos | Tipo, color y movimiento | Coste y riesgo |
+|---|---|---|---|---|---|---|
+| [A, B o C] | [mensaje con F…] | [orden y navegación] | [dos esquemas] | [F… / R…] | [decisión y motivo] | [dependencias] |
+
+Repetir por alternativa. Ocultar nombre y color al comparar. [Ganadora y descartes] según adecuación, diferenciación, claridad, evidencia, accesibilidad y coste. [Estados de éxito, error y recuperación] · [aceptación medible por tarea y ventana] · [requisitos vigentes] · [bloqueos y aprobación requerida].
+
+### Revisión y aprendizaje
+| Revisión y revisor | Hipótesis y prueba | Antes / después | Causa y corrección | Regresión y riesgo residual |
+|---|---|---|---|---|
+| [fecha y huella] | [escenario, vista y criterio] | [evidencia o P] | [confirmada o hipótesis] | [resultado y límite] |
+
+[Continuar, corregir, bloquear o revertir] · [publicación por separado] · [lección anonimizada, prioridad y condición de transferencia] · [próxima prueba en otro sector].
