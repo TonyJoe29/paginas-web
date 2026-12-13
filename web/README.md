@@ -46,3 +46,7 @@ Estos controles tienen alcance local. No aíslan scripts arbitrarios, no detecta
 ## Otro proyecto web
 
 Crea una carpeta hermana de vertice. Conserva su propia especificación. Las instrucciones y perfiles del catálogo son compartidos. Para una demo estática compatible adapta [web.json](../vertice/web.json) con entradas, rutas, presupuestos y nombres de comprobaciones propios. El adaptador actual requiere build.mjs que genere dist, server.mjs que reciba WEB_TEST_PORT y anuncie su URL por IPC, y dos suites en pruebas que consuman WEB_TEST_URL y WEB_RUN_ID. Consulta [el contrato de evidencia](controles.mjs) y los ejemplos en vertice/pruebas. Ejecuta `npm run verify -- nombre-del-sitio`. Para otra tecnología, conserva las revisiones y crea su adaptador específico sin presuponer compatibilidad.
+
+## Dirección creativa (propuesta V0.1)
+
+Consulta el [handoff Creative Director](creative-director/README.md) para la futura fase de estrategia y dirección artística previa a la implementación. Estado TRIAL: documentación, no agente activo ni dependencia obligatoria.

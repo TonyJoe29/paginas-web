@@ -36,3 +36,7 @@ Mantén fuera del repositorio las credenciales, datos personales, dependencias i
 ## Revisión de entregas web
 
 Desde la raíz, `npm run verify:review` ejecuta pruebas de los controles, verifica la evaluación archivada y comprueba VÉRTICE en una carpeta temporal. No requiere arrancar el sitio a mano. Consulta el [protocolo web](web/README.md), la [evaluación de agentes](web/evals/README.md) y el [último cierre de VÉRTICE](vertice/docs/checkpoint.md).
+
+## Dirección creativa
+
+[Creative Director Agent — documentación y prompt de implementación](web/creative-director/README.md). Propuesta de alcance local en evaluación (TRIAL).
