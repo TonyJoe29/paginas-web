@@ -1,0 +1,298 @@
+[
+  {
+    "id": 31,
+    "browser": "149.0.7827.55",
+    "bytes": 2709,
+    "input": 151,
+    "sha": "9e220ad7fac96951e16589ee2e9016b7bc40325942a61962f01399eab24727b8",
+    "views": [
+      {
+        "width": 320,
+        "overflow": 0,
+        "lcp": 92,
+        "cls": 0,
+        "heights": [
+          54,
+          54
+        ],
+        "names": [
+          "Ver preparación",
+          "Ver preparación"
+        ],
+        "reduce": true,
+        "unique": 0
+      },
+      {
+        "width": 390,
+        "overflow": 0,
+        "lcp": 44,
+        "cls": 0,
+        "heights": [
+          54,
+          54
+        ],
+        "names": [
+          "Ver preparación",
+          "Ver preparación"
+        ],
+        "reduce": true,
+        "unique": 0
+      },
+      {
+        "width": 768,
+        "overflow": 0,
+        "lcp": 40,
+        "cls": 0,
+        "heights": [
+          54,
+          54
+        ],
+        "names": [
+          "Ver preparación",
+          "Ver preparación"
+        ],
+        "reduce": false,
+        "unique": 0
+      },
+      {
+        "width": 1440,
+        "overflow": 0,
+        "lcp": 48,
+        "cls": 0,
+        "heights": [
+          54,
+          54
+        ],
+        "names": [
+          "Ver preparación",
+          "Ver preparación"
+        ],
+        "reduce": false,
+        "unique": 0
+      }
+    ],
+    "ms": 2701
+  },
+  {
+    "id": 64,
+    "browser": "149.0.7827.55",
+    "bytes": 2730,
+    "input": 151,
+    "sha": "7ff8d423c3f4edecf2218e3cfba5edc12e9ae77323c6a22ce1c8205bd9a84b23",
+    "views": [
+      {
+        "width": 320,
+        "overflow": 0,
+        "lcp": 48,
+        "cls": 0,
+        "heights": [
+          54,
+          54
+        ],
+        "names": [
+          "Ver preparación · Cosido",
+          "Ver preparación · Espiral"
+        ],
+        "reduce": true,
+        "unique": 2
+      },
+      {
+        "width": 390,
+        "overflow": 0,
+        "lcp": 40,
+        "cls": 0,
+        "heights": [
+          54,
+          54
+        ],
+        "names": [
+          "Ver preparación · Cosido",
+          "Ver preparación · Espiral"
+        ],
+        "reduce": true,
+        "unique": 2
+      },
+      {
+        "width": 768,
+        "overflow": 0,
+        "lcp": 40,
+        "cls": 0,
+        "heights": [
+          54,
+          54
+        ],
+        "names": [
+          "Ver preparación · Cosido",
+          "Ver preparación · Espiral"
+        ],
+        "reduce": false,
+        "unique": 2
+      },
+      {
+        "width": 1440,
+        "overflow": 0,
+        "lcp": 48,
+        "cls": 0,
+        "heights": [
+          54,
+          54
+        ],
+        "names": [
+          "Ver preparación · Cosido",
+          "Ver preparación · Espiral"
+        ],
+        "reduce": false,
+        "unique": 2
+      }
+    ],
+    "ms": 2518
+  },
+  {
+    "id": 82,
+    "browser": "149.0.7827.55",
+    "bytes": 2714,
+    "input": 153,
+    "sha": "065586383c64d78456476d44db740bf580fbd515624d8a0c02952a138206fbdd",
+    "views": [
+      {
+        "width": 320,
+        "overflow": 0,
+        "lcp": 40,
+        "cls": 0,
+        "heights": [
+          54,
+          54
+        ],
+        "names": [
+          "Ver preparación",
+          "Ver preparación"
+        ],
+        "reduce": true,
+        "unique": 0
+      },
+      {
+        "width": 390,
+        "overflow": 0,
+        "lcp": 40,
+        "cls": 0,
+        "heights": [
+          54,
+          54
+        ],
+        "names": [
+          "Ver preparación",
+          "Ver preparación"
+        ],
+        "reduce": true,
+        "unique": 0
+      },
+      {
+        "width": 768,
+        "overflow": 0,
+        "lcp": 40,
+        "cls": 0,
+        "heights": [
+          54,
+          54
+        ],
+        "names": [
+          "Ver preparación",
+          "Ver preparación"
+        ],
+        "reduce": false,
+        "unique": 0
+      },
+      {
+        "width": 1440,
+        "overflow": 0,
+        "lcp": 44,
+        "cls": 0,
+        "heights": [
+          54,
+          54
+        ],
+        "names": [
+          "Ver preparación",
+          "Ver preparación"
+        ],
+        "reduce": false,
+        "unique": 0
+      }
+    ],
+    "ms": 2579
+  },
+  {
+    "id": 27,
+    "browser": "149.0.7827.55",
+    "bytes": 2733,
+    "input": 153,
+    "sha": "7066a85231edb4b0be9dc409152cf146fe1de2c1d696f8ecb1fa55ab86b1f971",
+    "views": [
+      {
+        "width": 320,
+        "overflow": 0,
+        "lcp": 36,
+        "cls": 0,
+        "heights": [
+          54,
+          54
+        ],
+        "names": [
+          "Ver preparación · Sello",
+          "Ver preparación · Pincel"
+        ],
+        "reduce": true,
+        "unique": 2
+      },
+      {
+        "width": 390,
+        "overflow": 0,
+        "lcp": 40,
+        "cls": 0,
+        "heights": [
+          54,
+          54
+        ],
+        "names": [
+          "Ver preparación · Sello",
+          "Ver preparación · Pincel"
+        ],
+        "reduce": true,
+        "unique": 2
+      },
+      {
+        "width": 768,
+        "overflow": 0,
+        "lcp": 40,
+        "cls": 0,
+        "heights": [
+          54,
+          54
+        ],
+        "names": [
+          "Ver preparación · Sello",
+          "Ver preparación · Pincel"
+        ],
+        "reduce": false,
+        "unique": 2
+      },
+      {
+        "width": 1440,
+        "overflow": 0,
+        "lcp": 44,
+        "cls": 0,
+        "heights": [
+          54,
+          54
+        ],
+        "names": [
+          "Ver preparación · Sello",
+          "Ver preparación · Pincel"
+        ],
+        "reduce": false,
+        "unique": 2
+      }
+    ],
+    "ms": 2567
+  }
+]
