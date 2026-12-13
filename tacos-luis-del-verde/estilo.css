@@ -13,6 +13,8 @@ summary{cursor:pointer}
 @font-face{font-family:Anton;src:url(anton.woff2) format("woff2");font-display:swap}
 :root{--negro:#1c1b17;--maiz:#ffcb45;--papel:#fff1ce;--salsa:#fa522e}
 body{background:var(--negro);color:var(--papel);font:18px/1.5 Arial,sans-serif}
+.fotos{font-size:15px;margin-top:15px}
+.marca,.tel,footer a{display:inline-flex;align-items:center;min-height:44px}
 header,footer,nav,.marca{display:flex;align-items:center;justify-content:space-between}
 header,footer{padding:18px 5%;border-bottom:1px solid #ffffff40}
 .marca,.tel,h1,h2,li,.boton{font:400 1.4rem/1 Anton,Impact,sans-serif;text-decoration:none}
@@ -38,8 +40,8 @@ img{position:absolute;width:100%;height:100%;object-fit:cover}
 figcaption{position:absolute;bottom:15px;right:14px;font-size:13px;padding:5px 10px;background:#1c1b17ed}
 .sello{width:23%;position:absolute;top:6%;right:6%;transform:rotate(12deg);fill:var(--salsa)}
 text{font:17px Anton;text-anchor:middle;fill:var(--negro)}
-.aviso{text-align:center;padding-bottom:12px;color:var(--maiz)}
-.aviso:before{content:"";display:block;height:24px;background:repeating-conic-gradient(var(--maiz) 0 25%,transparent 0 50%) 0/24px 24px;margin-bottom:12px}
+.aviso{text-align:center;padding:9px 3%;background:var(--maiz);color:var(--negro);font-size:12px}
+.hero:after{content:"";display:block;grid-column:1/-1;height:24px;background:repeating-conic-gradient(var(--maiz) 0 25%,transparent 0 50%) 0/24px 24px}
 #carta,#visita{padding:6vw 5%;gap:5vw}
 #carta{background:var(--papel);color:var(--negro)}
 #carta .folio{color:#a6280c}
@@ -50,9 +52,10 @@ li:before{content:"✷";font:22px Arial;color:#a6280c;margin-right:18px}
 summary{padding:14px 0;color:var(--maiz)}
 footer{gap:24px;font-size:14px;border-top:1px solid #ffffff40}
 @media(max-width:740px){
-header{flex-wrap:wrap;padding-bottom:0}
+header{flex-wrap:wrap;padding-block:2px}
+.aviso{letter-spacing:.02em}
 nav{order:3;width:100%}
-.marca,.tel{font-size:17px}
+.marca,.tel{font-size:18px}
 .marca svg{width:27px}
 .hero,#carta,#visita{grid-template-columns:1fr}
 .letras{padding:7vw 5%}

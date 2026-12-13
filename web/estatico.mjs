@@ -64,6 +64,12 @@ try{
       destinos:[...document.links].map(a=>a.getAttribute('href')),
       pequenos:[...document.querySelectorAll('a,summary')].filter(a=>a.getBoundingClientRect().height<24).map(a=>a.innerText)
     }))
+    if(phase==='despues'){
+      assert.deepEqual(info.pequenos,[])
+      const notice=page.getByText(/Concepto independiente/i)
+      assert((await notice.boundingBox()).y<height)
+      if(!taco)assert.equal(await page.locator('#visita a').first().getAttribute('href'),destinations[1])
+    }
     assert(info.imagen && info.alt && info.ancho<=width)
     assert.equal(await page.locator('h1').count(),1)
     assert((await page.innerText('body')).toLowerCase().includes('sitio no oficial'))
@@ -93,6 +99,10 @@ try{
       await page.waitForURL(baseURL+'#'+id)
       await page.waitForFunction(id=>{const r=document.getElementById(id).getBoundingClientRect();return r.top<innerHeight&&r.bottom>0},id)
     }
+    if(phase==='despues'){
+      await page.locator(taco?'.letras .boton':'.circulo').click()
+      await page.waitForURL(baseURL+(taco?'#carta':'#clases'))
+    }
     for(const summary of await page.locator('summary').all()){
       await summary.focus()
       await page.keyboard.press('Enter')
@@ -105,6 +115,7 @@ try{
     if(taco)assert.equal(await page.locator('#carta li').count(),5)
     await page.locator('footer a').click()
     await page.waitForURL(baseURL+'#inicio')
+    if(phase==='despues')await page.waitForFunction(()=>scrollY<=1,null,{timeout:3000})
     if(js&&reduced){
       const resultado=await page.evaluate(()=>window.samples)
       assert(resultado.activas.length===0)
@@ -117,6 +128,7 @@ try{
     assert.equal((await fetch(baseURL+path,{method})).status,404)
     checks.push(method+' /'+path+' rechazado')
   }
+  if(phase==='despues')checks.push('Aviso en portada, acceso principal, regreso y altura mínima de 24 px')
   const cfg={rutas:['/'],presupuesto:{lcp:2500,cls:0.1},recorridos:['GET /docs/ rechazado','POST / rechazado','Navegación, destinos, foco y desplegables 390 JS=false']}
   const result=validarEvidencia(report,{baseURL,runId,checks},cfg)
   writeFileSync(join(dir,'resultado.json'),JSON.stringify({...report,checks,result},null,2)+'\n')

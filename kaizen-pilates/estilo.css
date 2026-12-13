@@ -12,6 +12,7 @@ summary{cursor:pointer}
 }
 :root{--oliva:#394837;--lino:#f7f4eb;--borde:#aaa999}
 body{background:var(--lino);color:var(--oliva);font:18px/1.6 Arial,sans-serif}
+footer a{display:inline-flex;align-items:center;min-height:44px}
 header,footer,section{margin:auto 6vw;display:flex;align-items:center;justify-content:space-between}
 header{display:grid;grid-template-columns:1fr auto 1fr;padding:22px 0;border-bottom:1px solid var(--borde);font-size:15px}
 nav{display:flex;gap:3vw}
@@ -28,7 +29,7 @@ h1{margin:.3vw 0 1.5vw}
 figure{position:relative;margin:0 6vw}
 img{display:block;width:100%;height:clamp(370px,44vw,780px);object-fit:cover;object-position:center 32%;border-radius:45vw 45vw 0 0 / 12vw 12vw 0 0}
 figcaption{text-align:right;padding:10px 0}
-.circulo{position:absolute;bottom:14%;right:6%;border-radius:50%;background:var(--lino);display:grid;place-content:center;text-align:center;width:125px;aspect-ratio:1;text-decoration:none;font:italic 20px Georgia,serif}
+.circulo{position:absolute;bottom:14%;right:6%;border-radius:50%;background:var(--lino);display:grid;place-content:center;text-align:center;width:125px;aspect-ratio:1;text-decoration:none;font:italic 19px Georgia,serif}
 .circulo span{font:26px Arial;margin-top:7px}
 section{padding:7vw 0;align-items:baseline;border-bottom:1px solid var(--borde)}
 section div{width:68%}
@@ -48,7 +49,7 @@ header{font-size:14px;margin:0 4%;padding:15px 0}
 h1{font-size:15vw;margin:10px 0 16px}
 figure{margin:0 4vw}
 img{height:96vw;object-position:37% center}
-.circulo{width:94px;font-size:17px;bottom:18%}
+.circulo{width:98px;font-size:16px;bottom:15%}
 figcaption{font-size:12px}
 section,#visita{display:block;padding-block:56px}
 section div{width:100%;margin-top:24px}

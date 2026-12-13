@@ -1,0 +1,464 @@
+{
+  "runId": "172e82dd79a2cb319de5a41a508a88ed4e089a7eb15e0bb0de6ebacc1258e871",
+  "baseURL": "http://127.0.0.1:57551/",
+  "fecha": "2026-12-13T18:52:08.305Z",
+  "navegador": "149.0.7827.55",
+  "bytes": 116182,
+  "paginas": [
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "ancho": 1440,
+      "lcpMs": 188,
+      "cls": 0,
+      "alt": "Estiramiento en una colchoneta junto a una pared de madera clara",
+      "imagen": 1280,
+      "destinos": [
+        "#estudio",
+        "#visita",
+        "#inicio",
+        "https://www.instagram.com/kaizenpilatesmzt/",
+        "#clases",
+        "https://www.instagram.com/kaizenpilatesmzt/",
+        "https://www.instagram.com/kaizenpilatesmzt/",
+        "tel:+526692303483",
+        "https://www.google.com/maps/search/?api=1&query=Kaizen+Pilates+Mazatl%C3%A1n&query_place_id=ChIJHUmqJWqrmIYRpmstAVa_GsE",
+        "#inicio"
+      ],
+      "pequenos": []
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "ancho": 768,
+      "lcpMs": 144,
+      "cls": 0,
+      "alt": "Estiramiento en una colchoneta junto a una pared de madera clara",
+      "imagen": 1280,
+      "destinos": [
+        "#estudio",
+        "#visita",
+        "#inicio",
+        "https://www.instagram.com/kaizenpilatesmzt/",
+        "#clases",
+        "https://www.instagram.com/kaizenpilatesmzt/",
+        "https://www.instagram.com/kaizenpilatesmzt/",
+        "tel:+526692303483",
+        "https://www.google.com/maps/search/?api=1&query=Kaizen+Pilates+Mazatl%C3%A1n&query_place_id=ChIJHUmqJWqrmIYRpmstAVa_GsE",
+        "#inicio"
+      ],
+      "pequenos": []
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "ancho": 390,
+      "lcpMs": 108,
+      "cls": 0,
+      "alt": "Estiramiento en una colchoneta junto a una pared de madera clara",
+      "imagen": 1280,
+      "destinos": [
+        "#estudio",
+        "#visita",
+        "#inicio",
+        "https://www.instagram.com/kaizenpilatesmzt/",
+        "#clases",
+        "https://www.instagram.com/kaizenpilatesmzt/",
+        "https://www.instagram.com/kaizenpilatesmzt/",
+        "tel:+526692303483",
+        "https://www.google.com/maps/search/?api=1&query=Kaizen+Pilates+Mazatl%C3%A1n&query_place_id=ChIJHUmqJWqrmIYRpmstAVa_GsE",
+        "#inicio"
+      ],
+      "pequenos": []
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "ancho": 320,
+      "lcpMs": 116,
+      "cls": 0,
+      "alt": "Estiramiento en una colchoneta junto a una pared de madera clara",
+      "imagen": 1280,
+      "destinos": [
+        "#estudio",
+        "#visita",
+        "#inicio",
+        "https://www.instagram.com/kaizenpilatesmzt/",
+        "#clases",
+        "https://www.instagram.com/kaizenpilatesmzt/",
+        "https://www.instagram.com/kaizenpilatesmzt/",
+        "tel:+526692303483",
+        "https://www.google.com/maps/search/?api=1&query=Kaizen+Pilates+Mazatl%C3%A1n&query_place_id=ChIJHUmqJWqrmIYRpmstAVa_GsE",
+        "#inicio"
+      ],
+      "pequenos": []
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "ancho": 390,
+      "cls": 0,
+      "alt": "Estiramiento en una colchoneta junto a una pared de madera clara",
+      "imagen": 1280,
+      "destinos": [
+        "#estudio",
+        "#visita",
+        "#inicio",
+        "https://www.instagram.com/kaizenpilatesmzt/",
+        "#clases",
+        "https://www.instagram.com/kaizenpilatesmzt/",
+        "https://www.instagram.com/kaizenpilatesmzt/",
+        "tel:+526692303483",
+        "https://www.google.com/maps/search/?api=1&query=Kaizen+Pilates+Mazatl%C3%A1n&query_place_id=ChIJHUmqJWqrmIYRpmstAVa_GsE",
+        "#inicio"
+      ],
+      "pequenos": []
+    }
+  ],
+  "enlaces": [
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#estudio",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#visita",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#inicio",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "https://www.instagram.com/kaizenpilatesmzt/",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#clases",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "https://www.instagram.com/kaizenpilatesmzt/",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "https://www.instagram.com/kaizenpilatesmzt/",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "tel:+526692303483",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "https://www.google.com/maps/search/?api=1&query=Kaizen+Pilates+Mazatl%C3%A1n&query_place_id=ChIJHUmqJWqrmIYRpmstAVa_GsE",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#inicio",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#estudio",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#visita",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#inicio",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "https://www.instagram.com/kaizenpilatesmzt/",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#clases",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "https://www.instagram.com/kaizenpilatesmzt/",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "https://www.instagram.com/kaizenpilatesmzt/",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "tel:+526692303483",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "https://www.google.com/maps/search/?api=1&query=Kaizen+Pilates+Mazatl%C3%A1n&query_place_id=ChIJHUmqJWqrmIYRpmstAVa_GsE",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#inicio",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#estudio",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#visita",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#inicio",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "https://www.instagram.com/kaizenpilatesmzt/",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#clases",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "https://www.instagram.com/kaizenpilatesmzt/",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "https://www.instagram.com/kaizenpilatesmzt/",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "tel:+526692303483",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "https://www.google.com/maps/search/?api=1&query=Kaizen+Pilates+Mazatl%C3%A1n&query_place_id=ChIJHUmqJWqrmIYRpmstAVa_GsE",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#inicio",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#estudio",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#visita",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#inicio",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "https://www.instagram.com/kaizenpilatesmzt/",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#clases",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "https://www.instagram.com/kaizenpilatesmzt/",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "https://www.instagram.com/kaizenpilatesmzt/",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "tel:+526692303483",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "https://www.google.com/maps/search/?api=1&query=Kaizen+Pilates+Mazatl%C3%A1n&query_place_id=ChIJHUmqJWqrmIYRpmstAVa_GsE",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#inicio",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#estudio",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#visita",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#inicio",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "https://www.instagram.com/kaizenpilatesmzt/",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#clases",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "https://www.instagram.com/kaizenpilatesmzt/",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "https://www.instagram.com/kaizenpilatesmzt/",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "tel:+526692303483",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "https://www.google.com/maps/search/?api=1&query=Kaizen+Pilates+Mazatl%C3%A1n&query_place_id=ChIJHUmqJWqrmIYRpmstAVa_GsE",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#inicio",
+      "ok": true
+    }
+  ],
+  "errores": [],
+  "interacciones": [
+    {
+      "prueba": "Movimiento reducido",
+      "width": 390,
+      "resultado": {
+        "reduce": true,
+        "fotogramas": 48,
+        "activas": []
+      }
+    },
+    {
+      "prueba": "Movimiento reducido",
+      "width": 320,
+      "resultado": {
+        "reduce": true,
+        "fotogramas": 50,
+        "activas": []
+      }
+    }
+  ],
+  "checks": [
+    "Navegación, destinos, foco y desplegables 1440 JS=true",
+    "Navegación, destinos, foco y desplegables 768 JS=true",
+    "Navegación, destinos, foco y desplegables 390 JS=true",
+    "Navegación, destinos, foco y desplegables 320 JS=true",
+    "Navegación, destinos, foco y desplegables 390 JS=false",
+    "GET /docs/ rechazado",
+    "GET /../package.json rechazado",
+    "POST / rechazado",
+    "Aviso en portada, acceso principal, regreso y altura mínima de 24 px"
+  ],
+  "result": {
+    "vistas": 5,
+    "recorridos": 9,
+    "enlaces": 50,
+    "lcpMax": 188,
+    "clsMax": 0
+  }
+}

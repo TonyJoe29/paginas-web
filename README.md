@@ -5,6 +5,10 @@ Catálogo privado de sitios web. Cada carpeta conserva su propio código, recurs
 | Proyecto | Sector | Estado | Entrega |
 | --- | --- | --- | --- |
 | [VÉRTICE](vertice/) | Arquitectura y construcción | Demo local verificada | [Guía](vertice/README.md) · [Pruebas](vertice/docs/VERIFICACION.md) · [Presentación](vertice/Presentacion.html) |
+| [Tacos Luis Del Verde](tacos-luis-del-verde/) | Taquería | Concepto no oficial | [Guía y fuentes](tacos-luis-del-verde/README.md) · [Pruebas](tacos-luis-del-verde/docs/checkpoint.md) |
+| [Kaizen Pilates](kaizen-pilates/) | Pilates | Concepto no oficial | [Guía y fuentes](kaizen-pilates/README.md) · [Pruebas](kaizen-pilates/docs/checkpoint.md) |
+
+[Comparación de los cuatro experimentos de Mazatlán](web/MAZATLAN.md)
 
 ## VÉRTICE
 
