@@ -83,8 +83,8 @@ export const cronicas = [
       ],[6]],
       ['aguachile','El aguachile','Cocina · Mariscos','¿Qué acompaña al camarón?',[
         'En una carta recogida por el portal municipal, el aguachile de camarón lleva chile serrano, cebolla morada y pepino. Fíjate en el contraste entre el picor del chile y la frescura del pepino.',
-        'Es una versión entre muchas. Pregunta por la preparación de la casa y el nivel de picante antes de elegir.'
-      ],[20]],
+        'En el Malecón también se sirven ceviches. Pregunta por el pescado o marisco del día y cómo lo preparan en esa casa. ¿Qué cambia entre su ceviche y su aguachile?'
+      ],[20,29]],
       ['acuario','El acuario','Gran Acuario Mazatlán · Mar de Cortés','¿Qué hay bajo la superficie?',[
         'El Gran Acuario presenta hábitats del Mar de Cortés en tres ámbitos, Costa, Tierra y Mar. Elige uno y observa qué refugios encuentran allí los animales.',
         'La exhibición permite mirar de cerca esos ambientes. No anticipa qué especies verás en una playa concreta.'

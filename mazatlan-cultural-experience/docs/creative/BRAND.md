@@ -1,3 +1,43 @@
+# MZ-B2 · A la vuelta del mar · Aprobada
+
+El usuario aprobó expresamente el territorio A y BRAND.md MZ-B2 el 14 de diciembre de 2026. Autoriza la fase II de exploración y prototipos locales. Se conserva el expediente de decisión. B queda descartado. Implementación y publicación pendientes de autorización independiente.
+
+# Mazatlán V2 · BRAND MZ-B2 · Propuesta para decisión humana
+
+14 de diciembre de 2026 · [MZ2-01](CLIENT_BRIEF.md) · [Fotografías y créditos](v2/CREDITOS.md) · [Auditoría y revisión](v2/AUDITORIA.md)
+
+**Recomendación A · A la vuelta del mar.** Conservar de Ciudad en celebración la mirada de cronista, la separación de archivo y programa, la banda con relato propio y la independencia editorial. Reemplazar el predominio de Impact, los destellos y la fiesta como argumento permanente. La celebración sigue teniendo su espacio. MZ-B1 continúa vigente exclusivamente en V1. Ninguna opción constituye una marca municipal.
+
+## A · A la vuelta del mar
+
+[Lámina A](v2/A.jpg) · [Original de composición](v2/A.html)
+
+Para quien llega por la playa y aún no sabe por qué ir al Centro. La guía propone reconocer la ciudad por las formas que se repiten al caminar. La curva y el pretil de Olas Altas en P01 dan paso al giro de la fachada azul en P04. P61 permite leer las huellas en paralelo al dibujo del pavimento. Es una asociación visual, sin promesa de ruta continua.
+
+Personalidad observadora, cercana y precisa. Busca curiosidad y confianza. «La curva de Olas Altas se pierde entre las fachadas. En el Centro, una esquina azul invita a doblar otra vez». Primero la escena, luego su vínculo local y finalmente la fuente y la fecha. Mantener horizonte, gestos pequeños y sombras. Alternar planos abiertos y detalles. Usar el perfil de la costa como línea secundaria solo si aclara una relación.
+
+Georgia de ancho natural para relato, cursiva para un énfasis y Arial para datos. Marfil #F7F3EA de soporte, tinta #163844 en lectura, azul #226878 en topónimos y terracota #99452F en énfasis. El azul de la esquina y los tonos del paseo orientan esta interpretación. En deporte mostrar la relación entre estadio y ciudad, en pesca conservar la escala del barco y en fiestas identificar el lugar donde se espera.
+
+## B · La ciudad que se reúne
+
+[Lámina B revisada](v2/B.jpg) · [Original de composición](v2/B.html)
+
+Para quien vuelve y quiere entender la vida colectiva fuera de temporada. Refina Ciudad en celebración a través de gestos compartidos. P03, P62 y P20 documentan tres momentos independientes. Evitar sugerir que la misma banda tocó para ese público. «Antes del desfile también hay historia. Empieza entre quienes esperan».
+
+Voz coral y expresiva en tercera persona. Busca cercanía y ganas de participar. Primero el gesto, después el contexto y la fecha. Secuencias con personas, espacio alrededor de los instrumentos y ritmo entre grupo y detalle. En el mercado buscar un intercambio, en béisbol la grada ocupada y en historia una reunión documentada. Evitar voces atribuidas sin permiso.
+
+Palatino Linotype para la narración, Segoe UI para fechas y lectura. Berenjena #40243A con papel #FAF1E4, ocre #D9A849 sobre berenjena y ladrillo #9E342C sobre papel para acontecimientos. La memoria cromática de MZ-B1 enlaza con el archivo festivo.
+
+## Condiciones de la decisión
+
+Ambas láminas emplean fuentes locales sin distribuirlas. El agente sugirió Source Serif 4 y Source Sans 3 para A, Alegreya y Atkinson Hyperlegible para B. Se priorizan aquí las combinaciones visibles y disponibles. No se aprobó descargar fuentes. Mantener color documental, sin montajes que mezclen épocas, sin ilustración sustitutiva ni logotipos de terceros. Las fechas pertenecen a las fichas.
+
+A tiene evidencia más consistente durante todo el año. B tiene una escena de espera especialmente expresiva, pero necesita mayor cobertura de reuniones cotidianas. Reconsiderar la recomendación si viajeros recuerdan mejor un lugar y eligen una actividad con B, y si se consiguen imágenes de público y mesa. El responsable editorial verificará fuentes y permisos. El usuario decide territorio o revisión. Pendientes validación humana y autorización para dirección creativa.
+
+---
+
+## Expediente histórico V1
+
 # Mazatlán · BRAND MZ-B1
 
 **Aprobada por el usuario el 14 de diciembre de 2026 · territorio B · Ciudad en celebración**. Alcance exclusivo de exploración digital en fase II. [CLIENT_BRIEF MZ-01](CLIENT_BRIEF.md) · 1e93a12 · Estrategia de marca V1.0 TRIAL y edición del responsable. Referencias F del brief consultadas en la misma fecha.

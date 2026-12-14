@@ -1,3 +1,15 @@
+# Fase III · Inventario vigente
+
+[20 fotografías documentales](v2/contacto-v2.jpg) · [Créditos](v2/CREDITOS.md) · [Datos verificables](v2/inventario.json). Los seis originales adicionales cubren Faro, Carnaval, fútbol, Acuario, Catedral y Teatro. Adaptaciones WebP reproducibles mediante preparar-fotos.mjs. La ficha F29 de [Visit Mazatlán](https://visitmazatlan.mx/turismo-lgbt/) aporta contexto sobre ceviches y aguachiles del Malecón. No se reprodujo material del portal.
+
+# Mazatlán V2 · Selección fotográfica para marca
+
+[Contacto de 14 fotografías](v2/contacto.jpg) · [Créditos y restricciones](v2/CREDITOS.md) · [Inventario reproducible](v2/inventario.json) · [Cobertura pendiente](v2/AUDITORIA.md)
+
+Selección del 14 de diciembre de 2026 para evaluación interna de marca. La aprobación visual final sigue pendiente. Los originales están separados de la demo y del presupuesto de entrega. Debajo se conserva el inventario histórico sin cambios.
+
+---
+
 # Inventario visual · MZ-B1 · 14 diciembre 2026
 
 ## Fase IV · consultas para visitantes

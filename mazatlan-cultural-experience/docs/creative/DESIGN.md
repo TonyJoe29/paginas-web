@@ -1,3 +1,69 @@
+# MZ-D2.2 · Decisión vigente
+
+14 de diciembre de 2026. El usuario aprobó expresamente 01, ¿Mar o plaza?, DESIGN.md MZ-D2.2 y el presupuesto fotográfico indicado en esta revisión. La autorización abarca la implementación local de V2. Las propuestas 02 y 03 permanecen como alternativas históricas. Se conserva el documento evaluado a continuación.
+
+[Implementación y verificaciones de fase III](../fase-iii-v2/INFORME.md)
+
+# Mazatlán · MZ-D2.2 · Dirección en evaluación
+
+14 diciembre 2026 · [MZ-B2 A aprobado](BRAND.md) · [MZ2-01](CLIENT_BRIEF.md) · [14 referencias](v2/direccion/REFERENCIAS.md) · [Resultados](v2/direccion/REVISION.md)
+
+**Recomendación condicional 01.** El visitante puede decidir al primer vistazo qué hacer desde Olas Altas. 03 ganaría prioridad si usuarios encuentran un destino con la misma facilidad y reconocen mejor los lugares. 02 conviene cuando la finalidad principal es leer una historia. La decisión humana debe identificar propuesta, versión, reservas de imágenes y presupuesto. Ninguna autoriza publicar.
+
+## Tres muestras navegables
+
+Abrir los HTML locales conservando la carpeta de fotografías. La misma tarea permite comparar la experiencia de elegir la Machado, descubrir un motivo cultural y consultar una fuente. La comparación se limita al corredor costa, Centro y plaza. No representa un trayecto geográfico comprobado.
+
+| Propuesta | Apertura escritorio y móvil | Decisión escritorio y móvil |
+|---|---|---|
+| [01 · ¿Mar o plaza?](v2/direccion/01.html) | [1440](v2/direccion/01-1440-inicio.jpg) · [390](v2/direccion/01-390-inicio.jpg) | [1440](v2/direccion/01-1440-plaza.jpg) · [390](v2/direccion/01-390-plaza.jpg) |
+| [02 · La calle dobla](v2/direccion/02.html) | [1440](v2/direccion/02-1440-inicio.jpg) · [390](v2/direccion/02-390-inicio.jpg) | [1440](v2/direccion/02-1440-plaza.jpg) · [390](v2/direccion/02-390-plaza.jpg) |
+| [03 · Mira dos veces](v2/direccion/03.html) | [1440](v2/direccion/03-1440-inicio.jpg) · [390](v2/direccion/03-390-inicio.jpg) | [1440](v2/direccion/03-1440-plaza.jpg) · [390](v2/direccion/03-390-plaza.jpg) |
+
+### 01 · Guía de elección · Comercial
+
+Foto y dos decisiones simultáneas. En móvil, imagen horizontal antes de la pregunta. Seguir junto al agua conduce a las huellas del Malecón y a una propuesta de observación. Descubrir el Centro abre la esquina azul, contexto patrimonial desplegable y visita a la Machado. Desde la plaza se puede consultar el portal o cambiar de paseo. La cabecera permite saltar a la Machado. El criterio comercial es una elección informada sin venta. Mantenimiento bajo, riesgo de que dos destinos parezcan toda la oferta.
+
+### 02 · Crónica fotográfica · Editorial
+
+Plano abierto de Olas Altas, pausa en las huellas, corte a la esquina azul y cambio de luz bajo los árboles. Avance manual, tres capítulos con acceso directo y detalle de costa dentro del primero. El cierre separa relato y preparación de visita mediante un desplegable. En móvil la fotografía del inicio queda sobre la tinta, sin texto sobre el paisaje. Mayor continuidad y peso visual en escritorio. Requiere editar encuadre por pantalla y mantener accesos directos para quien quiera ir a la plaza.
+
+### 03 · Explorador de detalles · Experimental
+
+Dos ventanas asimétricas enlazan fragmentos con la escena completa. La arena lleva del Malecón a Olas Altas. Los arcos abren el Centro y una comparación de sombras con la Machado. El índice ofrece cuatro destinos por nombre. El díptico asocia formas, sin sugerir que ambos edificios sean contiguos. La ampliación cambia en foco o puntero cuando se admite movimiento. En táctil basta pulsar. Mayor diferenciación y coste de preparar recortes y relaciones. Riesgo de que la exploración retrase la decisión.
+
+## Contrato común y arquitectura propuesta
+
+| Invariante MZ-B2 | Decisión | Comprobación |
+|---|---|---|
+| Partir de una escena | Costa P01 o detalle P61 y P04, antes de explicar | Identificar sujeto en móvil y escritorio |
+| Cronista preciso | Mostrar gesto, relación y fecha. Separar interpretación de archivo | Consultar contexto de 2001 y distinguir foto de 2005 de programa actual |
+| Georgia y Arial | Georgia regular e itálica en títulos, Arial en acciones y créditos | Texto ampliado y foco en cuatro anchos |
+| Color documental | Marfil #F7F3EA y tinta #163844, azul #226878 para orientación, terracota #99452F para énfasis. Tono claro #F1B395 en fondo oscuro | Verificar contraste sobre cada foto antes de producción |
+| Independencia | Enlace de contexto y autoría por toma, sin venta, música automática ni aval | Volver al inicio sin salir del prototipo |
+
+La futura navegación agrupará descubrir, explorar temas, preparar visita y consultar fuentes. En 01 mandan decisiones por interés, en 02 capítulos y en 03 relaciones entre fotografías. Cada entrada deberá desembocar en un lugar específico y un paso de planificación. Evitar el listado indiferenciado de V1.
+
+| Área futura | Forma de explorar | Decisión y evidencia |
+|---|---|---|
+| Puerto e historia | Cronología fechada y panorámica P08, P15 | Reconocer transformaciones. Comparación solo con encuadres equivalentes |
+| Carnaval y tradiciones | Secuencia de espera P03, desfile, coronaciones y Combate Naval. Semana de la Moto separada | Distinguir archivo y programa del organizador F27 |
+| Música | Formación en P20 y perfiles documentados de El Recodo, Cruz Lizárraga y Pedro Infante | Explorar contexto y fuentes sin atribuir la banda de la foto |
+| Arquitectura | Detalle y conjunto de Malecón, Centro, Machado, Mercado, Teatro, Catedral, Faro y Acuario | Elegir lugar y consultar recinto. P04, P11, P36, P61 disponibles |
+| Deporte | Alternar escala de estadio P27 y acción P14. Distinguir Venados, fútbol, surf y carrera | Comprobar evento y sede en fuente vigente |
+| Mesa y vida local | Relación temática entre embarcación P24, mercado P36 y aguachile P50 | Buscar un sabor sin prometer procedencia del plato ni oferta de negocio |
+| Visita | Selección por tema, puntos de observación y consulta oficial | Sin horarios, reservas, tiempos de traslado ni accesibilidad inferida |
+
+## Fotografía y técnica
+
+**PREPARADO para las tres muestras locales.** Aperturas P01 de 2015 y P61 de 2009 con P04 de 2021. Cierre P11 de 2005. Mantener curva, arcos, huellas y cubierta del quiosco. Textos alternativos descriptivos y enlaces independientes de la imagen. [Fichas y condiciones](v2/CREDITOS.md) y [dimensiones y huellas](v2/inventario.json). El resto del sitio requiere resolver las [carencias de cobertura](v2/AUDITORIA.md) antes de aceptar sus escenas. Un cambio de uso o destino reabre el control.
+
+Hipótesis para aprobación futura de 01. Conservar generación estática y enlaces nativos. Comparar imágenes adaptativas de 480, 960 y 1600 px sin precargar las demás escenas. El archivo P01 de 7 516 262 B excede el límite actual de 65 000 B. Proponer como máximo 180 000 B para apertura móvil y 320 000 B en escritorio, 120 000 B por secundaria y 450 000 B de imágenes iniciales en total. Propuesta sin medición de compresión, pendiente de ensayo visual y autorización local. Mantener código 12 000 B según adaptador, LCP 2500 ms y CLS 0,1. Si no se acepta el cambio, ensayar el límite original y volver a decisión si se pierde reconocimiento. No se ha modificado web.json.
+
+---
+
+## Expediente V1 · MZ-D1
+
 # Mazatlán · Ciudad en celebración
 
 **MZ-D1 · Aprobada el 14 de diciembre de 2026 por el usuario · 02, Olas Altas, tres tiempos**  

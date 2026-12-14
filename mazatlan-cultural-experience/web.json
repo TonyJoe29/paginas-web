@@ -4,10 +4,12 @@
     "build.mjs",
     "contenido.mjs",
     "fuentes.json",
-    "arte",
     "estilo.css",
     "server.mjs",
-    "pruebas"
+    "pruebas",
+    "medios",
+    "docs/creative/v2/inventario.json",
+    "preparar-fotos.mjs"
   ],
   "rutas": [
     "/",
@@ -16,13 +18,19 @@
     "/orilla.html",
     "/deporte.html",
     "/paseos.html",
-    "/fuentes.html"
+    "/fuentes.html",
+    "/costa.html",
+    "/historia.html",
+    "/fiestas.html"
   ],
   "presupuesto": {
     "codigo": 12000,
-    "imagen": 65000,
+    "imagen": 320000,
     "lcp": 2500,
-    "cls": 0.1
+    "cls": 0.1,
+    "movil": 180000,
+    "secundaria": 120000,
+    "inicial": 450000
   },
   "recorridos": [
     "índice y retorno",

@@ -1,3 +1,17 @@
+# Mazatlán V2 · CLIENT_BRIEF MZ2-01
+
+14 de diciembre de 2026 · Encargo de rediseño · [Auditoría](v2/AUDITORIA.md) · [Inventario](ACTIVOS.md) · [Decisión pendiente](BRAND.md)
+
+Conservar la independencia editorial, la investigación y los límites de MZ-01. El visitante debe reconocer Mazatlán en una fotografía, explicar una práctica cultural, elegir un lugar relacionado y saber dónde comprobar la información vigente. Para quien llega por la playa, probar el paso de Olas Altas al Centro. Para quien regresa, comprobar si descubre algo fuera de fiestas. Incluir a lectores nacionales e internacionales en español y a residentes que puedan señalar errores. Son hipótesis sin entrevistas.
+
+El usuario identifica distancia emocional, aspecto de cartel, repetición y pocas vías de exploración. P0 de marca exige fotografía auténtica y atribuible, identidad local y una voz que distinga documento, interpretación y agenda. Mantener historia portuaria, fiestas, música, arquitectura, deportes, mesa, vida cotidiana y planificación. No simular audios, personajes, testimonios, horarios, ventas ni afiliación. Preservar los nombres propios y el potencial de traducción.
+
+F1 sitúa por zonas, F2 contextualiza el patrimonio, F8 explica el Acuario y F27 corresponde al Carnaval según [el inventario de V1](ACTIVOS.md). La oportunidad es relacionar una escena con una decisión. Revalidar antes de escribir fechas o recomendar servicios. Se conserva debajo el expediente original con sus cautelas.
+
+Fase actual limitada a investigación y marca. Aprobaciones humanas separadas para identidad y dirección digital. Sin publicación, instalaciones, compras, cambios globales ni presupuesto adicional autorizado.
+
+---
+
 # Mazatlán · CLIENT_BRIEF MZ-01
 
 14 diciembre 2026 · Responsable editorial del piloto · base 1e93a12 · [Estado](../checkpoint.md)

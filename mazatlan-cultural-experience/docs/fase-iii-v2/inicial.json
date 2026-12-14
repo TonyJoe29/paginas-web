@@ -1,0 +1,17 @@
+{
+  "sitio": "mazatlan-cultural-experience",
+  "runId": "8386fb14-113f-4786-a8bc-81095e8957db",
+  "inicio": "2026-12-14T17:24:43.494Z",
+  "node": "v22.12.0",
+  "estado": "bloqueado",
+  "fase": "recorridos",
+  "revision": "be02f95",
+  "huella": "9607f7d0701c9c492b8ddf605a8c6f736b5a05ada74912fe0915d196f94c6f96",
+  "paquete": {
+    "archivos": 60,
+    "codigo": 8012,
+    "imagen": 279100
+  },
+  "error": "Falló pruebas/recorridos.mjs",
+  "fin": "2026-12-14T17:25:26.369Z"
+}

@@ -1,3 +1,17 @@
+# Mazatlán V2 · A la vuelta del mar
+
+[Inicio local](dist/index.html) · [Evidencia de fase III](docs/fase-iii-v2/INFORME.md) · [Fotos](docs/creative/v2/CREDITOS.md). Propuesta 01, ¿Mar o plaza?, aprobada el 14 de diciembre de 2026. Demo independiente sin publicación.
+
+Desde esta carpeta ejecutar `node build.mjs` con Node 22 o posterior. Abrir dist/index.html con sus archivos contiguos o usar `node server.mjs` y la dirección de bucle local impresa. El sitio no requiere JavaScript en el navegador. El servidor solo admite GET de la lista de páginas, estilo y fotografías generadas. Las fuentes externas requieren conexión al abrirlas. No hay compras, datos de visitantes ni solicitudes de terceros al cargar.
+
+Se distribuyen los WebP en medios. Regeneración opcional con `node preparar-fotos.mjs`, PLAYWRIGHT_PATH apuntando al módulo disponible y Chromium local. El proceso comprueba SHA-256 y genera variantes sin modificar los originales. Revalidar si cambia el motor de conversión. Actualizar contenido.mjs, build.mjs y fuentes.json de forma conjunta. La plantilla interpola contenido editorial confiable. Mantener identificadores de destinos y textos alternativos al traducir, sin traducir los nombres propios. La versión inglesa queda pendiente.
+
+Desde la raíz del catálogo ejecutar `npm test` y `npm run verify -- mazatlan-cultural-experience` con PLAYWRIGHT_PATH definido en la sesión. La verificación se realiza en una copia temporal limpia. El ZIP V2 de demo contiene únicamente esa salida. Los ZIP previos sin sufijo V2 y el texto siguiente pertenecen a V1.
+
+---
+
+## Documentación histórica
+
 # Mazatlán · Ciudad en celebración
 
 Demostración editorial local no oficial. Español de México. Marca MZ-B1 territorio B y dirección MZ-D1 propuesta 02 aprobadas por el usuario el 14 de diciembre de 2026.

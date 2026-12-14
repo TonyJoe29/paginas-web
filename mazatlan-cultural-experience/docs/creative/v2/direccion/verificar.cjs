@@ -1,0 +1,16 @@
+// Ejecutar desde este directorio con PW apuntando a Playwright ya disponible.
+const {chromium}=require(process.env.PW),{pathToFileURL}=require('node:url'),fs=require('node:fs');
+(async()=>{
+const browser=await chromium.launch()
+try{
+const p=await browser.newPage({viewport:{width:1000,height:200},deviceScaleFactor:1});
+let report=[],fail=[],trips=[];for(let w of [320,390,768,1440]){let q=await browser.newPage({viewport:{width:w,height:900},reducedMotion:'reduce',javaScriptEnabled:false});for(let i of ['01','02','03']){let url=pathToFileURL(i+'.html').href;await q.goto(url);let ids=await q.locator('main').evaluateAll(a=>a.map(x=>x.id));for(let id of ids){await q.goto(url+'#'+id);let state=await q.evaluate(()=>{let m=document.querySelector('main:target'),s=m.querySelector('summary');if(s)s.click();let normal=document.documentElement.scrollWidth;document.documentElement.style.fontSize='200%';let big=document.documentElement.scrollWidth;document.documentElement.style.fontSize='';if(s)s.click();return [normal,big,m.querySelectorAll('img').length,[...m.querySelectorAll('img')].every(x=>x.naturalWidth>0),[...m.querySelectorAll('a[href^="#"]')].every(a=>document.querySelector(a.hash))]});report.push([w,i,id,...state]);if(state[0]>w||state[1]>w||!state[3]||!state[4])fail.push(report.at(-1))}
+await q.goto(url+'#inicio');for(let h of (i==='02'?['detalle','centro','plaza']:['centro','plaza'])){let a=q.locator('main:visible a[href="#'+h+'"]').last();await a.focus();await q.keyboard.press('Enter');await q.waitForURL('**.html#'+h,{timeout:2500});if(!await q.locator('#'+h).isVisible())throw Error(h)}
+if(i==='02'){await q.locator('summary:visible').focus();await q.keyboard.press('Space');if(!await q.locator('details[open]:visible').count())throw Error("details")}
+await q.goBack();if(!q.url().endsWith('#centro'))throw Error("back");await q.goForward();if(!q.url().endsWith('#plaza'))throw Error("forward");trips.push([w,i,'OK'])}await q.close()}
+console.log(report.length,trips.length,fail);fs.writeFileSync("control.json",JSON.stringify({vistas:report,recorridos:trips,fallos:fail},null,1));
+let extra=[];for(let i of ['01','02','03']){await p.setViewportSize({width:390,height:900});let url=pathToFileURL(i+'.html').href;await p.goto(url);await p.keyboard.press('Tab');let focus=await p.evaluate(()=>document.activeElement.matches('a:focus-visible'));await p.locator('main:visible a[href="#costa"], main:visible a[href="#detalle"]').first().click();await p.locator("main:visible img").first().evaluate(x=>x.src='sin-foto.jpg');await p.locator('main:visible .mark').click();extra.push([i,focus,await p.locator('#inicio').isVisible()]);}console.log(extra);fs.writeFileSync("retornos.json",JSON.stringify(extra));
+if (fail.length || extra.some(row=>!row[1]||!row[2])) throw Error("Revisar controles");
+for(let w of [1440,390]){await p.setViewportSize({width:w,height:900});for(let i of ['01','02','03'])for(let h of ['inicio','plaza']){await p.goto(pathToFileURL(i+'.html').href+'#'+h);if(i=='02'&&h=='plaza')await p.locator('summary:visible').click();await p.evaluate(()=>scrollTo(0,0));await p.screenshot({path:i+'-'+w+'-'+h+'.jpg',fullPage:true,quality:90})}}
+}finally{await browser.close()}
+})();

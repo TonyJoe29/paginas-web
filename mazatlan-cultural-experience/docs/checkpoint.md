@@ -1,3 +1,27 @@
+# V2 · Fase III implementada localmente · 14 de diciembre de 2026
+
+Aprobación expresa del usuario para MZ-B2 A, MZ-D2.2 opción 01 y presupuesto fotográfico. [Resultado y límites](fase-iii-v2/INFORME.md) · [Control final](fase-iii-v2/final.json) · [Créditos](creative/v2/CREDITOS.md). La demo incorpora 10 páginas, cinco paseos y 20 fotos. Ejecutar node build.mjs para reconstruirla. V1 recuperable en b670f6ee41cfcfbbc138cb42f08b3ff050bf8e85. Sin cambios globales, publicación ni push. La evaluación comparativa formal de fase IV queda pendiente.
+
+# 14 de diciembre de 2026 · MZ-D2.2 pendiente de elección
+
+Usuario aprobó MZ-B2 A el 14 de diciembre. Director V0.4 nativo en dos pasadas. [Decisión y capturas](creative/DESIGN.md) · [Evidencia](creative/v2/direccion/REVISION.md).
+
+- 01 elegir Centro, abrir Machado y consultar contexto. Si se eligió costa, volver a elegir.
+- 02 avanzar por la crónica, desplegar visita. Si se pierde el hilo, saltar a Plaza o volver con historial.
+- 03 abrir arcos y comparar sombras. Si se pierde la orientación, usar Lugares. Si falta una imagen, la marca vuelve al inicio en las tres muestras.
+
+Prueba local de 12 recorridos y 56 vistas. Pendiente elección humana de propuesta y presupuesto. No implementar ni publicar. Verificar imágenes adicionales por experiencia.
+
+---
+
+# Mazatlán V2 · 14 diciembre 2026 · Decisión de marca pendiente
+
+[Auditoría y recuperación V1](creative/v2/AUDITORIA.md) · [MZ2-01](creative/CLIENT_BRIEF.md) · [MZ-B2](creative/BRAND.md) · [14 fotografías](creative/v2/contacto.jpg)
+
+Recomendación A, A la vuelta del mar. Alternativa B, La ciudad que se reúne. El usuario debe aprobar la identidad antes de activar V0.4 y revisar las necesidades fotográficas restantes. MZ-D1, demo y pruebas de V1 intactas. Sin publicación.
+
+---
+
 # Mazatlán · estado del 14 diciembre 2026
 
 **Fase IV · verificación y mejora continua cerradas para demo local.** [Informe comparativo y prioridades](fase-iv/INFORME.md) · [Base](fase-iv/base.json) · [Resultado final](fase-iv/final.json).

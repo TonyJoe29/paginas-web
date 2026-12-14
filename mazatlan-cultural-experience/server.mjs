@@ -1,10 +1,10 @@
 import {createServer} from 'node:http'
 import {readFileSync} from 'node:fs'
-import {cronicas} from './contenido.mjs'
+import {readdirSync} from 'node:fs'
 const rutas = JSON.parse(readFileSync('web.json')).rutas
-const files = ['/index.html','/estilo.css', ...rutas.slice(1),...cronicas.map(c=>'/arte/'+c.imagen+'.svg')]
+const files = ['/index.html','/estilo.css', ...rutas.slice(1),...readdirSync('dist/medios').map(f=>'/medios/'+f)]
 const assets = new Map(files.map(file=>[file,readFileSync('dist'+file)]))
-const tipos = {html:'text/html; charset=utf-8',css:'text/css; charset=utf-8',svg:'image/svg+xml'}
+const tipos = {html:'text/html; charset=utf-8',css:'text/css; charset=utf-8',webp:'image/webp'}
 const server=createServer((req,res)=>{
   const [path]=req.url.split('?')
   const key=path==='/'?'/index.html':path

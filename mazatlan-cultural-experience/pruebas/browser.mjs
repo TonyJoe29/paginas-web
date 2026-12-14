@@ -2,6 +2,7 @@ import {chromium,vista,rutas,guardar,dir,presupuesto,baseURL} from './comun.mjs'
 import {readFileSync} from 'node:fs'
 import assert from 'node:assert/strict'
 const fuentes=Object.values(JSON.parse(readFileSync('fuentes.json'))).map(x=>x[2])
+for(const f of JSON.parse(readFileSync("docs/creative/v2/inventario.json")))fuentes.push(new URL(f.ficha).href,new URL(f.urlLicencia).href)
 const browser=await chromium.launch()
 const report={paginas:[],enlaces:[],interacciones:[],errores:[],navegador:browser.version()}
 try{
@@ -24,7 +25,7 @@ try{
     if(js){
       await p.evaluate(async()=>{
         await document.fonts.ready
-        await Promise.all([...document.querySelectorAll('figure img')].map(el=>el.decode()))
+        await Promise.all([...document.querySelectorAll('figure img:not([loading])')].map(el=>el.decode()))
         await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)))
       })
       await p.waitForFunction(()=>window.medicion.lcpMs>0)
@@ -32,10 +33,13 @@ try{
     await p.waitForTimeout(180)
     const data=await p.evaluate(()=>({
       ancho:document.documentElement.scrollWidth,
+      inicial:performance.getEntriesByType('resource').filter(x=>x.name.endsWith('.webp')).map(x=>x.name),
       ids:[...document.querySelectorAll('[id]')].map(el=>el.id),
       enlaces:[...document.links].map(el=>el.href),
       ...window.medicion
     }))
+    data.inicial=data.inicial.reduce((sum,u)=>sum+readFileSync('dist'+new URL(u).pathname).length,0)
+    assert(data.inicial<=presupuesto.inicial,'Carga inicial '+ruta+' '+width+' '+data.inicial)
     assert.equal(await p.locator('h1').count(),1)
     assert.equal(new Set(data.ids).size,data.ids.length)
     ids.set(new URL(ruta,baseURL).pathname,data.ids)
@@ -46,7 +50,9 @@ try{
     for(const img of await p.locator('img').all()){
       await img.scrollIntoViewIfNeeded()
       await img.evaluate(el=>el.decode())
-      assert(readFileSync('dist'+new URL(await img.getAttribute('src'),baseURL).pathname).length<=presupuesto.imagen)
+      const path=new URL(await img.evaluate(x=>x.currentSrc)).pathname
+      const budget=await img.getAttribute('loading')==='lazy'?presupuesto.secundaria:width<=700?presupuesto.movil:presupuesto.imagen
+      assert(readFileSync('dist'+path).length<=budget,path+' fuera de presupuesto')
     }
     if(js&&width===320){
       await p.evaluate(()=>{document.documentElement.style.fontSize='200%'})

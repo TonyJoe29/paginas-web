@@ -1,0 +1,402 @@
+[
+  {
+    "id": "P01",
+    "tema": "Olas Altas",
+    "observacion": "Bahía y paseo con dos personas sentadas. Conservar la curva y el borde del agua.",
+    "titulo": "Olas Altas, Mazatlán.jpg",
+    "autor": "David Adame",
+    "fecha": "28 sep 2015",
+    "origen": "Obra propia según ficha",
+    "ficha": "https://commons.wikimedia.org/wiki/File:Olas_Altas,_Mazatl%C3%A1n.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/4.0",
+    "archivo": "fotos/P01.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Olas_Altas%2C_Mazatl%C3%A1n.jpg",
+    "bytes": 7516262,
+    "sha256": "f970fd0a5f69ec673ea03990cd53e332a4782b498b88588b59b3a3859025a999",
+    "px": [
+      4288,
+      2848
+    ]
+  },
+  {
+    "id": "P61",
+    "tema": "Malecón",
+    "observacion": "Huellas, arena y pavimento visto desde arriba. Detalle gráfico, sin orientación geográfica.",
+    "titulo": "Malecon from above, footpaths in sand, art of the colored concrete boardwalk, golden sand, sea wall, planter, lamp, rocks, orange, yellow, South Mazatlan, Sinaloa, Mexico.jpg",
+    "autor": "Wonderlane",
+    "fecha": "11 may 2009",
+    "origen": "https://www.flickr.com/photos/wonderlane/3535353398/",
+    "ficha": "https://commons.wikimedia.org/wiki/File:Malecon_from_above,_footpaths_in_sand,_art_of_the_colored_concrete_boardwalk,_golden_sand,_sea_wall,_planter,_lamp,_rocks,_orange,_yellow,_South_Mazatlan,_Sinaloa,_Mexico.jpg",
+    "licencia": "CC BY 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by/2.0",
+    "archivo": "fotos/P61.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Malecon_from_above%2C_footpaths_in_sand%2C_art_of_the_colored_concrete_boardwalk%2C_golden_sand%2C_sea_wall%2C_planter%2C_lamp%2C_rocks%2C_orange%2C_yellow%2C_South_Mazatlan%2C_Sinaloa%2C_Mexico.jpg/1280px-Malecon_from_above%2C_footpaths_in_sand%2C_art_of_the_colored_concrete_boardwalk%2C_golden_sand%2C_sea_wall%2C_planter%2C_lamp%2C_rocks%2C_orange%2C_yellow%2C_South_Mazatlan%2C_Sinaloa%2C_Mexico.jpg",
+    "bytes": 264577,
+    "sha256": "6a6143a60c821c5fe9acbc6b7abd9f59da5ba6587965970198b604f104d29f54",
+    "px": [
+      1280,
+      851
+    ]
+  },
+  {
+    "id": "P08",
+    "tema": "Desde el Faro",
+    "observacion": "Vista de la ciudad entre dos cuerpos de agua. Bruma y antigüedad limitan el detalle urbano.",
+    "titulo": "Mazatlan panorama from El Faro 1.jpg",
+    "autor": "Stan Shebs",
+    "fecha": "nov 2005",
+    "origen": "Obra propia según ficha",
+    "ficha": "https://commons.wikimedia.org/wiki/File:Mazatlan_panorama_from_El_Faro_1.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "archivo": "fotos/P08.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Mazatlan_panorama_from_El_Faro_1.jpg/1280px-Mazatlan_panorama_from_El_Faro_1.jpg",
+    "bytes": 277333,
+    "sha256": "83882af589faede2cfbfdd0a85ad7356f6e2dcb5016c9da0fafe356edec41e3b",
+    "px": [
+      1280,
+      640
+    ]
+  },
+  {
+    "id": "P04",
+    "tema": "Centro Histórico",
+    "observacion": "Esquina azul y durazno con peatones. Conservar el giro de la fachada. Sin identificar el edificio.",
+    "titulo": "Centro Historico - Mazatlan Marzo 2021.jpg",
+    "autor": "Dennis Sylvester Hurd",
+    "fecha": "9 mar 2021",
+    "origen": "https://www.flickr.com/photos/dennissylvesterhurd/51019701858/",
+    "ficha": "https://commons.wikimedia.org/wiki/File:Centro_Historico_-_Mazatlan_Marzo_2021.jpg",
+    "licencia": "CC0",
+    "urlLicencia": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "archivo": "fotos/P04.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/7/76/Centro_Historico_-_Mazatlan_Marzo_2021.jpg",
+    "bytes": 1777013,
+    "sha256": "f8b2248d3ba41d9f4769afa3ecfc95e63fae0458acd5dc0b79b7ab9fe39b7721",
+    "px": [
+      4465,
+      2512
+    ]
+  },
+  {
+    "id": "P11",
+    "tema": "Plazuela Machado",
+    "observacion": "Quiosco tras los árboles, palomas y sombra. Archivo, sin inferir el estado actual.",
+    "titulo": "Mazatlan Plaza Machado 1.jpg",
+    "autor": "Stan Shebs",
+    "fecha": "nov 2005",
+    "origen": "Obra propia según ficha",
+    "ficha": "https://commons.wikimedia.org/wiki/File:Mazatlan_Plaza_Machado_1.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "archivo": "fotos/P11.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Mazatlan_Plaza_Machado_1.jpg",
+    "bytes": 396334,
+    "sha256": "11f0b06dec698f9d98501650b7cc3d3d498617af1fa644d67f4e46091c1ad69c",
+    "px": [
+      1800,
+      1200
+    ]
+  },
+  {
+    "id": "P03",
+    "tema": "Antes del desfile",
+    "observacion": "Personas con tocados junto al muro. Cielo quemado. Usar la espera, sin identificar edición, comparsa ni personas.",
+    "titulo": "Carnaval Mazatlan.jpg",
+    "autor": "Nadiaverdeozuna",
+    "fecha": "11 mar 2016",
+    "origen": "Obra propia según ficha",
+    "ficha": "https://commons.wikimedia.org/wiki/File:Carnaval_Mazatlan.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/4.0",
+    "archivo": "fotos/P03.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Carnaval_Mazatlan.jpg",
+    "bytes": 3125549,
+    "sha256": "2359436c3c318282ad53427ce1eb8792f3b0d3f8e59e09cea84c11858d2a7a99",
+    "px": [
+      5184,
+      3888
+    ]
+  },
+  {
+    "id": "P20",
+    "tema": "Banda en un barco",
+    "observacion": "Músicos con metales frente al mar. Marco de cabina visible. Sin atribuir a El Recodo ni ofrecer audio.",
+    "titulo": "Banda sinaloense en barco, Mazatlán 2024 06.jpg",
+    "autor": "TSolange",
+    "fecha": "9 dic 2024",
+    "origen": "Obra propia según ficha",
+    "ficha": "https://commons.wikimedia.org/wiki/File:Banda_sinaloense_en_barco,_Mazatl%C3%A1n_2024_06.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/4.0",
+    "archivo": "fotos/P20.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Banda_sinaloense_en_barco%2C_Mazatl%C3%A1n_2024_06.jpg/1280px-Banda_sinaloense_en_barco%2C_Mazatl%C3%A1n_2024_06.jpg",
+    "bytes": 141071,
+    "sha256": "758bc723e73e51996a43932d797c2134fe17fb6c74db81876eb31adb6b7d1acf",
+    "px": [
+      1280,
+      960
+    ]
+  },
+  {
+    "id": "P24",
+    "tema": "Embarcación pesquera",
+    "observacion": "Dona Delfina sobre el agua. Luz lateral y estela. Sin afirmar una captura ni un día de trabajo actual.",
+    "titulo": "Dona Delfina at Mazatlan.jpg",
+    "autor": "Stan Shebs",
+    "fecha": "nov 2005",
+    "origen": "Obra propia según ficha",
+    "ficha": "https://commons.wikimedia.org/wiki/File:Dona_Delfina_at_Mazatlan.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "archivo": "fotos/P24.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Dona_Delfina_at_Mazatlan.jpg",
+    "bytes": 271481,
+    "sha256": "3e509d108662154625a8edb56b15ae7b3a13bfda8098cd0a6e44eab875aa3617",
+    "px": [
+      1800,
+      1350
+    ]
+  },
+  {
+    "id": "P15",
+    "tema": "Puerto",
+    "observacion": "Dársenas y barcos en perspectiva con bruma. Documento de 2005, sin inferir rutas actuales.",
+    "titulo": "Mazatlan port.jpg",
+    "autor": "User:Stan Shebs",
+    "fecha": "nov 2005",
+    "origen": "Obra propia según ficha",
+    "ficha": "https://commons.wikimedia.org/wiki/File:Mazatlan_port.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "archivo": "fotos/P15.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Mazatlan_port.jpg/1280px-Mazatlan_port.jpg",
+    "bytes": 276352,
+    "sha256": "9acd5e58a73e9589635f5d5d0cfee996051ae64ab1558ce29f68ff9d89c9383c",
+    "px": [
+      1280,
+      853
+    ]
+  },
+  {
+    "id": "P50",
+    "tema": "Aguachile contemporáneo",
+    "observacion": "Plato entre utensilios de cocina. Luz desigual. Ejemplo individual, sin reivindicar receta original.",
+    "titulo": "Aguachile contemporáneo, Mazatlán, 3 de julio de 2023 04.jpg",
+    "autor": "El Nuevo Doge",
+    "fecha": "3 jul 2023",
+    "origen": "Obra propia según ficha",
+    "ficha": "https://commons.wikimedia.org/wiki/File:Aguachile_contempor%C3%A1neo,_Mazatl%C3%A1n,_3_de_julio_de_2023_04.jpg",
+    "licencia": "CC0",
+    "urlLicencia": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "archivo": "fotos/P50.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Aguachile_contempor%C3%A1neo%2C_Mazatl%C3%A1n%2C_3_de_julio_de_2023_04.jpg/1280px-Aguachile_contempor%C3%A1neo%2C_Mazatl%C3%A1n%2C_3_de_julio_de_2023_04.jpg",
+    "bytes": 124005,
+    "sha256": "36900b75025c49c0467335373a93ee84aefc8d83800d4b10593902f93281c2c7",
+    "px": [
+      1280,
+      720
+    ]
+  },
+  {
+    "id": "P36",
+    "tema": "Mercado Pino Suárez",
+    "observacion": "Rótulo y acceso, automóvil en primer plano. Referencia de fachada, sin prometer acceso.",
+    "titulo": "Mercado Pino Suárez, Mazatlán, 16 de mayo de 2026.jpg",
+    "autor": "The New Foxy",
+    "fecha": "16 may 2026",
+    "origen": "Obra propia según ficha",
+    "ficha": "https://commons.wikimedia.org/wiki/File:Mercado_Pino_Su%C3%A1rez,_Mazatl%C3%A1n,_16_de_mayo_de_2026.jpg",
+    "licencia": "CC0",
+    "urlLicencia": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "archivo": "fotos/P36.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Mercado_Pino_Su%C3%A1rez%2C_Mazatl%C3%A1n%2C_16_de_mayo_de_2026.jpg/1280px-Mercado_Pino_Su%C3%A1rez%2C_Mazatl%C3%A1n%2C_16_de_mayo_de_2026.jpg",
+    "bytes": 183192,
+    "sha256": "9e46aa3087d21e4e760c3cc3ecb871d65236ecdb018b9cd891e72aa69dd10946",
+    "px": [
+      1280,
+      960
+    ]
+  },
+  {
+    "id": "P14",
+    "tema": "Clavadista",
+    "observacion": "Figura pequeña suspendida frente a roca y mar. Conservar la escala. Sin sugerir la práctica al visitante.",
+    "titulo": "Cliff diver.jpg",
+    "autor": "Kfengler",
+    "fecha": "16 mar 2008",
+    "origen": "Obra propia según ficha",
+    "ficha": "https://commons.wikimedia.org/wiki/File:Cliff_diver.jpg",
+    "licencia": "CC BY 3.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by/3.0",
+    "archivo": "fotos/P14.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Cliff_diver.jpg/1920px-Cliff_diver.jpg",
+    "bytes": 929947,
+    "sha256": "8c22e1dc38d9d94eb6243642f59f346c1aba40506e362aed88ab173d5038116d",
+    "px": [
+      1920,
+      2869
+    ]
+  },
+  {
+    "id": "P27",
+    "tema": "Teodoro Mariscal",
+    "observacion": "Diamante y graderíos vistos desde arriba. Entorno de 2018, sin inferir aforo ni calendario.",
+    "titulo": "Nuevo Teodoro Mariscal.jpg",
+    "autor": "Anarpi",
+    "fecha": "12 oct 2018",
+    "origen": "Obra propia según ficha",
+    "ficha": "https://commons.wikimedia.org/wiki/File:Nuevo_Teodoro_Mariscal.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/4.0",
+    "archivo": "fotos/P27.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Nuevo_Teodoro_Mariscal.jpg/1920px-Nuevo_Teodoro_Mariscal.jpg",
+    "bytes": 1930495,
+    "sha256": "b11fe351baad59cf1971f00301c2299670fb78260605021576d0f90bb400f233",
+    "px": [
+      1920,
+      1920
+    ]
+  },
+  {
+    "id": "P62",
+    "tema": "Tarde de Malecón",
+    "observacion": "Público de espaldas frente al litoral. Obra en construcción visible. Sin inferir motivo de la reunión.",
+    "titulo": "Malecón de Mazatlán, 13 de febrero de 2024.jpg",
+    "autor": "DogeGamer2015MZT",
+    "fecha": "13 feb 2024",
+    "origen": "Obra propia según ficha",
+    "ficha": "https://commons.wikimedia.org/wiki/File:Malec%C3%B3n_de_Mazatl%C3%A1n,_13_de_febrero_de_2024.jpg",
+    "licencia": "CC0",
+    "urlLicencia": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "archivo": "fotos/P62.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Malec%C3%B3n_de_Mazatl%C3%A1n%2C_13_de_febrero_de_2024.jpg/1280px-Malec%C3%B3n_de_Mazatl%C3%A1n%2C_13_de_febrero_de_2024.jpg",
+    "bytes": 185221,
+    "sha256": "b9ee1788b48426afdd164ecab9293e717b0fee8325de80653e35e92bbb267aba",
+    "px": [
+      1280,
+      592
+    ]
+  },
+  {
+    "id": "P76",
+    "tema": "Faro del Crestón",
+    "observacion": "Linterna roja sobre el edificio blanco y azul del Faro.",
+    "titulo": "Mazatlan El Faro lighthouse.jpg",
+    "autor": "Stan Shebs",
+    "fecha": "nov 2005",
+    "origen": "Obra propia según ficha",
+    "ficha": "https://commons.wikimedia.org/wiki/File:Mazatlan_El_Faro_lighthouse.jpg",
+    "licencia": "CC BY-SA 3.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "archivo": "fotos/P76.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/6/66/Mazatlan_El_Faro_lighthouse.jpg",
+    "bytes": 314037,
+    "sha256": "fbc4ca78a4c2036222f332fe639a0b7b694b9a46e350db33d642e53675b5ef55",
+    "px": [
+      1600,
+      2142
+    ]
+  },
+  {
+    "id": "P89",
+    "tema": "Carnaval de Mazatlán",
+    "observacion": "Grupo de bailarines bajo las luces de la calle durante el Carnaval.",
+    "titulo": "Carnaval de Mazatlán, 13 de febrero de 2024 10.jpg",
+    "autor": "DogeGamer2015MZT",
+    "fecha": "13 feb 2024",
+    "origen": "Obra propia según ficha",
+    "ficha": "https://commons.wikimedia.org/wiki/File:Carnaval_de_Mazatl%C3%A1n,_13_de_febrero_de_2024_10.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/4.0",
+    "archivo": "fotos/P89.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Carnaval_de_Mazatl%C3%A1n%2C_13_de_febrero_de_2024_10.jpg/500px-Carnaval_de_Mazatl%C3%A1n%2C_13_de_febrero_de_2024_10.jpg",
+    "bytes": 39115,
+    "sha256": "b92d7310dff6c4719716325c40d1ea88bdab68c089b075c8d9d5d256c008709d",
+    "px": [
+      500,
+      231
+    ]
+  },
+  {
+    "id": "P101",
+    "tema": "Estadio de fútbol",
+    "observacion": "Vista de la cancha iluminada desde una grada al anochecer.",
+    "titulo": "Mazatlan-Estadio.jpg",
+    "autor": "Joseaispuro24",
+    "fecha": "20 oct 2020",
+    "origen": "Obra propia según ficha",
+    "ficha": "https://commons.wikimedia.org/wiki/File:Mazatlan-Estadio.jpg",
+    "licencia": "CC BY-SA 4.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/4.0",
+    "archivo": "fotos/P101.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Mazatlan-Estadio.jpg",
+    "bytes": 167258,
+    "sha256": "6261cf51af095381e2782df55a8fa7b365869e5882f582cb620c86b9767d71bc",
+    "px": [
+      1280,
+      720
+    ]
+  },
+  {
+    "id": "P103",
+    "tema": "Gran Acuario Mazatlán",
+    "observacion": "Muro de hormigón y jardines en el exterior del Acuario.",
+    "titulo": "Gran Acuario Mazatlán, 2 de julio de 2023 03.jpg",
+    "autor": "DogeGamer2015MZT",
+    "fecha": "2 jul 2023",
+    "origen": "Obra propia según ficha",
+    "ficha": "https://commons.wikimedia.org/wiki/File:Gran_Acuario_Mazatl%C3%A1n,_2_de_julio_de_2023_03.jpg",
+    "licencia": "CC0",
+    "urlLicencia": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "archivo": "fotos/P103.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/3/38/Gran_Acuario_Mazatl%C3%A1n%2C_2_de_julio_de_2023_03.jpg",
+    "bytes": 2240819,
+    "sha256": "5a23456b2e0efe80e64e689988dc8372b0eaa8ee48a34338e29e273e0631802b",
+    "px": [
+      4160,
+      1920
+    ]
+  },
+  {
+    "id": "P135",
+    "tema": "Catedral",
+    "observacion": "Las dos torres de la Catedral de Mazatlán vistas desde la calle.",
+    "titulo": "Mazatlán Cathedral.jpg",
+    "autor": "SnugglePilot",
+    "fecha": "15 abr 2008",
+    "origen": "https://www.flickr.com/photos/weasello/2441370507/",
+    "ficha": "https://commons.wikimedia.org/wiki/File:Mazatl%C3%A1n_Cathedral.jpg",
+    "licencia": "CC BY-SA 2.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0",
+    "archivo": "fotos/P135.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Mazatl%C3%A1n_Cathedral.jpg/1280px-Mazatl%C3%A1n_Cathedral.jpg",
+    "bytes": 465576,
+    "sha256": "68a3334d1696d0c071ccd454e7d58d7c3815cf1d2b4f8866be602559ed4e2733",
+    "px": [
+      1280,
+      1920
+    ]
+  },
+  {
+    "id": "P173",
+    "tema": "Teatro Ángela Peralta",
+    "observacion": "Fachada rojiza con ornamentación blanca y balcón tras una reja.",
+    "titulo": "Fachada central del Teatro Ángela Peralta en Mazatlán.JPG",
+    "autor": "Slevinr",
+    "fecha": "10 jul 2009",
+    "origen": "Obra propia según ficha",
+    "ficha": "https://commons.wikimedia.org/wiki/File:Fachada_central_del_Teatro_%C3%81ngela_Peralta_en_Mazatl%C3%A1n.JPG",
+    "licencia": "CC BY 3.0",
+    "urlLicencia": "https://creativecommons.org/licenses/by/3.0",
+    "archivo": "fotos/P173.jpg",
+    "descarga": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Fachada_central_del_Teatro_%C3%81ngela_Peralta_en_Mazatl%C3%A1n.JPG/1280px-Fachada_central_del_Teatro_%C3%81ngela_Peralta_en_Mazatl%C3%A1n.JPG",
+    "bytes": 428511,
+    "sha256": "cfe9aa98f90b7568df207ef254049fa2917a09ac441aa0c44a69b80e4d95e02a",
+    "px": [
+      1280,
+      1707
+    ]
+  }
+]
