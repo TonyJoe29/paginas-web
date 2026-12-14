@@ -47,8 +47,16 @@ Estos controles tienen alcance local. No aíslan scripts arbitrarios, no detecta
 
 Crea una carpeta hermana de vertice. Conserva su propia especificación. Las instrucciones y perfiles del catálogo son compartidos. Para una demo estática compatible adapta [web.json](../vertice/web.json) con entradas, rutas, presupuestos y nombres de comprobaciones propios. El adaptador actual requiere build.mjs que genere dist, server.mjs que reciba WEB_TEST_PORT y anuncie su URL por IPC, y dos suites en pruebas que consuman WEB_TEST_URL y WEB_RUN_ID. Consulta [el contrato de evidencia](controles.mjs) y los ejemplos en vertice/pruebas. Ejecuta `npm run verify -- nombre-del-sitio`. Para otra tecnología, conserva las revisiones y crea su adaptador específico sin presuponer compatibilidad.
 
-## Dirección creativa (TRIAL V0.3)
+## Creative & Branding Stack V1.0
 
-En V0.3 consulta la [selección por problema](creative-director/WORKFLOW.md#selección-v03). Verifica entrada, acción, estado, error y retorno con teclado y reducción. Compara evidencias de la misma tarea. La rúbrica y el banco se mantienen fuera del paquete creativo.
+Para decisiones de marca o interfaz sigue el [flujo maestro](creative-director/README.md) y la [matriz](creative-director/WORKFLOW.md#matriz-de-activación). Los dos roles creativos permanecen en TRIAL. Para diseño incluye los [criterios locales de Vercel](#revisión-de-diseño-con-vercel) en el encargo independiente. Verificar el resultado implementado por separado.
 
-Para negocio nuevo, rediseño o dudas de posicionamiento, solicita [web_creative_director](creative-director/README.md) antes del frontend. Si el perfil no aparece o la versión no coincide, aplica su contrato manualmente. En ajustes menores conserva la dirección aprobada. El responsable integra y los seis perfiles existentes conservan la revisión independiente.
+## Revisión de diseño con Vercel
+
+Selección local del [registro fijado](creative-director/TOOL_RADAR.md#vercel). El responsable entrega al revisor estos criterios y las rutas permitidas. Inspeccionar código y reproducir el estado pertinente. Clasificar incumplimiento del contrato, recomendación o pendiente.
+
+- Distinguir navegación de acción con HTML semántico. Comprobar nombres de iconos y opciones repetidas por separado, orden de encabezados, salto al contenido, alternativas de medios y foco visible libre de superposiciones.
+- Probar etiquetas, pegado, autocompletado adecuado, espera, error asociado, anuncio de cambios y retorno sin perder datos. Ofrecer alternativa a arrastre y recuperación de acciones destructivas.
+- Ensayar zoom, contenido vacío y largo, recortes, dimensiones reservadas, prioridad de imagen principal, formatos locales y retorno con historial sin exponer datos en la URL.
+- Interrumpir movimiento y probar reducción, pausa y alternativa estática. Evitar transiciones indiscriminadas. Conservar idioma y voz del cliente. No imponer convenciones editoriales inglesas, librerías, precargas externas ni atajos de framework.
+- Entregar archivo y línea → acción y ventana → observado frente a esperado → impacto y repetición. Una comprobación estática deja pendiente el comportamiento real.

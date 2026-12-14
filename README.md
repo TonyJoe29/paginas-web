@@ -39,4 +39,4 @@ Desde la raíz, `npm run verify:review` ejecuta pruebas de los controles, verifi
 
 ## Dirección creativa
 
-[Creative Director Agent — documentación y prompt de implementación](web/creative-director/README.md). Propuesta de alcance local en evaluación (TRIAL).
+[Creative & Branding Stack V1.0 — flujo y prompt maestro](web/creative-director/README.md). Catálogo local fijo con roles creativos en evaluación (TRIAL).
