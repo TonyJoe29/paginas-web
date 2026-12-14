@@ -1,0 +1,1559 @@
+{
+  "utc": "2026-12-13T23:58:23.068Z",
+  "node": "v22.12.0",
+  "playwright": "1.61.0",
+  "hashes": {
+    "luna/index.html": "cee62ffb0f2931b7dadfd27cb9e5e745bd1883229c340a020cec24562f21b53a",
+    "luna/style.css": "bd619bdf43fd862bb1b445aa2119eb4f280a9df30022af8e540859ba43a164ef",
+    "luna/app.js": "8c82917371d814011d02896ecc80ce40a00245f591deb437692a1c5a2df081bd",
+    "sol/index.html": "d92cba78c4b8d5d42e185686a566ad2e9880b96b1513fa3ea0aa0c93ec089d9c",
+    "sol/style.css": "ded8914f0a045a5f730a022dcacadfa7c98bb4ece43c0c4150b16e2f99ed4ec4",
+    "sol/app.js": "aaa77a7b07d7a9562de3da208c18b492d48619220244b2cc52a95deea4c08c06"
+  },
+  "views": [
+    {
+      "code": "luna",
+      "width": 320,
+      "height": 680,
+      "js": true,
+      "reduce": true,
+      "issues": [],
+      "bytes": 655828,
+      "cls": 0,
+      "lcp": 144,
+      "focus": "<a href=\"#cuartos\">Comparar cuartos</a>",
+      "task": {
+        "tabs": 23,
+        "estados": [
+          "Consulta simulada lista\n\nCuarto Terraza · 2 personas · Paseo\n\n$2,500 × 7 noches = $17,500 MXN · Total ilustrativo por cuarto\n\nSin envío. No se hizo ninguna reserva.\n\nModificar consulta",
+          "Consulta simulada lista\n\nCuarto Patio · 1 persona · Descanso\n\n$1,800 × 1 noche = $1,800 MXN · Total ilustrativo por cuarto\n\nSin envío. No se hizo ninguna reserva.\n\nModificar consulta"
+        ],
+        "error": "Elige si viaja una persona o dos."
+      },
+      "motion": [],
+      "files": [
+        "/luna/index.html",
+        "/luna/style.css",
+        "/luna/app.js",
+        "/assets/22.jpg",
+        "/assets/0.jpg",
+        "/assets/13.jpg"
+      ]
+    },
+    {
+      "code": "luna",
+      "width": 390,
+      "height": 844,
+      "js": true,
+      "reduce": false,
+      "issues": [],
+      "bytes": 655828,
+      "cls": 0,
+      "lcp": 124,
+      "focus": "<a href=\"#cuartos\">Comparar cuartos</a>",
+      "task": {
+        "tabs": 23,
+        "estados": [
+          "Consulta simulada lista\n\nCuarto Terraza · 2 personas · Paseo\n\n$2,500 × 7 noches = $17,500 MXN · Total ilustrativo por cuarto\n\nSin envío. No se hizo ninguna reserva.\n\nModificar consulta",
+          "Consulta simulada lista\n\nCuarto Patio · 1 persona · Descanso\n\n$1,800 × 1 noche = $1,800 MXN · Total ilustrativo por cuarto\n\nSin envío. No se hizo ninguna reserva.\n\nModificar consulta"
+        ],
+        "error": "Elige si viaja una persona o dos."
+      },
+      "motion": [
+        [
+          49,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          66,
+          17,
+          17,
+          17,
+          17
+        ],
+        [
+          83,
+          33,
+          33,
+          33,
+          33
+        ],
+        [
+          99,
+          50,
+          50,
+          50,
+          50
+        ],
+        [
+          116,
+          67,
+          67,
+          67,
+          67
+        ],
+        [
+          133,
+          83,
+          83,
+          83,
+          83
+        ],
+        [
+          149,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          166,
+          17,
+          17,
+          17,
+          17
+        ],
+        [
+          183,
+          33,
+          33,
+          33,
+          33
+        ],
+        [
+          199,
+          50,
+          50,
+          50,
+          50
+        ],
+        [
+          216,
+          67,
+          67,
+          67,
+          67
+        ],
+        [
+          233,
+          83,
+          83,
+          83,
+          83
+        ],
+        [
+          249,
+          100,
+          100,
+          100,
+          100
+        ],
+        [
+          266,
+          117,
+          117,
+          117,
+          117
+        ],
+        [
+          283,
+          133,
+          133,
+          133,
+          133
+        ],
+        [
+          483,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          499,
+          17,
+          17,
+          17,
+          17
+        ],
+        [
+          516,
+          33,
+          33,
+          33,
+          33
+        ],
+        [
+          533,
+          50,
+          50,
+          50,
+          50
+        ],
+        [
+          549,
+          67,
+          67,
+          67,
+          67
+        ],
+        [
+          566,
+          83,
+          83,
+          83,
+          83
+        ],
+        [
+          583,
+          100,
+          100,
+          100,
+          100
+        ],
+        [
+          599,
+          117,
+          117,
+          117,
+          117
+        ],
+        [
+          616,
+          133,
+          133,
+          133,
+          133
+        ],
+        [
+          633,
+          150,
+          150,
+          150,
+          150
+        ],
+        [
+          2233,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2249,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17
+        ],
+        [
+          2266,
+          33,
+          33,
+          33,
+          33,
+          33,
+          33,
+          33,
+          33
+        ],
+        [
+          2283,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50
+        ],
+        [
+          2299,
+          67,
+          67,
+          67,
+          67,
+          67,
+          67,
+          67,
+          67
+        ],
+        [
+          2316,
+          83,
+          83,
+          83,
+          83,
+          83,
+          83,
+          83,
+          83
+        ],
+        [
+          2333,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ],
+        [
+          2349,
+          117,
+          117,
+          117,
+          117,
+          117,
+          117,
+          117,
+          117
+        ],
+        [
+          2366,
+          133,
+          133,
+          133,
+          133,
+          133,
+          133,
+          133,
+          133
+        ]
+      ],
+      "files": [
+        "/luna/index.html",
+        "/luna/style.css",
+        "/luna/app.js",
+        "/assets/22.jpg",
+        "/assets/0.jpg",
+        "/assets/13.jpg"
+      ]
+    },
+    {
+      "code": "luna",
+      "width": 768,
+      "height": 1024,
+      "js": true,
+      "reduce": true,
+      "issues": [],
+      "bytes": 655828,
+      "cls": 0,
+      "lcp": 140,
+      "focus": "<a href=\"#cuartos\">Comparar cuartos</a>",
+      "task": {
+        "tabs": 23,
+        "estados": [
+          "Consulta simulada lista\n\nCuarto Terraza · 2 personas · Paseo\n\n$2,500 × 7 noches = $17,500 MXN · Total ilustrativo por cuarto\n\nSin envío. No se hizo ninguna reserva.\n\nModificar consulta",
+          "Consulta simulada lista\n\nCuarto Patio · 1 persona · Descanso\n\n$1,800 × 1 noche = $1,800 MXN · Total ilustrativo por cuarto\n\nSin envío. No se hizo ninguna reserva.\n\nModificar consulta"
+        ],
+        "error": "Elige si viaja una persona o dos."
+      },
+      "motion": [],
+      "files": [
+        "/luna/index.html",
+        "/luna/style.css",
+        "/luna/app.js",
+        "/assets/22.jpg",
+        "/assets/0.jpg",
+        "/assets/13.jpg"
+      ]
+    },
+    {
+      "code": "luna",
+      "width": 1440,
+      "height": 900,
+      "js": true,
+      "reduce": false,
+      "issues": [],
+      "bytes": 655828,
+      "cls": 0,
+      "lcp": 144,
+      "focus": "<a href=\"#cuartos\">Comparar cuartos</a>",
+      "task": {
+        "tabs": 19,
+        "estados": [
+          "Consulta simulada lista\n\nCuarto Terraza · 2 personas · Paseo\n\n$2,500 × 7 noches = $17,500 MXN · Total ilustrativo por cuarto\n\nSin envío. No se hizo ninguna reserva.\n\nModificar consulta",
+          "Consulta simulada lista\n\nCuarto Patio · 1 persona · Descanso\n\n$1,800 × 1 noche = $1,800 MXN · Total ilustrativo por cuarto\n\nSin envío. No se hizo ninguna reserva.\n\nModificar consulta"
+        ],
+        "error": "Elige si viaja una persona o dos."
+      },
+      "motion": [
+        [
+          42,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          58,
+          17,
+          17,
+          17,
+          17
+        ],
+        [
+          75,
+          33,
+          33,
+          33,
+          33
+        ],
+        [
+          92,
+          50,
+          50,
+          50,
+          50
+        ],
+        [
+          108,
+          67,
+          67,
+          67,
+          67
+        ],
+        [
+          125,
+          83,
+          83,
+          83,
+          83
+        ],
+        [
+          142,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          158,
+          17,
+          17,
+          17,
+          17
+        ],
+        [
+          175,
+          33,
+          33,
+          33,
+          33
+        ],
+        [
+          192,
+          50,
+          50,
+          50,
+          50
+        ],
+        [
+          208,
+          67,
+          67,
+          67,
+          67
+        ],
+        [
+          225,
+          83,
+          83,
+          83,
+          83
+        ],
+        [
+          242,
+          100,
+          100,
+          100,
+          100
+        ],
+        [
+          258,
+          117,
+          117,
+          117,
+          117
+        ],
+        [
+          275,
+          133,
+          133,
+          133,
+          133
+        ],
+        [
+          508,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          525,
+          17,
+          17,
+          17,
+          17
+        ],
+        [
+          542,
+          33,
+          33,
+          33,
+          33
+        ],
+        [
+          558,
+          50,
+          50,
+          50,
+          50
+        ],
+        [
+          575,
+          67,
+          67,
+          67,
+          67
+        ],
+        [
+          592,
+          83,
+          83,
+          83,
+          83
+        ],
+        [
+          608,
+          100,
+          100,
+          100,
+          100
+        ],
+        [
+          625,
+          117,
+          117,
+          117,
+          117
+        ],
+        [
+          642,
+          133,
+          133,
+          133,
+          133
+        ],
+        [
+          2292,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2308,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17
+        ],
+        [
+          2325,
+          33,
+          33,
+          33,
+          33,
+          33,
+          33,
+          33,
+          33
+        ],
+        [
+          2342,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50,
+          50
+        ],
+        [
+          2358,
+          67,
+          67,
+          67,
+          67,
+          67,
+          67,
+          67,
+          67
+        ],
+        [
+          2375,
+          83,
+          83,
+          83,
+          83,
+          83,
+          83,
+          83,
+          83
+        ],
+        [
+          2392,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100,
+          100
+        ],
+        [
+          2408,
+          117,
+          117,
+          117,
+          117,
+          117,
+          117,
+          117,
+          117
+        ],
+        [
+          2425,
+          133,
+          133,
+          133,
+          133,
+          133,
+          133,
+          133,
+          133
+        ]
+      ],
+      "files": [
+        "/luna/index.html",
+        "/luna/style.css",
+        "/luna/app.js",
+        "/assets/22.jpg",
+        "/assets/0.jpg",
+        "/assets/13.jpg"
+      ]
+    },
+    {
+      "code": "luna",
+      "width": 390,
+      "height": 844,
+      "js": false,
+      "reduce": true,
+      "issues": [],
+      "bytes": 653010,
+      "cls": 0,
+      "lcp": 0,
+      "files": [
+        "/luna/index.html",
+        "/luna/style.css",
+        "/assets/22.jpg",
+        "/assets/0.jpg",
+        "/assets/13.jpg"
+      ]
+    },
+    {
+      "code": "sol",
+      "width": 320,
+      "height": 680,
+      "js": true,
+      "reduce": true,
+      "issues": [],
+      "bytes": 1305607,
+      "cls": 0,
+      "lcp": 120,
+      "focus": "<a class=\"skip\" href=\"#contenido\">Saltar al contenido</a>",
+      "task": {
+        "tabs": 27,
+        "estados": [
+          "Consulta simulada\n\nNo se envió ningún dato ni se hizo una reserva.\n\nTerraza · 2 personas · 7 noches · Paseo. Total ilustrativo de hospedaje · $17,500 MXN.\n\nCon el café de la mañana, cuéntale a tu anfitrión qué te gustaría conocer y armen juntos un paseo.\n\nModificar consulta",
+          "Consulta simulada\n\nNo se envió ningún dato ni se hizo una reserva.\n\nPatio · 1 persona · 1 noche · Descanso. Total ilustrativo de hospedaje · $1,800 MXN.\n\nUna idea para empezar despacio. Lleva tu café al patio compartido.\n\nModificar consulta"
+        ],
+        "error": "Indica si viaja una persona o dos."
+      },
+      "motion": [],
+      "files": [
+        "/sol/index.html",
+        "/sol/style.css",
+        "/sol/app.js",
+        "/assets/23.jpg",
+        "/assets/18.jpg",
+        "/assets/0.jpg",
+        "/assets/22.jpg",
+        "/assets/13.jpg"
+      ]
+    },
+    {
+      "code": "sol",
+      "width": 390,
+      "height": 844,
+      "js": true,
+      "reduce": false,
+      "issues": [],
+      "bytes": 1305607,
+      "cls": 0,
+      "lcp": 136,
+      "focus": "<a class=\"skip\" href=\"#contenido\">Saltar al contenido</a>",
+      "task": {
+        "tabs": 27,
+        "estados": [
+          "Consulta simulada\n\nNo se envió ningún dato ni se hizo una reserva.\n\nTerraza · 2 personas · 7 noches · Paseo. Total ilustrativo de hospedaje · $17,500 MXN.\n\nCon el café de la mañana, cuéntale a tu anfitrión qué te gustaría conocer y armen juntos un paseo.\n\nModificar consulta",
+          "Consulta simulada\n\nNo se envió ningún dato ni se hizo una reserva.\n\nPatio · 1 persona · 1 noche · Descanso. Total ilustrativo de hospedaje · $1,800 MXN.\n\nUna idea para empezar despacio. Lleva tu café al patio compartido.\n\nModificar consulta"
+        ],
+        "error": "Indica si viaja una persona o dos."
+      },
+      "motion": [
+        [
+          48,
+          0
+        ],
+        [
+          65,
+          17
+        ],
+        [
+          82,
+          33
+        ],
+        [
+          98,
+          50
+        ],
+        [
+          115,
+          67
+        ],
+        [
+          132,
+          83
+        ],
+        [
+          148,
+          0
+        ],
+        [
+          165,
+          17
+        ],
+        [
+          182,
+          33
+        ],
+        [
+          198,
+          50
+        ],
+        [
+          215,
+          67
+        ],
+        [
+          232,
+          83
+        ],
+        [
+          248,
+          100
+        ],
+        [
+          265,
+          117
+        ],
+        [
+          282,
+          133
+        ],
+        [
+          448,
+          0
+        ],
+        [
+          465,
+          17
+        ],
+        [
+          482,
+          33
+        ],
+        [
+          498,
+          50
+        ],
+        [
+          515,
+          67
+        ],
+        [
+          532,
+          83
+        ],
+        [
+          548,
+          100
+        ],
+        [
+          565,
+          117
+        ],
+        [
+          582,
+          133
+        ],
+        [
+          598,
+          150
+        ],
+        [
+          615,
+          167
+        ],
+        [
+          632,
+          183
+        ],
+        [
+          648,
+          200
+        ],
+        [
+          665,
+          217
+        ],
+        [
+          682,
+          233
+        ],
+        [
+          798,
+          0
+        ],
+        [
+          815,
+          17
+        ],
+        [
+          832,
+          33
+        ],
+        [
+          848,
+          50
+        ],
+        [
+          865,
+          67
+        ],
+        [
+          882,
+          83
+        ],
+        [
+          898,
+          100
+        ],
+        [
+          915,
+          117
+        ],
+        [
+          932,
+          133
+        ],
+        [
+          948,
+          150
+        ],
+        [
+          965,
+          167
+        ],
+        [
+          982,
+          183
+        ],
+        [
+          998,
+          200
+        ],
+        [
+          1015,
+          217
+        ],
+        [
+          1032,
+          233
+        ],
+        [
+          2132,
+          0
+        ],
+        [
+          2148,
+          17
+        ],
+        [
+          2165,
+          33
+        ],
+        [
+          2182,
+          50
+        ],
+        [
+          2198,
+          67
+        ],
+        [
+          2215,
+          83
+        ],
+        [
+          2232,
+          100
+        ],
+        [
+          2248,
+          117
+        ],
+        [
+          2265,
+          133
+        ],
+        [
+          2282,
+          150
+        ],
+        [
+          2298,
+          167
+        ],
+        [
+          2315,
+          183
+        ],
+        [
+          2332,
+          200
+        ],
+        [
+          2348,
+          217
+        ],
+        [
+          2365,
+          233
+        ],
+        [
+          2432,
+          0
+        ],
+        [
+          2448,
+          17
+        ],
+        [
+          2465,
+          33
+        ],
+        [
+          2482,
+          50
+        ],
+        [
+          2498,
+          67
+        ],
+        [
+          2515,
+          83
+        ],
+        [
+          2532,
+          100
+        ],
+        [
+          2548,
+          117
+        ],
+        [
+          2565,
+          133
+        ],
+        [
+          2582,
+          150
+        ],
+        [
+          2598,
+          167
+        ],
+        [
+          2615,
+          183
+        ],
+        [
+          2632,
+          200
+        ],
+        [
+          2648,
+          217
+        ],
+        [
+          2665,
+          233
+        ],
+        [
+          2765,
+          0
+        ],
+        [
+          2782,
+          17
+        ],
+        [
+          2798,
+          33
+        ],
+        [
+          2815,
+          50
+        ],
+        [
+          2832,
+          67
+        ],
+        [
+          2848,
+          83
+        ],
+        [
+          2865,
+          100
+        ],
+        [
+          2882,
+          117
+        ],
+        [
+          2898,
+          133
+        ],
+        [
+          2915,
+          150
+        ],
+        [
+          2932,
+          167
+        ],
+        [
+          2948,
+          183
+        ],
+        [
+          2965,
+          200
+        ],
+        [
+          2982,
+          217
+        ],
+        [
+          2998,
+          233
+        ]
+      ],
+      "files": [
+        "/sol/index.html",
+        "/sol/style.css",
+        "/sol/app.js",
+        "/assets/23.jpg",
+        "/assets/18.jpg",
+        "/assets/0.jpg",
+        "/assets/22.jpg",
+        "/assets/13.jpg"
+      ]
+    },
+    {
+      "code": "sol",
+      "width": 768,
+      "height": 1024,
+      "js": true,
+      "reduce": true,
+      "issues": [],
+      "bytes": 1305607,
+      "cls": 0,
+      "lcp": 148,
+      "focus": "<a class=\"skip\" href=\"#contenido\">Saltar al contenido</a>",
+      "task": {
+        "tabs": 27,
+        "estados": [
+          "Consulta simulada\n\nNo se envió ningún dato ni se hizo una reserva.\n\nTerraza · 2 personas · 7 noches · Paseo. Total ilustrativo de hospedaje · $17,500 MXN.\n\nCon el café de la mañana, cuéntale a tu anfitrión qué te gustaría conocer y armen juntos un paseo.\n\nModificar consulta",
+          "Consulta simulada\n\nNo se envió ningún dato ni se hizo una reserva.\n\nPatio · 1 persona · 1 noche · Descanso. Total ilustrativo de hospedaje · $1,800 MXN.\n\nUna idea para empezar despacio. Lleva tu café al patio compartido.\n\nModificar consulta"
+        ],
+        "error": "Indica si viaja una persona o dos."
+      },
+      "motion": [],
+      "files": [
+        "/sol/index.html",
+        "/sol/style.css",
+        "/sol/app.js",
+        "/assets/23.jpg",
+        "/assets/18.jpg",
+        "/assets/0.jpg",
+        "/assets/22.jpg",
+        "/assets/13.jpg"
+      ]
+    },
+    {
+      "code": "sol",
+      "width": 1440,
+      "height": 900,
+      "js": true,
+      "reduce": false,
+      "issues": [],
+      "bytes": 1305607,
+      "cls": 0,
+      "lcp": 156,
+      "focus": "<a class=\"skip\" href=\"#contenido\">Saltar al contenido</a>",
+      "task": {
+        "tabs": 27,
+        "estados": [
+          "Consulta simulada\n\nNo se envió ningún dato ni se hizo una reserva.\n\nTerraza · 2 personas · 7 noches · Paseo. Total ilustrativo de hospedaje · $17,500 MXN.\n\nCon el café de la mañana, cuéntale a tu anfitrión qué te gustaría conocer y armen juntos un paseo.\n\nModificar consulta",
+          "Consulta simulada\n\nNo se envió ningún dato ni se hizo una reserva.\n\nPatio · 1 persona · 1 noche · Descanso. Total ilustrativo de hospedaje · $1,800 MXN.\n\nUna idea para empezar despacio. Lleva tu café al patio compartido.\n\nModificar consulta"
+        ],
+        "error": "Indica si viaja una persona o dos."
+      },
+      "motion": [
+        [
+          51,
+          0
+        ],
+        [
+          68,
+          17
+        ],
+        [
+          85,
+          33
+        ],
+        [
+          101,
+          50
+        ],
+        [
+          118,
+          67
+        ],
+        [
+          135,
+          83
+        ],
+        [
+          151,
+          0
+        ],
+        [
+          168,
+          17
+        ],
+        [
+          185,
+          33
+        ],
+        [
+          201,
+          50
+        ],
+        [
+          218,
+          67
+        ],
+        [
+          235,
+          83
+        ],
+        [
+          251,
+          100
+        ],
+        [
+          268,
+          117
+        ],
+        [
+          285,
+          133
+        ],
+        [
+          468,
+          0
+        ],
+        [
+          485,
+          17
+        ],
+        [
+          501,
+          33
+        ],
+        [
+          518,
+          50
+        ],
+        [
+          535,
+          67
+        ],
+        [
+          551,
+          83
+        ],
+        [
+          568,
+          100
+        ],
+        [
+          585,
+          117
+        ],
+        [
+          601,
+          133
+        ],
+        [
+          618,
+          150
+        ],
+        [
+          635,
+          167
+        ],
+        [
+          651,
+          183
+        ],
+        [
+          668,
+          200
+        ],
+        [
+          685,
+          217
+        ],
+        [
+          701,
+          233
+        ],
+        [
+          801,
+          0
+        ],
+        [
+          818,
+          17
+        ],
+        [
+          835,
+          33
+        ],
+        [
+          851,
+          50
+        ],
+        [
+          868,
+          67
+        ],
+        [
+          885,
+          83
+        ],
+        [
+          901,
+          100
+        ],
+        [
+          918,
+          117
+        ],
+        [
+          935,
+          133
+        ],
+        [
+          951,
+          150
+        ],
+        [
+          968,
+          167
+        ],
+        [
+          985,
+          183
+        ],
+        [
+          1001,
+          200
+        ],
+        [
+          1018,
+          217
+        ],
+        [
+          1035,
+          233
+        ],
+        [
+          2185,
+          0
+        ],
+        [
+          2201,
+          17
+        ],
+        [
+          2218,
+          33
+        ],
+        [
+          2235,
+          50
+        ],
+        [
+          2251,
+          67
+        ],
+        [
+          2268,
+          83
+        ],
+        [
+          2285,
+          100
+        ],
+        [
+          2301,
+          117
+        ],
+        [
+          2318,
+          133
+        ],
+        [
+          2335,
+          150
+        ],
+        [
+          2351,
+          167
+        ],
+        [
+          2368,
+          183
+        ],
+        [
+          2385,
+          200
+        ],
+        [
+          2401,
+          217
+        ],
+        [
+          2418,
+          233
+        ],
+        [
+          2485,
+          0
+        ],
+        [
+          2501,
+          17
+        ],
+        [
+          2518,
+          33
+        ],
+        [
+          2535,
+          50
+        ],
+        [
+          2551,
+          67
+        ],
+        [
+          2568,
+          83
+        ],
+        [
+          2585,
+          100
+        ],
+        [
+          2601,
+          117
+        ],
+        [
+          2618,
+          133
+        ],
+        [
+          2635,
+          150
+        ],
+        [
+          2651,
+          167
+        ],
+        [
+          2668,
+          183
+        ],
+        [
+          2685,
+          200
+        ],
+        [
+          2701,
+          217
+        ],
+        [
+          2718,
+          233
+        ],
+        [
+          2835,
+          0
+        ],
+        [
+          2851,
+          17
+        ],
+        [
+          2868,
+          33
+        ],
+        [
+          2885,
+          50
+        ],
+        [
+          2901,
+          67
+        ],
+        [
+          2918,
+          83
+        ],
+        [
+          2935,
+          100
+        ],
+        [
+          2951,
+          117
+        ],
+        [
+          2968,
+          133
+        ],
+        [
+          2985,
+          150
+        ],
+        [
+          3001,
+          167
+        ],
+        [
+          3018,
+          183
+        ],
+        [
+          3035,
+          200
+        ],
+        [
+          3051,
+          217
+        ],
+        [
+          3068,
+          233
+        ]
+      ],
+      "files": [
+        "/sol/index.html",
+        "/sol/style.css",
+        "/sol/app.js",
+        "/assets/23.jpg",
+        "/assets/18.jpg",
+        "/assets/0.jpg",
+        "/assets/22.jpg",
+        "/assets/13.jpg"
+      ]
+    },
+    {
+      "code": "sol",
+      "width": 390,
+      "height": 844,
+      "js": false,
+      "reduce": true,
+      "issues": [],
+      "bytes": 1301673,
+      "cls": 0,
+      "lcp": 0,
+      "files": [
+        "/sol/index.html",
+        "/sol/style.css",
+        "/assets/23.jpg",
+        "/assets/18.jpg",
+        "/assets/0.jpg",
+        "/assets/22.jpg",
+        "/assets/13.jpg"
+      ]
+    }
+  ],
+  "chromium": "149.0.7827.55"
+}

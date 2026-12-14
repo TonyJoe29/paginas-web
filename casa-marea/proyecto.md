@@ -1,0 +1,13 @@
+# Casa Marea · piloto 05 · 13 diciembre 2026
+
+Base 16042aab9bf3cdf83bc5db3e35c9ba012a1208ae. Nuevo, sin checkpoint previo. Double Diamond. Demostración ficticia en español de hospedaje boutique en Mazatlán, Sinaloa, México. Parejas, viajeros solos y visitantes buscan trato personal. Generar interés y consulta calificada local. Comunicar experiencia, confianza y diferencia. Hipótesis sintéticas comunes para comparar.
+
+Seis habitaciones. Patio, planta baja con salida al patio compartido, queen, 22 m², 1800 MXN por noche. Terraza, planta alta por escaleras con terraza privada, king, 32 m², 2500 MXN por noche. Ambas para 1 o 2, baño privado, aire acondicionado, café de mañana incluido, anfitrión ayuda a planear paseo según gustos. Sin afirmar vista, playa propia, ubicación precisa, disponibilidad, clasificaciones, reseñas o garantías. Importes ilustrativos.
+
+Tarea obligatoria con JS. Explorar, elegir cuarto y conservarlo en consulta, indicar personas 1/2, noches 1–7, interés Descanso o Paseo, validar omisión recuperable, simular, ver resumen explícito sin envío y poder modificar. Sin datos personales, texto libre, persistencia, enlaces externos, pagos, reservas ni red externa. Identificar demo ficticia y fotos ilustrativas desde inicio. Sin JS oferta y aviso accesibles. HTML CSS JS nativos, archivos index.html, style.css, app.js por carpeta, imágenes ../assets/N.jpg. Funciona al abrir archivo. CSP meta default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none' y robots noindex. 320/390/768/1440, teclado, foco, reducción, sin desbordes. Hasta 2 MB de recursos cargados al inicio. Sin landing convencional. Decisiones de diseño libres. Registrar tres estructuras, elección y límites en notas.md dentro de carpeta.
+
+Investigación pública 13-12-2026. Observación de contenido disponible, sin reutilizar imágenes de referencia, sin entrevistas.
+- https://www.casadeleyendas.net/ Casa de Leyendas en Mazatlán comunica trato personal, carácter de hacienda y equipamiento. Concretar el gesto del anfitrión.
+- https://tics.mazatlan.gob.mx/tourist/ Directorio turístico municipal, ficha 69c198b01c4b7 de Casa Lucila Boutique en Mazatlán presenta fotografía y ubicación. Separar contexto geográfico de evidencia física.
+- https://thelocalproject.com.au/articles/kehai-house-by-hw-studio-the-local-project/ Kehai House, fotografía editorial de César Béjar y Gustavo Quiroz, patio como eje y aperturas puntuales. Explorar relación interior/exterior.
+- https://www.designhotels.com/hotels/mexico/oaxaca/otro-oaxaca/rooms-rates/ Otro Oaxaca, galería y fichas con superficie, cama y capacidad. Comparar atributos a la misma escala.

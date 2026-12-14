@@ -1,0 +1,240 @@
+:root {
+  --paper: #fbf4e3;
+  --ink: #752f1d;
+  --accent: #a2391d;
+  --line: #782d1b52;
+  --gutter: clamp(18px, 3.5vw, 68px);
+  --serif: Georgia, "Times New Roman", serif;
+}
+* { box-sizing: border-box }
+body {
+  margin: 0 auto;
+  max-width: 1900px;
+  padding-inline: var(--gutter);
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.5 Arial, sans-serif;
+}
+[hidden], html:not(.ready) .js { display: none }
+.skip:focus {
+  position: absolute;
+  z-index: 2;
+  top: 12px;
+  left: 12px;
+  padding: 12px;
+  background: var(--paper);
+  text-decoration: underline;
+}
+.skip:not(:focus) {
+  display: block;
+  position: absolute;
+  clip-path: inset(100%);
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+a { color: inherit; text-decoration: none }
+button, select { font: inherit; cursor: pointer }
+:focus-visible {
+  outline: 3px solid #105d66;
+  outline-offset: 4px;
+}
+header, nav, .action, .brand, .notice, figcaption, .choices a {
+  display: flex;
+  align-items: center;
+}
+header {
+  justify-content: space-between;
+  min-height: clamp(90px, 10.5vh, 130px);
+  gap: 15px;
+  border-bottom: 1px solid var(--ink);
+}
+.brand {
+  font: 400 clamp(31px, 3.1vw, 54px)/1 var(--serif);
+  letter-spacing: -.06em;
+  gap: .3em;
+}
+.brand svg { color: var(--accent); width: 1.15em }
+nav { gap: clamp(24px, 3.4vw, 70px) }
+nav a, .compare {
+  padding-block: 12px;
+  font-size: .96rem;
+  text-underline-offset: .45em;
+}
+nav a[aria-current], nav a:hover, .compare { text-decoration: underline }
+.action {
+  justify-content: center;
+  gap: 1.2em;
+  min-height: 48px;
+  border: 1px solid var(--accent);
+  padding: .7em 1.25em;
+  color: var(--paper);
+  background: var(--accent);
+  font-size: .96rem;
+}
+.action span, .choices span { font: 1.4rem/1 Arial, sans-serif }
+.action:hover { background: var(--ink) }
+.notice {
+  justify-content: space-between;
+  padding-block: 14px;
+  gap: 6px;
+  font-size: .82rem;
+}
+.notice span:first-child, .label {
+  font-size: .77rem;
+  font-weight: 600;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+article {
+  display: grid;
+  grid-template-columns: 55% 45%;
+  min-height: clamp(650px, 82svh, 1080px);
+  padding-bottom: 20px;
+}
+article + article { scroll-margin-top: 20px }
+figure { margin: 0; display: grid; grid-template-rows: 1fr auto }
+figure img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  contain: size;
+}
+figcaption {
+  gap: 12px;
+  min-height: 64px;
+  font: italic 1.25rem/1 var(--serif);
+}
+figcaption span { font: .76rem Arial, sans-serif; letter-spacing: .1em }
+figcaption span::after { content: ""; display: inline-block; width: 40px; margin: 0 4px 4px 14px; border-top: 1px solid }
+figcaption a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  font: 1.5rem/1 Arial, sans-serif;
+}
+figcaption a:first-of-type { margin-left: auto }
+figcaption a:hover { background: var(--ink); color: var(--paper) }
+.copy {
+  align-self: center;
+  width: 79%;
+  max-width: 550px;
+  margin: 16px auto 66px;
+}
+.postmark {
+  position: relative;
+  width: clamp(132px, 12vw, 205px);
+  aspect-ratio: 1.4;
+  margin: -8px 0 18px auto;
+}
+.postmark img {
+  position: absolute;
+  height: 100%;
+  width: 55%;
+  right: 0;
+  object-fit: cover;
+  padding: 8px;
+  background: #ead7ac;
+  mask: radial-gradient(circle at 4px 0, transparent 2px, #000 2.5px) 0 0 / 8px 52% repeat-x,
+        radial-gradient(circle at 4px 100%, transparent 2px, #000 2.5px) 0 100% / 8px 52% repeat-x;
+  transform: rotate(9deg);
+}
+.postmark svg {
+  position: absolute;
+  inset: 18% 0 0;
+  width: 100%;
+  transform: rotate(-10deg);
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 1.5;
+}
+.postmark text { font: bold 9px Arial, sans-serif; letter-spacing: 1.5px; fill: var(--ink); stroke: none }
+h1, h2 {
+  margin: 0;
+  font: normal clamp(3rem, 6.25vw, 7.6rem)/.94 var(--serif);
+  letter-spacing: -.058em;
+}
+em { color: var(--accent) }
+h2 { margin-top: 18px; font-style: italic }
+p {
+  margin: 1.4em 0;
+  font-size: clamp(1rem, 1.22vw, 1.35rem);
+  max-width: 43ch;
+  color: #50372d;
+}
+.choices { border-top: 1px solid var(--line); margin-top: 2rem }
+.choices a {
+  font: 1.8rem/1.1 var(--serif);
+  gap: .65em;
+  padding-block: .5em;
+  border-bottom: 1px solid var(--line);
+}
+small { font: .9rem/1.3 Arial, sans-serif }
+.choices small { margin-left: auto }
+.choices a:hover, .compare:hover { color: var(--accent) }
+ul { margin: 0; padding: 0; list-style: none; font-size: .96rem }
+li { border-top: 1px solid var(--line); padding: .62em 0 }
+.rate { font: 2rem var(--serif); margin: .9em 0 .7em }
+.copy .action { width: 100% }
+.compare { display: block; text-align: center; margin-top: 6px }
+#consulta h2 { font-size: clamp(2.7rem, 4.8vw, 6rem) }
+.fields { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px }
+label { font-size: .94rem }
+select {
+  display: block;
+  width: 100%;
+  font-size: 1rem;
+  margin-top: 4px;
+  min-height: 48px;
+  padding: .45em;
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--ink);
+  border-radius: 0;
+}
+#total, #error { font-size: 1rem }
+#error, #detalle { font-weight: 600 }
+#error { color: #9e220b }
+[aria-invalid="true"] { box-shadow: inset 0 -3px #9e220b }
+@media (prefers-reduced-motion: no-preference) {
+  .action, figcaption a { transition: background-color .16s, color .16s }
+  .choices span { transition: transform .18s ease-out }
+  .choices a:hover span { transform: translateX(4px) }
+  .ready article:not([hidden]) .copy { animation: appear .24s ease-out }
+  @keyframes appear {
+    from { opacity: .65; transform: translateY(5px) }
+  }
+}
+@media (max-width: 875px) {
+  header { flex-wrap: wrap; min-height: 0; padding-top: 15px; gap: 5px }
+  .brand { font-size: clamp(24px, 6.8vw, 38px); gap: 6px }
+  header .action { min-height: 44px; padding: 8px 12px; font-size: .86rem; gap: 8px }
+  nav { order: 1; width: 100%; justify-content: space-evenly }
+  .notice { justify-content: center; padding-block: 10px }
+  .notice span:first-child { display: none }
+  article { display: block; min-height: 0; padding-bottom: 36px }
+  figure img { height: clamp(220px, 36svh, 480px) }
+  figcaption { min-height: 58px }
+  .copy { width: 100%; max-width: 590px; margin: 15px auto 0 }
+  .postmark { float: right; width: clamp(100px, 26vw, 155px); margin: 4px 6px 0 0 }
+  h1, h2 { font-size: clamp(2.6rem, 11.5vw, 5.8rem) }
+  p { margin: 1.15em 0; max-width: none; clear: both }
+  .choices { margin-top: 1.25rem }
+  .choices a { font-size: 1.55rem; gap: .5em }
+  #consulta figure img { height: clamp(90px, 18svh, 230px) }
+  #consulta figcaption { display: none }
+  #consulta h2 { font-size: clamp(2.5rem, 9vw, 4rem) }
+}
+@media (max-width: 380px) {
+  header .action { font-size: .81rem; padding-inline: 9px }
+  header .action span { display: none }
+  .notice { font-size: .76rem }
+  .fields { gap: 12px 8px }
+  select { padding: .2em; font-size: .94rem }
+  .choices small { font-size: .8rem }
+  .postmark { width: 84px }
+}

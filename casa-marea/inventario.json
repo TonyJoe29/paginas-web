@@ -1,0 +1,99 @@
+{
+  "fecha": "2026-12-13",
+  "credito": "Unsplash, autores individuales sin confirmar, atribución opcional",
+  "licencia": "https://unsplash.com/license",
+  "estado": "Stock conceptual para demo, cero fotos auténticas. Sin aval ni releases comerciales verificados. No vender archivos ni replicar banco. Reemplazar antes de producción.",
+  "a": [
+    {
+      "file": "assets/0.jpg",
+      "uso": "Patio, cama y puerta al jardín",
+      "url": "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=1440&q=78&fm=jpg",
+      "bytes": 256844,
+      "sha256": "7324ecfaf6aa045db17dd4c1fff737b2596bcc3fc6f8ff511def6d150916a6e1"
+    },
+    {
+      "file": "assets/1.jpg",
+      "uso": "reserva, cama y luz lateral",
+      "url": "https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=1440&q=78&fm=jpg",
+      "bytes": 182425,
+      "sha256": "77f0d729b5a0faeaa475ad40650533b62f0d4572f9ec6b20a4d4674e4107c42b"
+    },
+    {
+      "file": "assets/6.jpg",
+      "uso": "umbral de madera al mar",
+      "url": "https://images.unsplash.com/photo-1602002418082-a4443e081dd1?w=1440&q=78&fm=jpg",
+      "bytes": 294240,
+      "sha256": "1a5b2060c6d622967a57ab9b26f1cfecc1a21a787e329ca498ca84bf44e706a8"
+    },
+    {
+      "file": "assets/11.jpg",
+      "uso": "orilla clara",
+      "url": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1440&q=78&fm=jpg",
+      "bytes": 181003,
+      "sha256": "d20625fa8c8afb68722213b86a4059f0c9c7d9d83ca7c484ef1d9115aa5c95d6"
+    },
+    {
+      "file": "assets/12.jpg",
+      "uso": "playa al ocaso",
+      "url": "https://images.unsplash.com/photo-1473116763249-2faaef81ccda?w=1440&q=78&fm=jpg",
+      "bytes": 188470,
+      "sha256": "5682f7b85154bbf840d53a8591302aab8c66e32358c9e310e11779807105a75a"
+    },
+    {
+      "file": "assets/13.jpg",
+      "uso": "manos y café",
+      "url": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1440&q=78&fm=jpg",
+      "bytes": 177012,
+      "sha256": "69ab7c4bdc75748afa709f8031f104bc39b3514bfb09e9f506908cc6ead600ae"
+    },
+    {
+      "file": "assets/14.jpg",
+      "uso": "desayuno, solo ambiente",
+      "url": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?w=1440&q=78&fm=jpg",
+      "bytes": 176332,
+      "sha256": "90961d644f521bb3fabc78b5f2e0a4569c59369e1d544c94be30ce7c39526eb3"
+    },
+    {
+      "file": "assets/17.jpg",
+      "uso": "palmera y hamaca",
+      "url": "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=1440&q=78&fm=jpg",
+      "bytes": 237548,
+      "sha256": "6ea1040dd5c068ce4100093413c95cdd89538fe1f54e9b05c320f727aa275c91"
+    },
+    {
+      "file": "assets/18.jpg",
+      "uso": "ola vertical",
+      "url": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?w=1440&q=78&fm=jpg",
+      "bytes": 281391,
+      "sha256": "1a31a57bfbea08b284fc023738acfa2c154393c8c82e1f5bfc2632a2ffb44c2f"
+    },
+    {
+      "file": "assets/20.jpg",
+      "uso": "sala con plantas",
+      "url": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1440&q=78&fm=jpg",
+      "bytes": 281630,
+      "sha256": "4c755dceb1f6cb5c0febb0c5eec95db621d964fd132e7bcb0f3005c106162f8d"
+    },
+    {
+      "file": "assets/22.jpg",
+      "uso": "Terraza, dormitorio amplio con ventanal",
+      "url": "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=1440&q=78&fm=jpg",
+      "bytes": 205539,
+      "sha256": "e27040e4de9b9d0d1293cd2e3dff02e4baff969aec6177e7adaab745d354e733"
+    },
+    {
+      "file": "assets/23.jpg",
+      "uso": "balcón al ocaso",
+      "url": "https://images.unsplash.com/photo-1615880484746-a134be9a6ecf?w=1440&q=78&fm=jpg",
+      "bytes": 366315,
+      "sha256": "978f0dd03b68b80273ef9814f2f21f1db6d5ba765688516fafb357791dc1e7f1"
+    },
+    {
+      "file": "assets/28.jpg",
+      "uso": "arquitectura blanca y palmas al anochecer",
+      "url": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=1440&q=78&fm=jpg",
+      "bytes": 237710,
+      "sha256": "807294672a4b1d3353df0738adc76db2e5567e208ffb9e83f4d1c683ce3738ff"
+    }
+  ]
+}

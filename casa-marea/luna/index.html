@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Casa Marea · Hospedaje boutique en Mazatlán · Demo ficticia</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg aria-hidden="true" viewBox="0 0 52 48" width="48" height="44" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M7 31V21a19 19 0 0 1 38 0v10M13 28v-7a13 13 0 0 1 26 0v12M19 29v-8a7 7 0 0 1 14 0v12"/>
+        <path d="M1 34q12-8 25-2t25-2M1 40q12-8 25-2t25-2M1 46q12-8 25-2t25-2"/>
+      </svg>
+      Casa Marea
+    </div>
+    <span class="disclosure">Demo ficticia · Fotos conceptuales</span>
+    <a href="#cuartos">Comparar cuartos</a>
+  </header>
+  <main>
+    <div class="intro">
+      <div>
+        <p class="kicker">Hospedaje boutique &nbsp; / &nbsp; Mazatlán, Sinaloa</p>
+        <h1>¿Salir al patio o subir <em>a tu propia terraza?</em></h1>
+      </div>
+      <p>Seis cuartos en Mazatlán. Por la mañana hay café y puedes planear el paseo con tu anfitrión.</p>
+    </div>
+    <noscript>La consulta simulada requiere JavaScript. Puedes comparar ambos cuartos aquí.</noscript>
+    <section id="cuartos" aria-label="Comparar cuartos" tabindex="-1">
+      <div class="quick">
+        <a href="#terraza"><b>Terraza</b><span>Alta · Escaleras</span><strong>$2,500</strong></a>
+        <a href="#patio"><b>Patio</b><span>Baja · Patio común</span><strong>$1,800</strong></a>
+        <p>MXN por cuarto y noche · Importes ilustrativos</p>
+      </div>
+      <div class="common">
+        <p>1 o 2 personas · Baño privado · Aire acondicionado</p>
+        <p>La terraza privada suma <strong>$700 MXN</strong> por noche.</p>
+      </div>
+      <article id="terraza" tabindex="-1">
+        <div class="level">
+          <span>Planta alta</span>
+          <svg aria-hidden="true" viewBox="0 0 128 91" width="124" height="88" stroke="currentColor" fill="none" stroke-width="1.5">
+            <defs>
+              <g id="casa">
+                <path d="M2 86h124M10 86V45h19V10h61v35h26v41M26 10h67M7 45h112M90 30h26v15M96 30v15m7-15v15m7-15v15M43 45V20h12v25m11 0V20h12v25M22 86V65a9 9 0 0 1 18 0v21m12 0V65a9 9 0 0 1 18 0v21m12 0V65a9 9 0 0 1 18 0v21"/>
+                <circle cx="110" cy="12" r="7"/>
+              </g>
+            </defs>
+            <path d="M29 10h61v20h26v15H29z" class="active"/>
+            <use href="#casa"/>
+          </svg>
+        </div>
+        <img width="1440" height="960" fetchpriority="high" src="../assets/22.jpg" alt="Dormitorio amplio con ventanal, imagen conceptual">
+        <div class="details">
+          <h2>Terraza</h2>
+          <p>Subes por escaleras. La terraza es solo para ti y quien te acompañe.</p>
+          <p class="spec">32 m² &nbsp; / &nbsp; Cama king</p>
+          <p class="price"><strong>$2,500</strong> MXN por noche</p>
+          <button type="button" data-room="Terraza" aria-pressed="false" hidden>Elegir Terraza</button>
+        </div>
+      </article>
+      <div class="stairs" aria-hidden="true">
+        <svg viewBox="0 0 70 62" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path d="M0 61h15V49h10V37h10V25h10V13h10V1h15"/>
+        </svg>
+      </div>
+      <article id="patio" tabindex="-1">
+        <div class="level">
+          <span>Planta baja</span>
+          <svg aria-hidden="true" viewBox="0 0 128 91" width="124" height="88" stroke="currentColor" fill="none" stroke-width="1.5">
+            <path d="M10 45h106v41H10z" class="active"/>
+            <use href="#casa"/>
+          </svg>
+        </div>
+        <img width="1440" height="960" src="../assets/0.jpg" alt="Cama y puerta hacia el jardín, imagen conceptual">
+        <div class="details">
+          <h2>Patio</h2>
+          <p>Abres la puerta y sales al patio que compartes con otros huéspedes.</p>
+          <p class="spec">22 m² &nbsp; / &nbsp; Cama queen</p>
+          <p class="price"><strong>$1,800</strong> MXN por noche</p>
+          <button type="button" data-room="Patio" aria-pressed="false" hidden>Elegir Patio</button>
+        </div>
+      </article>
+      <p class="caption">Importes ilustrativos por cuarto. Fotografías conceptuales de Unsplash.</p>
+    </section>
+    <div class="stay">
+      <aside>
+        <img width="1440" height="960" loading="lazy" src="../assets/13.jpg" alt="Pausa para un café, imagen conceptual">
+        <div>
+          <h2>¿Café y un paseo?</h2>
+          <p>El café de la mañana está incluido. Cuéntale a tu anfitrión qué te gusta y planeen juntos por dónde empezar a conocer Mazatlán.</p>
+        </div>
+      </aside>
+      <section id="consulta" aria-label="Consulta simulada" hidden>
+        <p class="kicker">Consulta simulada</p>
+        <div id="inicio">
+          <h2>¿Dónde te quedas?</h2>
+          <a href="#cuartos">Elige un cuarto para empezar</a>
+        </div>
+        <form novalidate autocomplete="off" hidden>
+          <h2 tabindex="-1" id="cuarto"></h2>
+          <a id="cambiar" href="#cuartos">Volver a comparar</a>
+          <div class="fields">
+            <label>Personas
+              <select id="personas" required>
+                <option value="">Elige</option><option>1</option><option>2</option>
+              </select>
+            </label>
+            <label>Noches
+              <select id="noches" required>
+                <option value="">Elige</option><option>1</option><option>2</option><option>3</option>
+                <option>4</option><option>5</option><option>6</option><option>7</option>
+              </select>
+            </label>
+            <label>Interés
+              <select id="interes" required>
+                <option value="">Elige</option><option>Descanso</option><option>Paseo</option>
+              </select>
+            </label>
+          </div>
+          <p id="error" role="alert" hidden></p>
+          <p id="importe" aria-live="polite"></p>
+          <button id="preparar">Preparar consulta simulada</button>
+        </form>
+        <div id="resumen" hidden>
+          <h2 tabindex="-1" id="resultado">Consulta simulada lista</h2>
+          <p id="preferencias"></p>
+          <p id="total"></p>
+          <p>Sin envío. No se hizo ninguna reserva.</p>
+          <button type="button" id="editar">Modificar consulta</button>
+        </div>
+        <p class="caption">Solo en esta página. Sin envíos, reservas ni consulta de disponibilidad.</p>
+      </section>
+    </div>
+  </main>
+  <footer><span>Casa Marea · Mazatlán, Sinaloa, México</span><a href="#cuartos">Comparar cuartos</a></footer>
+</body>
+</html>
