@@ -1,0 +1,11 @@
+# Imágenes conceptuales · herramienta integrada image_gen
+
+Create an exceptional photorealistic premium Mexican chocolate advertising still life, square crop. Warm sunlit pink terracotta matte plaster surface filling entire background. A single large artisanal dark chocolate bar, three quarters wrapped in vivid vermilion tomato-red textured paper, lies diagonally from bottom left to top right (25 degrees clockwise from vertical), seen from almost overhead. The opening at upper right reveals two rows of thick embossed segmented dark chocolate and beautifully crinkled peeled back golden foil. Front packaging features ONLY the exact word "ORIGEN" in large beautiful cream high contrast roman serif capitals ACROSS the width and intricate vintage engraved deep burgundy botanical illustrations of cacao fruits and leaves filling wrapper around the logo. Two broken pieces of rich dark chocolate and cocoa beans and a few fine crumbs artfully scattered either side on surface. Graphic hard sunlight from top left, sharp rich cast shadows, palpable texture, luxury editorial photography, real imperfections. Centered full bar fills 78 percent image height with breathing room. No other text, no border, no props.
+
+Variantes referenciadas a la primera imagen
+
+Same brand editorial photo series. Square image. Match composition, typography ORIGEN and embossing, change flavor to milk chocolate, lighter caramel brown chocolate, marigold yellow wrapper with sepia engraving and dark brown lettering on pale golden maize plaster
+
+Same brand editorial photo series. Square image. Match composition, typography ORIGEN and embossing, change flavor to dark chocolate with sea salt flakes scattered on the pieces, mineral sky blue wrapper with navy engraving and navy lettering on pale blue plaster
+
+Same brand editorial photo series. Square image. a completely different image for the making-of feature: extreme macro swirl of glossy liquid melted chocolate folding in ribbons, silky tactile photorealistic, entirely fills frame, warm directional sunlight, no wrapper no lettering no objects

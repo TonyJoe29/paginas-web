@@ -1,0 +1,7 @@
+{
+  "modo": "demo-local",
+  "entradas": ["build.mjs", "server.mjs", "src", "pruebas"],
+  "rutas": ["/"],
+  "presupuesto": {"codigo": 60000, "imagen": 600000, "lcp": 2500, "cls": 0.1},
+  "recorridos": ["Teclado", "Producto", "Cantidades", "Bolsa vacía", "Simulación", "Interrupción", "Privacidad"]
+}

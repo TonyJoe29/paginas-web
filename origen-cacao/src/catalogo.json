@@ -1,0 +1,41 @@
+[
+  {
+    "id": "oscuro",
+    "nombre": "oscuro",
+    "cacao": 72,
+    "precio": 145,
+    "gramos": 80,
+    "descripcion": "Un quiebre firme, notas de frutos rojos y un final largo de cacao tostado.",
+    "parte": "Seco y sonoro",
+    "prueba": "Acidez de frutos rojos, poco dulzor",
+    "final": "Tostado y persistente",
+    "ingredientes": "Pasta de cacao, azúcar de caña y manteca de cacao.",
+    "color": "Rojo bermellón"
+  },
+  {
+    "id": "leche",
+    "nombre": "con leche",
+    "cacao": 45,
+    "precio": 130,
+    "gramos": 80,
+    "descripcion": "Se funde despacio, con notas de leche y un dulzor que recuerda al caramelo.",
+    "parte": "Suave y fino",
+    "prueba": "Cremoso, de dulzor alto",
+    "final": "Caramelo ligero",
+    "ingredientes": "Pasta de cacao, azúcar de caña, leche entera en polvo y manteca de cacao. Contiene leche.",
+    "color": "Amarillo maíz"
+  },
+  {
+    "id": "sal",
+    "nombre": "con sal",
+    "cacao": 65,
+    "precio": 155,
+    "gramos": 80,
+    "descripcion": "Cristales de sal y cacao intenso. Textura crujiente y un final salino.",
+    "parte": "Firme, con cristales",
+    "prueba": "Dulzor medio y cacao intenso",
+    "final": "Salino y breve",
+    "ingredientes": "Pasta de cacao, azúcar de caña, manteca de cacao y sal de mar.",
+    "color": "Azul mineral"
+  }
+]

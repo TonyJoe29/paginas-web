@@ -1,0 +1,4 @@
+# Piloto 09 · ORIGEN
+Modo exploración TRIAL, caso único abierto, sin control causal. Base main 67d15c3. Método de ficha del taller con Double Diamond V0.3 a9ca213. Presupuesto de tres estructuras, un desarrollo y hasta tres rondas de corrección tras prototipo. Sin checkpoint previo.
+Hipótesis previa a implementar. Una mesa de cata que une fractura, dulzor y final con la receta ayuda a elegir incluso sin fotografía. Público supuesto de México que duda entre intensidad y textura. Tarea local de comparar, consultar, agregar, rectificar y simular sin envío, persistencia ni datos personales.
+Aceptación mediante rúbrica web/creative-director/EVALUATION.md y web.json. Evidencia a 320/390/768/1440 px, teclado y foco, movimiento interrumpible y reducido, lectura sin JS, cero solicitudes externas, LCP local ≤2500 ms, CLS ≤0.1, JS+CSS ≤60 kB y cada imagen ≤600 kB. Sin publicación ni promesas de origen.

@@ -1,0 +1,24 @@
+{
+  "sitio": "origen-cacao",
+  "runId": "3d4060c9-1fb2-4aca-9f23-4f272fdecbd5",
+  "inicio": "2026-12-14T01:17:40.018Z",
+  "node": "v22.12.0",
+  "estado": "controles automáticos superados",
+  "fase": "evidencia",
+  "revision": "67d15c3",
+  "huella": "6a2dd582c42c8e2b52c3689fee1353074c71692b2f2ad80cddb5555c421ac53e",
+  "paquete": {
+    "archivos": 13,
+    "codigo": 11530,
+    "imagen": 344226
+  },
+  "mediciones": {
+    "vistas": 5,
+    "recorridos": 7,
+    "enlaces": 21,
+    "lcpMax": 220,
+    "clsMax": 0
+  },
+  "navegador": "Chromium 149.0.7827.55",
+  "fin": "2026-12-14T01:17:50.262Z"
+}

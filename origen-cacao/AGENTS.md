@@ -1,0 +1,2 @@
+# ORIGEN
+Trabajar solo en esta carpeta. Ficha en proyecto.md, decisiones en decisiones.md y última evidencia en checkpoint.md. Mantener el método de ficha del catálogo. Datos sintéticos, servidor de bucle local, sin publicar ni enviar pedidos. Editar src y reconstruir con node build.mjs. Desde la raíz Git ejecutar npm run verify -- origen-cacao. Seguir release.md para el traspaso.

@@ -1,0 +1,1 @@
+body :is(button,.controls,.perfil:not(:first-child)){display:none!important}

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es-MX"><head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; form-action 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ORIGEN — Cacao &amp; Chocolate · Mesa de cata</title>
+<link rel="icon" href="img/cacao.svg"><link rel="stylesheet" href="estilo.css">
+<noscript><link rel="stylesheet" href="lectura.css"></noscript>
+<script defer src="tienda.js"></script></head>
+<body id="inicio">
+<header>
+<nav><a href="#tabletas">Tabletas</a><a href="#proceso">Proceso</a></nav>
+<a class="logo" href="#inicio">ORIGEN<small>Cacao &amp; Chocolate</small></a>
+<button id="bag" aria-label="Abrir bolsa"><svg width="22" height="24" viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 8h16l2 16H2zM8 11V6a4 4 0 0 1 8 0v5"/></svg><span>Bolsa</span> (<span id="count">0</span>)</button>
+</header>
+<main>
+<section id="muestra" data-index="0" aria-label="Mesa de cata">
+<div class="copy">
+<div class="label"><i></i> Chocolate artesanal mexicano</div>
+<div class="perfiles" aria-live="polite" aria-atomic="true">
+<!--serie--><div class="perfil" data-slide="@i@">
+<h1>Chocolate<br><em>@nombre@</em></h1>
+<div class="spec">@cacao@% cacao <b>·</b> @gramos@ g <b>·</b> $@precio@ MXN</div>
+<p>@descripcion@</p>
+</div><!--fin-->
+</div>
+<div class="actions"><button class="primary" id="ver">Ver tableta <span class="arrow"></span></button>
+<noscript><a href="#tabletas">Ver todas las tabletas ↓</a></noscript>
+<div class="controls">
+<button id="prev" aria-label="Tableta anterior"><span class="arrow"></span></button>
+<span id="position">01</span><span class="line"></span>03
+<button id="next" aria-label="Tableta siguiente"><span class="arrow"></span></button>
+</div></div></div>
+<div class="foto">
+<!--serie--><img class="toma" @prioridad@ src="img/@id@560.webp" @fuente@="img/@id@560.webp 560w, img/@id@1120.webp 1120w" sizes="(max-width:700px) 100vw, 51vw" alt="Chocolate @nombre@ en papel con grabados de cacao. @color@." width="1120" height="1120"><!--fin-->
+<div class="stamp" aria-hidden="true">
+<svg viewBox="0 0 120 120"><defs><path id="ring" d="M60 60m-45 0a45 45 0 1 1 90 0a45 45 0 1 1 -90 0"/></defs><text><textPath href="#ring" textLength="281">CACAO Y CHOCOLATE ✦ MÉXICO ✦ </textPath></text></svg>
+<img src="img/cacao.svg" alt=""></div>
+</div></section>
+<section id="tabletas">
+<div class="label">Mesa de cata</div><h2>Las tres <em>tabletas</em></h2>
+<p>Compara lo que sientes al partir cada pieza y cómo cambia el sabor al fundirse. Las notas de cata describen sensaciones. Consulta la receta para conocer los ingredientes.</p>
+<noscript>Para simular una compra activa JavaScript.</noscript>
+<strong class="notice">Compra simulada · Sin cobros ni envíos</strong>
+<div class="grid">
+<!--serie--><article data-price="@precio@">
+<img src="img/@id@560.webp" width="560" height="560" alt="Tableta en papel @color@">
+<h3>Chocolate @nombre@</h3><div class="spec">@cacao@% cacao · @gramos@ g</div>
+<dl><dt>Al partir</dt><dd>@parte@</dd><dt>Al probar</dt><dd>@prueba@</dd><dt>Al final</dt><dd>@final@</dd></dl>
+<details><summary>Ingredientes</summary><p>@ingredientes@</p></details>
+<div class="row"><strong>$@precio@ MXN</strong><button class="add" data-id="@i@" aria-label="Agregar chocolate @nombre@ a la bolsa">Agregar +</button></div>
+</article><!--fin-->
+</div></section>
+<section id="proceso"><img loading="lazy" width="560" height="560" src="img/fundido560.webp" srcset="img/fundido1120.webp 1120w, img/fundido560.webp 560w" sizes="(max-width:700px) 100vw, 50vw" alt="Pliegues de chocolate fundido">
+<div><div class="label">El proceso</div><h2>Del grano <br><em>a la tableta</em></h2>
+<details open><summary>01　Fermentar y secar</summary><p>Al abrir la mazorca aparecen semillas cubiertas de pulpa. La fermentación inicia cambios que dan lugar al sabor del chocolate. El secado reduce la humedad.</p></details>
+<details><summary>02　Tostar y moler</summary><p>El tiempo y la temperatura del tueste influyen en el aroma. Al moler los fragmentos del grano sin cáscara, se libera la manteca y se forma una pasta.</p></details>
+<details><summary>03　Refinar y conchar</summary><p>El refinado reduce el tamaño de las partículas de la mezcla. Durante el conchado, el calor y el movimiento ayudan a afinar el sabor y la textura.</p></details>
+<details><summary>04　Templar y moldear</summary><p>Al controlar la temperatura se favorece la formación de cristales estables de manteca de cacao. De ahí el brillo y el quiebre limpio de la tableta al enfriarse en el molde.</p></details>
+</div></section>
+</main>
+<footer><a href="#inicio">ORIGEN ↑</a><p>Demostración comercial · Marca, recetas y precios ficticios. Imágenes generadas con IA. Compra simulada sin pagos ni envíos.</p></footer>
+<dialog id="panel" aria-labelledby="titulo"><button class="close" aria-label="Cerrar">×</button><div id="contenido"></div></dialog>
+</body></html>

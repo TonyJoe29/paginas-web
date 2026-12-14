@@ -1,0 +1,38 @@
+{
+  "runId": "3d4060c9-1fb2-4aca-9f23-4f272fdecbd5",
+  "baseURL": "http://127.0.0.1:57735/",
+  "navegador": "Chromium 149.0.7827.55",
+  "errores": [],
+  "checks": [
+    "Teclado",
+    "Interrupción",
+    "Producto",
+    "Cantidades",
+    "Bolsa vacía",
+    "Simulación",
+    "Privacidad"
+  ],
+  "cambios": [
+    "0",
+    "1",
+    "0"
+  ],
+  "posiciones": [
+    {
+      "i": 0,
+      "y": 551.890625,
+      "accion": 598.390625
+    },
+    {
+      "i": 1,
+      "y": 551.890625,
+      "accion": 598.390625
+    },
+    {
+      "i": 2,
+      "y": 551.890625,
+      "accion": 598.390625
+    }
+  ],
+  "fecha": "2026-12-14T01:17:50.237Z"
+}

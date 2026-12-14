@@ -1,0 +1,199 @@
+{
+  "runId": "3d4060c9-1fb2-4aca-9f23-4f272fdecbd5",
+  "baseURL": "http://127.0.0.1:57735/",
+  "navegador": "Chromium 149.0.7827.55",
+  "errores": [],
+  "paginas": [
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "lcpMs": 220,
+      "cls": 0,
+      "elemento": "img",
+      "ancho": 1440,
+      "alto": 900,
+      "bytesTransferidos": 702921
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "lcpMs": 160,
+      "cls": 0,
+      "elemento": "img",
+      "ancho": 768,
+      "alto": 1024,
+      "bytesTransferidos": 302221
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "lcpMs": 168,
+      "cls": 0,
+      "elemento": "img",
+      "ancho": 390,
+      "alto": 844,
+      "bytesTransferidos": 302221
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "lcpMs": 152,
+      "cls": 0,
+      "elemento": "img",
+      "ancho": 320,
+      "alto": 640,
+      "bytesTransferidos": 302221
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "ancho": 390,
+      "alto": 844,
+      "bytesTransferidos": 298503
+    }
+  ],
+  "enlaces": [
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#tabletas",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#proceso",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#inicio",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#inicio",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#tabletas",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#proceso",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#inicio",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#inicio",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#tabletas",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#proceso",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#inicio",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#inicio",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#tabletas",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#proceso",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#inicio",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#inicio",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#tabletas",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#proceso",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#inicio",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#tabletas",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#inicio",
+      "ok": true
+    }
+  ],
+  "interacciones": [
+    {
+      "prueba": "Movimiento reducido",
+      "resultado": {
+        "reduce": true,
+        "fotogramas": 19,
+        "activas": []
+      }
+    }
+  ],
+  "fecha": "2026-12-14T01:17:45.954Z"
+}
