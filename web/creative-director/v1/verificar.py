@@ -1,4 +1,5 @@
 """Control documental local. Python 3.11 o posterior, sin red ni escritura."""
+from hashlib import sha256
 import re
 import tomllib
 from pathlib import Path
@@ -29,15 +30,16 @@ for role, marker in (("web_brand_strategist", "Estrategia de marca V1.0 · TRIAL
     instructions = profile["developer_instructions"]
     require(marker in instructions, role)
     if role == "web_creative_director":
-        require("Dirección creativa V0.4 · TRIAL" in instructions, "versión del director")
+        require("Dirección creativa V0.5 · TRIAL" in instructions, "versión del director")
         require("Sin aprobación devuelve bloqueos" in instructions, "aprobación de BRAND")
-        for marker in ("Fotografía real obligatoria", "BLOQUEADO", "PARCIAL", "PREPARADO",
+        for marker in ("ESTADO ACTIVOS", "CALIDAD VISUAL", "fotografía real del sujeto", "renders originales", "BLOQUEADO", "PARCIAL", "PREPARADO",
                        "alta fidelidad", "Crítica visual", "decisión humana"):
             require(marker in instructions, f"Falta {marker} en el director")
     print(role, len(instructions), "caracteres")
 
 docs = [creative / (name + ".md") for name in
-        ("README", "WORKFLOW", "AGENT_SPEC", "TOOL_RADAR", "PROMPT_CODEX", "TEMPLATES")]
+        ("README", "WORKFLOW", "AGENT_SPEC", "TOOL_RADAR", "PROMPT_CODEX", "PROMPT_CODEX_V4.5",
+         "PROMPT_CODEX_V4.6", "TEMPLATES", "v05/RESULTADOS")]
 docs += [root / "AGENTS.md", root / "web/README.md", creative / "v1/RESULTADOS.md"]
 docs += [creative / "v04" / "RESULTADOS.md", creative / "v04" / "PROTOCOLO.md",
          creative / "templates" / "DESIGN.md"]
@@ -52,19 +54,35 @@ for doc in docs:
             headings = re.findall(r"^#+ (.+)$", read(target), flags=re.M)
             require(anchor in [h.lower().replace(" ", "-") for h in headings], link)
 
+previous = creative / "PROMPT_CODEX_V4.5.md"
+require(sha256(previous.read_bytes()).hexdigest() ==
+        "9cd5e46d768ccc15201fc04774889069937807a239fe270c66e9fa483cda8afd", "V4.5 histórico")
+prompt = read(creative / "PROMPT_CODEX_V4.6.md")
+
+
+def resources(body):
+    return body.split("| Recurso |", 1)[1].split("\n\n", 1)[0]
+
+
+require(resources(prompt) == resources(read(previous)), "recursos o condiciones del Radar")
+for marker in ("Master Prompt V4.6", "Creative Director V0.5", "Brand Strategist V1.0",
+               "aprobación creativa humana explícita", "Project Intelligence Report",
+               "CALIDAD VISUAL", "ESTADO ACTIVOS", "mediana y p75", "Learn Taste"):
+    require(marker in prompt, marker)
+
 flow = read(creative / "WORKFLOW.md")
 require(re.findall(r"^\| (\d+)\.", flow, re.M) == [str(i) for i in range(1, 12)], "secuencia")
 for name in ("CLIENT_BRIEF.md", "BRAND.md", "DESIGN.md"):
-    require(name in flow and name in read(creative / "PROMPT_CODEX.md"), name)
+    require(name in flow and name in prompt, name)
     require(read(creative / "templates" / name).startswith("# "), name)
 
-for doc in ("WORKFLOW.md", "TEMPLATES.md", "templates/DESIGN.md"):
+for doc in ("PROMPT_CODEX_V4.6.md", "WORKFLOW.md", "AGENT_SPEC.md", "TEMPLATES.md", "templates/DESIGN.md"):
     body = read(creative / doc)
-    for state in ("BLOQUEADO", "PARCIAL", "PREPARADO"):
+    for state in ("BLOQUEADO", "PARCIAL", "PREPARADO", "PENDIENTE", "INSUFICIENTE", "APTA"):
         require(state in body, f"Falta {state} en {doc}")
     for obsolete in ("Sin recursos: tipografía", "Si no hace falta fotografía", "alternativa sin imágenes"):
         require(obsolete not in body, f"Excepción fotográfica obsoleta en {doc}")
-require("web_creative_director V0.4" in read(root / "AGENTS.md"), "método base")
+require("web_creative_director V0.5" in read(root / "AGENTS.md"), "método base")
 
 cases = read(creative / "v1/CASOS.md")
 sections = re.split(r"^## ", cases, flags=re.M)[1:]

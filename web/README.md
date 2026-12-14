@@ -49,7 +49,7 @@ Crea una carpeta hermana de vertice. Conserva su propia especificación. Las ins
 
 ## Creative & Branding Stack V1.0
 
-Para decisiones de marca o interfaz sigue el [flujo maestro](creative-director/README.md) y la [matriz](creative-director/WORKFLOW.md#matriz-de-activación). Los dos roles creativos permanecen en TRIAL. Para diseño incluye los [criterios locales de Vercel](#revisión-de-diseño-con-vercel) en el encargo independiente. Verificar el resultado implementado por separado.
+Para nuevas direcciones aplica [Master Prompt V4.6](creative-director/PROMPT_CODEX_V4.6.md). Para decisiones de marca o interfaz sigue el [flujo maestro](creative-director/README.md) y la [matriz](creative-director/WORKFLOW.md#matriz-de-activación). Los dos roles creativos permanecen en TRIAL. Para diseño incluye los [criterios locales de Vercel](#revisión-de-diseño-con-vercel) en el encargo independiente. Verificar el resultado implementado por separado.
 
 ## Revisión de diseño con Vercel
 
