@@ -1,0 +1,42 @@
+[
+  {
+    "width": 320,
+    "active": [
+      "paseo-3",
+      "#paseo-3",
+      true
+    ],
+    "cycles": 3,
+    "animations": 0
+  },
+  {
+    "width": 390,
+    "active": [
+      "paseo-3",
+      "#paseo-3",
+      true
+    ],
+    "cycles": 3,
+    "animations": 0
+  },
+  {
+    "width": 768,
+    "active": [
+      "paseo-3",
+      "#paseo-3",
+      true
+    ],
+    "cycles": 3,
+    "animations": 0
+  },
+  {
+    "width": 1440,
+    "active": [
+      "paseo-3",
+      "#paseo-3",
+      true
+    ],
+    "cycles": 3,
+    "animations": 0
+  }
+]

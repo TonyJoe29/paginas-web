@@ -1,0 +1,170 @@
+[
+  {
+    "version": "base",
+    "width": 320,
+    "paseo": 1,
+    "visible": false,
+    "foco": "arriba"
+  },
+  {
+    "version": "base",
+    "width": 320,
+    "paseo": 2,
+    "visible": false,
+    "foco": "arriba"
+  },
+  {
+    "version": "base",
+    "width": 320,
+    "paseo": 3,
+    "visible": false,
+    "foco": "arriba"
+  },
+  {
+    "version": "base",
+    "width": 390,
+    "paseo": 1,
+    "visible": false,
+    "foco": "arriba"
+  },
+  {
+    "version": "base",
+    "width": 390,
+    "paseo": 2,
+    "visible": false,
+    "foco": "arriba"
+  },
+  {
+    "version": "base",
+    "width": 390,
+    "paseo": 3,
+    "visible": false,
+    "foco": "arriba"
+  },
+  {
+    "version": "base",
+    "width": 768,
+    "paseo": 1,
+    "visible": false,
+    "foco": "arriba"
+  },
+  {
+    "version": "base",
+    "width": 768,
+    "paseo": 2,
+    "visible": false,
+    "foco": "arriba"
+  },
+  {
+    "version": "base",
+    "width": 768,
+    "paseo": 3,
+    "visible": false,
+    "foco": "arriba"
+  },
+  {
+    "version": "base",
+    "width": 1440,
+    "paseo": 1,
+    "visible": false,
+    "foco": "arriba"
+  },
+  {
+    "version": "base",
+    "width": 1440,
+    "paseo": 2,
+    "visible": false,
+    "foco": "arriba"
+  },
+  {
+    "version": "base",
+    "width": 1440,
+    "paseo": 3,
+    "visible": false,
+    "foco": "arriba"
+  },
+  {
+    "version": "final",
+    "width": 320,
+    "paseo": 1,
+    "visible": true,
+    "foco": "paseo-1"
+  },
+  {
+    "version": "final",
+    "width": 320,
+    "paseo": 2,
+    "visible": true,
+    "foco": "paseo-2"
+  },
+  {
+    "version": "final",
+    "width": 320,
+    "paseo": 3,
+    "visible": true,
+    "foco": "paseo-3"
+  },
+  {
+    "version": "final",
+    "width": 390,
+    "paseo": 1,
+    "visible": true,
+    "foco": "paseo-1"
+  },
+  {
+    "version": "final",
+    "width": 390,
+    "paseo": 2,
+    "visible": true,
+    "foco": "paseo-2"
+  },
+  {
+    "version": "final",
+    "width": 390,
+    "paseo": 3,
+    "visible": true,
+    "foco": "paseo-3"
+  },
+  {
+    "version": "final",
+    "width": 768,
+    "paseo": 1,
+    "visible": true,
+    "foco": "paseo-1"
+  },
+  {
+    "version": "final",
+    "width": 768,
+    "paseo": 2,
+    "visible": true,
+    "foco": "paseo-2"
+  },
+  {
+    "version": "final",
+    "width": 768,
+    "paseo": 3,
+    "visible": true,
+    "foco": "paseo-3"
+  },
+  {
+    "version": "final",
+    "width": 1440,
+    "paseo": 1,
+    "visible": true,
+    "foco": "paseo-1"
+  },
+  {
+    "version": "final",
+    "width": 1440,
+    "paseo": 2,
+    "visible": true,
+    "foco": "paseo-2"
+  },
+  {
+    "version": "final",
+    "width": 1440,
+    "paseo": 3,
+    "visible": true,
+    "foco": "paseo-3"
+  }
+]

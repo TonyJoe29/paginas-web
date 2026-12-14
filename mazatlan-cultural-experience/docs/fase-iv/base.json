@@ -1,0 +1,24 @@
+{
+  "sitio": "mazatlan-cultural-experience",
+  "runId": "23a64d37-5392-4ced-b5b5-bb7d0f1d88cc",
+  "inicio": "2026-12-14T16:06:45.888Z",
+  "node": "v22.12.0",
+  "estado": "controles automáticos superados",
+  "fase": "evidencia",
+  "revision": "1e93a12",
+  "huella": "e8d9b36a8eebd66f024af1a24834b2944f8529f59cede04ef4a2eed8ffc48c82",
+  "paquete": {
+    "archivos": 13,
+    "codigo": 4965,
+    "imagen": 0
+  },
+  "mediciones": {
+    "vistas": 35,
+    "recorridos": 5,
+    "enlaces": 955,
+    "lcpMax": 2268,
+    "clsMax": 0
+  },
+  "navegador": "149.0.7827.55",
+  "fin": "2026-12-14T16:07:29.529Z"
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El puerto en compases · Mazatlán · Prototipo 03</title>
+<link rel="stylesheet" href="base.css">
+<style>
+:root{--bg:var(--r)}
+section{display:flex;align-items:center;gap:4%;padding:22px 0}
+section div{width:55%}section svg{width:41%}
+h1{font-size:clamp(3.3rem,6.7vw,6.1rem);margin:12px 0}
+h1 span{color:var(--g)}
+section p{margin:0;max-width:44ch}
+fieldset{border:0;border-top:1px solid;margin:0;padding:18px 0 36px;min-width:0}
+legend{padding:0 10px 0 0}
+input{position:absolute;width:1px;height:1px;clip-path:inset(50%)}
+label{display:inline-block;padding:10px 16px;border:1px solid;border-radius:30px;font-weight:bold;margin:0 5px 8px 0}
+input:checked+label{background:var(--p);color:var(--k);text-decoration:underline;text-underline-offset:4px}
+input:checked+label::before{content:"✓ ";font-weight:bold}
+@media(max-width:520px){label{width:46%;text-align:center;padding-inline:2px}}
+input:focus-visible+label{outline-color:var(--p)}
+label:hover{text-decoration:underline}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:12px}
+article{background:var(--k);color:var(--p);padding:24px}
+article:nth-child(2){background:var(--p);color:var(--k)}
+article:nth-child(3){background:var(--g);color:var(--k)}
+article h2{font-size:clamp(2rem,3.7vw,3.75rem);margin-top:12px}
+article p{font-size:1rem}
+input:not(#todo):checked~.grid{grid-template-columns:1fr}
+#musica:checked~.grid article:not(.musica),#fiesta:checked~.grid article:not(.fiesta),#deporte:checked~.grid article:not(.deporte){display:none}
+@media(max-width:980px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){section{display:block}section div{width:auto}section svg{width:min(78%,320px);margin:6px auto 0}h1{font-size:12.2vw}.grid{grid-template-columns:1fr}label{padding:11px 12px;margin-right:2px}}
+</style>
+<header><strong>Mazatlán</strong><span>Ciudad en celebración</span><small>Prototipo 03 · No oficial</small></header>
+<main><section><div><span class="tag">El puerto en compases · Vol. 01</span><h1>¿De dónde viene<br><span>El Recodo?</span></h1><p>De una localidad de Mazatlán al nombre de una banda. Sigue la historia de Cruz Lizárraga y descubre otros motivos para reunirse.</p></div><svg aria-hidden="true" viewBox="0 0 570 370"><circle cx="290" cy="185" r="172" fill="#211633"/><circle cx="290" cy="185" r="69" fill="none" stroke="#6146B8" stroke-width="1"/><circle cx="290" cy="185" r="74.7" fill="none" stroke="#6146B8" stroke-width="1"/><circle cx="290" cy="185" r="80.4" fill="none" stroke="#6146B8" stroke-width="1"/><circle cx="290" cy="185" r="86.1" fill="none" stroke="#6146B8" stroke-width="1"/><circle cx="290" cy="185" r="91.8" fill="none" stroke="#6146B8" stroke-width="1"/><circle cx="290" cy="185" r="97.5" fill="none" stroke="#6146B8" stroke-width="1"/><circle cx="290" cy="185" r="103.2" fill="none" stroke="#6146B8" stroke-width="1"/><circle cx="290" cy="185" r="108.9" fill="none" stroke="#6146B8" stroke-width="1"/><circle cx="290" cy="185" r="114.6" fill="none" stroke="#6146B8" stroke-width="1"/><circle cx="290" cy="185" r="120.30000000000001" fill="none" stroke="#6146B8" stroke-width="1"/><circle cx="290" cy="185" r="126" fill="none" stroke="#6146B8" stroke-width="1"/><circle cx="290" cy="185" r="131.7" fill="none" stroke="#6146B8" stroke-width="1"/><circle cx="290" cy="185" r="137.4" fill="none" stroke="#6146B8" stroke-width="1"/><circle cx="290" cy="185" r="143.10000000000002" fill="none" stroke="#6146B8" stroke-width="1"/><circle cx="290" cy="185" r="148.8" fill="none" stroke="#6146B8" stroke-width="1"/><circle cx="290" cy="185" r="154.5" fill="none" stroke="#6146B8" stroke-width="1"/><circle cx="290" cy="185" r="160.2" fill="none" stroke="#6146B8" stroke-width="1"/><circle cx="290" cy="185" r="63" fill="#BF2549"/><circle cx="290" cy="185" r="13" fill="#FFF1CE"/><g transform="translate(26 186) rotate(-14 260 20)"><path d="M8 5H299Q375 5 447 -79V112Q375 29 299 29H8Z" fill="#FFB72B" stroke="none" stroke-width="1"/><path d="M8 -1V35M133 12V-31M170 12V-31M207 12V-31M118 -32H148M155 -32H185M192 -32H222" fill="none" stroke="#FFF1CE" stroke-width="10"/><path d="M292 25Q350 102 270 102H118Q27 102 90 24M133 16V74M170 16V74M207 16V74" fill="none" stroke="#FFB72B" stroke-width="13"/><ellipse cx="447" cy="16" rx="27" ry="96" fill="#FFF1CE"/><ellipse cx="451" cy="16" rx="18" ry="79" fill="#BF2549"/></g><g transform="translate(82 88) scale(1.75)"><path d="M0 -20 Q2 -2 16 0 Q2 2 0 20 Q-2 2 -16 0 Q-2 -2 0 -20" fill="#FFF1CE" stroke="none" stroke-width="1"/></g><g transform="translate(480 274) scale(2.2)"><path d="M0 -20 Q2 -2 16 0 Q2 2 0 20 Q-2 2 -16 0 Q-2 -2 0 -20" fill="#FFB72B" stroke="none" stroke-width="1"/></g><g transform="translate(126 314) scale(0.9)"><path d="M0 -20 Q2 -2 16 0 Q2 2 0 20 Q-2 2 -16 0 Q-2 -2 0 -20" fill="#FFF1CE" stroke="none" stroke-width="1"/></g><g transform="translate(532 79) scale(1.2)"><path d="M0 -20 Q2 -2 16 0 Q2 2 0 20 Q-2 2 -16 0 Q-2 -2 0 -20" fill="#FFB72B" stroke="none" stroke-width="1"/></g></svg></section>
+<fieldset><legend class="tag">Explorar la colección</legend>
+<input type="radio" name="tema" id="todo" checked><label for="todo">Mostrar todo</label>
+<input type="radio" name="tema" id="musica" ><label for="musica">Música</label>
+<input type="radio" name="tema" id="fiesta" ><label for="fiesta">Carnaval</label>
+<input type="radio" name="tema" id="deporte" ><label for="deporte">Béisbol</label>
+<div class="grid"><article class="musica"><span class="tag">01 / Música</span><h2>La tambora</h2><p>Cruz Lizárraga, originario de El Recodo, fundó y dirigió la banda que lleva el nombre de esa localidad del municipio de Mazatlán.</p><cite>F13 · SIC Cultura</cite></article>
+<article class="fiesta"><span class="tag">02 / Carnaval</span><h2>La bahía</h2><p>En Olas Altas, el Combate Naval recuerda la defensa del puerto de 1864. El programa de 2026 es material de archivo.</p><cite>F9 y F10 · Gobierno de Sinaloa</cite></article>
+<article class="deporte"><span class="tag">03 / Béisbol</span><h2>La grada</h2><p>El estadio Teodoro Mariscal reúne a la afición de Venados de Mazatlán. El club describe la pasión por el béisbol como un vínculo entre generaciones.</p><cite>F15 y F16 · Venados</cite></article></div></fieldset></main></html>

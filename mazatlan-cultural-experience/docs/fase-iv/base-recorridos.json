@@ -1,0 +1,12 @@
+{
+  "baseURL": "http://127.0.0.1:60336/",
+  "runId": "23a64d37-5392-4ced-b5b5-bb7d0f1d88cc",
+  "fecha": "2026-12-14T16:07:26.949Z",
+  "checks": [
+    "índice y retorno",
+    "paseos y capítulos",
+    "fuentes",
+    "colección",
+    "acceso restringido"
+  ]
+}

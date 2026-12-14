@@ -1,0 +1,7329 @@
+{
+  "baseURL": "http://127.0.0.1:59424/",
+  "runId": "10fdf895-5c14-4038-bd6b-5ce3ec8d45fb",
+  "fecha": "2026-12-14T16:10:21.927Z",
+  "paginas": [
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "ancho": 1440,
+      "cls": 0,
+      "lcpMs": 1960
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 1440,
+      "js": true,
+      "ancho": 1440,
+      "cls": 0,
+      "lcpMs": 52
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 1440,
+      "js": true,
+      "ancho": 1440,
+      "cls": 0,
+      "lcpMs": 60
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 1440,
+      "js": true,
+      "ancho": 1440,
+      "cls": 0,
+      "lcpMs": 48
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 1440,
+      "js": true,
+      "ancho": 1440,
+      "cls": 0,
+      "lcpMs": 52
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 1440,
+      "js": true,
+      "ancho": 1440,
+      "cls": 0,
+      "lcpMs": 68
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "ancho": 1440,
+      "cls": 0,
+      "lcpMs": 104
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "ancho": 768,
+      "cls": 0,
+      "lcpMs": 160
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 768,
+      "js": true,
+      "ancho": 768,
+      "cls": 0,
+      "lcpMs": 44
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 768,
+      "js": true,
+      "ancho": 768,
+      "cls": 0,
+      "lcpMs": 44
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 768,
+      "js": true,
+      "ancho": 768,
+      "cls": 0,
+      "lcpMs": 40
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 768,
+      "js": true,
+      "ancho": 768,
+      "cls": 0,
+      "lcpMs": 40
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 768,
+      "js": true,
+      "ancho": 768,
+      "cls": 0,
+      "lcpMs": 32
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "ancho": 768,
+      "cls": 0,
+      "lcpMs": 52
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "ancho": 390,
+      "cls": 0,
+      "lcpMs": 172
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": true,
+      "ancho": 390,
+      "cls": 0,
+      "lcpMs": 44
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": true,
+      "ancho": 390,
+      "cls": 0,
+      "lcpMs": 52
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": true,
+      "ancho": 390,
+      "cls": 0,
+      "lcpMs": 36
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": true,
+      "ancho": 390,
+      "cls": 0,
+      "lcpMs": 40
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": true,
+      "ancho": 390,
+      "cls": 0,
+      "lcpMs": 36
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "ancho": 390,
+      "cls": 0,
+      "lcpMs": 56
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "ancho": 320,
+      "cls": 0,
+      "lcpMs": 156
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 320,
+      "js": true,
+      "ancho": 320,
+      "cls": 0,
+      "lcpMs": 40
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 320,
+      "js": true,
+      "ancho": 320,
+      "cls": 0,
+      "lcpMs": 48
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 320,
+      "js": true,
+      "ancho": 320,
+      "cls": 0,
+      "lcpMs": 32
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 320,
+      "js": true,
+      "ancho": 320,
+      "cls": 0,
+      "lcpMs": 60
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 320,
+      "js": true,
+      "ancho": 320,
+      "cls": 0,
+      "lcpMs": 40
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "ancho": 320,
+      "cls": 0,
+      "lcpMs": 56
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "ancho": 390
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": false,
+      "ancho": 390
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": false,
+      "ancho": 390
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": false,
+      "ancho": 390
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": false,
+      "ancho": 390
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": false,
+      "ancho": 390
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "ancho": 390
+    }
+  ],
+  "enlaces": [
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#defensa",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#memoria",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#archivo",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#malecon",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f10",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f2",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f3",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f10",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f25",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f9",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f10",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f11",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#puerto",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#fachadas",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#machado",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#callejoneada",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f2",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f3",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f2",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f5",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f2",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f26",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f25",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#recodo",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#tambora",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#pedro",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f13",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f13",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f14",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#pesca",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#mercado",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#aguachile",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#acuario",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f19",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f23",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f6",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f20",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f8",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#venados",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#futbol",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#correr",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#faro",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f15",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f16",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f17",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f15",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f18",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f7",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f21",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#paseo-1",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#fachadas",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#machado",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html#memoria",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#opcion-1",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#paseo-2",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#pesca",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#mercado",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#aguachile",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#opcion-2",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#paseo-3",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#acuario",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#faro",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#venados",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#opcion-3",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f8",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f28",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f27",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f25",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "https://lugares.inah.gob.mx/es/node/4835",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "https://estudioshistoricos.inah.gob.mx/revistaHistorias/wp-content/uploads/historias_20_129-136.pdf#page=3",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "https://visitmazatlan.mx/centro-historico/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "https://tics.mazatlan.gob.mx/tourist/es/mercados_centros_comerciales",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "https://tics.mazatlan.gob.mx/tourist/es/visitame/detalle/1",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "https://granacuario.com/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "https://sinaloa.gob.mx/promociona-sectur-el-carnaval-de-mazatlan-en-la-cdmx/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "https://sinaloa.gob.mx/el-carnaval-es-la-ventana-de-mazatlan-hacia-el-mundo/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "https://sinaloa.gob.mx/rugen-los-motores-en-el-desfile-de-la-semana-de-la-moto/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "https://sic.cultura.gob.mx/ficha.php?table=artista&table_id=2425",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "https://sic.cultura.gob.mx/ficha.php?table=artista&table_id=2420",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "https://www.venados.com/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "https://www.venados.com/venados-y-teodoro-mariscal-reciben-gran-fiesta-del-beisbol-en-mazatlan/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "https://www.chivasdecorazon.com.mx/es/noticias/39205/Con-polmica-arbitral-includa-Chivas-empata-ante-Mazatln",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "https://tics.mazatlan.gob.mx/tourist/es/playas",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "https://www.noroeste.com.mx/mazatlan/ventas-de-pescado-y-marisco-en-playa-norte-mazatlan-en-picada-por-baja-afluencia-turistica-CN14084987",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "https://tics.mazatlan.gob.mx/tourist/es/restaurantes/menu/150#page=2",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "https://visitmazatlan.mx/playas/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "https://visitmazatlan.mx/pesca-deportiva/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "https://carnavalmazatlan.com/es/historia/historia-del-carnaval/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "https://www.noroeste.com.mx/mazatlan/catrinas-calaveras-y-almas-de-ultratumba-encienden-el-ambiente-festivo-de-la-callejoneada-en-mazatlan-BG17229901",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "https://carnavalmazatlan.com/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "https://www.venados.com/calendarios/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 1440,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#defensa",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#memoria",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#archivo",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#malecon",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f10",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f2",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f3",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f10",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f25",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f9",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f10",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f11",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#puerto",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#fachadas",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#machado",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#callejoneada",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f2",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f3",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f2",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f5",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f2",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f26",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f25",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#recodo",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#tambora",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#pedro",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f13",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f13",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f14",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#pesca",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#mercado",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#aguachile",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#acuario",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f19",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f23",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f6",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f20",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f8",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#venados",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#futbol",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#correr",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#faro",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f15",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f16",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f17",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f15",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f18",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f7",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f21",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#paseo-1",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#fachadas",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#machado",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html#memoria",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#opcion-1",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#paseo-2",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#pesca",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#mercado",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#aguachile",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#opcion-2",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#paseo-3",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#acuario",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#faro",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#venados",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#opcion-3",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f8",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f28",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f27",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f25",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "https://lugares.inah.gob.mx/es/node/4835",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "https://estudioshistoricos.inah.gob.mx/revistaHistorias/wp-content/uploads/historias_20_129-136.pdf#page=3",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "https://visitmazatlan.mx/centro-historico/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "https://tics.mazatlan.gob.mx/tourist/es/mercados_centros_comerciales",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "https://tics.mazatlan.gob.mx/tourist/es/visitame/detalle/1",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "https://granacuario.com/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "https://sinaloa.gob.mx/promociona-sectur-el-carnaval-de-mazatlan-en-la-cdmx/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "https://sinaloa.gob.mx/el-carnaval-es-la-ventana-de-mazatlan-hacia-el-mundo/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "https://sinaloa.gob.mx/rugen-los-motores-en-el-desfile-de-la-semana-de-la-moto/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "https://sic.cultura.gob.mx/ficha.php?table=artista&table_id=2425",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "https://sic.cultura.gob.mx/ficha.php?table=artista&table_id=2420",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "https://www.venados.com/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "https://www.venados.com/venados-y-teodoro-mariscal-reciben-gran-fiesta-del-beisbol-en-mazatlan/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "https://www.chivasdecorazon.com.mx/es/noticias/39205/Con-polmica-arbitral-includa-Chivas-empata-ante-Mazatln",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "https://tics.mazatlan.gob.mx/tourist/es/playas",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "https://www.noroeste.com.mx/mazatlan/ventas-de-pescado-y-marisco-en-playa-norte-mazatlan-en-picada-por-baja-afluencia-turistica-CN14084987",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "https://tics.mazatlan.gob.mx/tourist/es/restaurantes/menu/150#page=2",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "https://visitmazatlan.mx/playas/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "https://visitmazatlan.mx/pesca-deportiva/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "https://carnavalmazatlan.com/es/historia/historia-del-carnaval/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "https://www.noroeste.com.mx/mazatlan/catrinas-calaveras-y-almas-de-ultratumba-encienden-el-ambiente-festivo-de-la-callejoneada-en-mazatlan-BG17229901",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "https://carnavalmazatlan.com/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "https://www.venados.com/calendarios/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 768,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#defensa",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#memoria",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#archivo",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#malecon",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f10",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f2",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f3",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f10",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f25",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f9",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f10",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f11",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#puerto",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#fachadas",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#machado",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#callejoneada",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f2",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f3",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f2",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f5",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f2",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f26",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f25",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#recodo",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#tambora",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#pedro",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f13",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f13",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f14",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#pesca",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#mercado",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#aguachile",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#acuario",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f19",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f23",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f6",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f20",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f8",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#venados",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#futbol",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#correr",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#faro",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f15",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f16",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f17",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f15",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f18",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f7",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f21",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#paseo-1",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#fachadas",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#machado",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html#memoria",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#opcion-1",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#paseo-2",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#pesca",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#mercado",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#aguachile",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#opcion-2",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#paseo-3",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#acuario",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#faro",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#venados",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#opcion-3",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f8",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f28",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f27",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f25",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "https://lugares.inah.gob.mx/es/node/4835",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "https://estudioshistoricos.inah.gob.mx/revistaHistorias/wp-content/uploads/historias_20_129-136.pdf#page=3",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "https://visitmazatlan.mx/centro-historico/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "https://tics.mazatlan.gob.mx/tourist/es/mercados_centros_comerciales",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "https://tics.mazatlan.gob.mx/tourist/es/visitame/detalle/1",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "https://granacuario.com/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "https://sinaloa.gob.mx/promociona-sectur-el-carnaval-de-mazatlan-en-la-cdmx/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "https://sinaloa.gob.mx/el-carnaval-es-la-ventana-de-mazatlan-hacia-el-mundo/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "https://sinaloa.gob.mx/rugen-los-motores-en-el-desfile-de-la-semana-de-la-moto/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "https://sic.cultura.gob.mx/ficha.php?table=artista&table_id=2425",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "https://sic.cultura.gob.mx/ficha.php?table=artista&table_id=2420",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "https://www.venados.com/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "https://www.venados.com/venados-y-teodoro-mariscal-reciben-gran-fiesta-del-beisbol-en-mazatlan/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "https://www.chivasdecorazon.com.mx/es/noticias/39205/Con-polmica-arbitral-includa-Chivas-empata-ante-Mazatln",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "https://tics.mazatlan.gob.mx/tourist/es/playas",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "https://www.noroeste.com.mx/mazatlan/ventas-de-pescado-y-marisco-en-playa-norte-mazatlan-en-picada-por-baja-afluencia-turistica-CN14084987",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "https://tics.mazatlan.gob.mx/tourist/es/restaurantes/menu/150#page=2",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "https://visitmazatlan.mx/playas/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "https://visitmazatlan.mx/pesca-deportiva/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "https://carnavalmazatlan.com/es/historia/historia-del-carnaval/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "https://www.noroeste.com.mx/mazatlan/catrinas-calaveras-y-almas-de-ultratumba-encienden-el-ambiente-festivo-de-la-callejoneada-en-mazatlan-BG17229901",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "https://carnavalmazatlan.com/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "https://www.venados.com/calendarios/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#defensa",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#memoria",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#archivo",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#malecon",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f10",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f2",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f3",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f10",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f25",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f9",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f10",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f11",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#puerto",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#fachadas",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#machado",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#callejoneada",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f2",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f3",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f2",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f5",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f2",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f26",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f25",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#recodo",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#tambora",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#pedro",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f13",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f13",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f14",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#pesca",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#mercado",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#aguachile",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#acuario",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f19",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f23",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f6",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f20",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f8",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#venados",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#futbol",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#correr",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#faro",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f15",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f16",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f17",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f15",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f18",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f7",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f21",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#paseo-1",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#fachadas",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html#machado",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html#memoria",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#opcion-1",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#paseo-2",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#pesca",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#mercado",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#aguachile",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#opcion-2",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#paseo-3",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html#acuario",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#faro",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html#venados",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#opcion-3",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f8",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f28",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f27",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#f25",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "https://lugares.inah.gob.mx/es/node/4835",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "https://estudioshistoricos.inah.gob.mx/revistaHistorias/wp-content/uploads/historias_20_129-136.pdf#page=3",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "https://visitmazatlan.mx/centro-historico/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "https://tics.mazatlan.gob.mx/tourist/es/mercados_centros_comerciales",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "https://tics.mazatlan.gob.mx/tourist/es/visitame/detalle/1",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "https://granacuario.com/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "https://sinaloa.gob.mx/promociona-sectur-el-carnaval-de-mazatlan-en-la-cdmx/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "https://sinaloa.gob.mx/el-carnaval-es-la-ventana-de-mazatlan-hacia-el-mundo/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "https://sinaloa.gob.mx/rugen-los-motores-en-el-desfile-de-la-semana-de-la-moto/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "https://sic.cultura.gob.mx/ficha.php?table=artista&table_id=2425",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "https://sic.cultura.gob.mx/ficha.php?table=artista&table_id=2420",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "https://www.venados.com/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "https://www.venados.com/venados-y-teodoro-mariscal-reciben-gran-fiesta-del-beisbol-en-mazatlan/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "https://www.chivasdecorazon.com.mx/es/noticias/39205/Con-polmica-arbitral-includa-Chivas-empata-ante-Mazatln",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "https://tics.mazatlan.gob.mx/tourist/es/playas",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "https://www.noroeste.com.mx/mazatlan/ventas-de-pescado-y-marisco-en-playa-norte-mazatlan-en-picada-por-baja-afluencia-turistica-CN14084987",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "https://tics.mazatlan.gob.mx/tourist/es/restaurantes/menu/150#page=2",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "https://visitmazatlan.mx/playas/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "https://visitmazatlan.mx/pesca-deportiva/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "https://carnavalmazatlan.com/es/historia/historia-del-carnaval/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "https://www.noroeste.com.mx/mazatlan/catrinas-calaveras-y-almas-de-ultratumba-encienden-el-ambiente-festivo-de-la-callejoneada-en-mazatlan-BG17229901",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "https://carnavalmazatlan.com/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "https://www.venados.com/calendarios/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "js": true,
+      "href": "http://127.0.0.1:59424/fuentes.html#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/#defensa",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/#memoria",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/#archivo",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/#malecon",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f10",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f2",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f3",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f10",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f25",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f9",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f10",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f11",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/centro.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/centro.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/centro.html#puerto",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/centro.html#fachadas",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/centro.html#machado",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/centro.html#callejoneada",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f2",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f3",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/centro.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f2",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/centro.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f5",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f2",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/centro.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f26",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f25",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/centro.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/centro.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/centro.html#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/musica.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/musica.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/musica.html#recodo",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/musica.html#tambora",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/musica.html#pedro",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f13",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/musica.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f13",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/musica.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f14",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/musica.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/musica.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/musica.html#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/orilla.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/orilla.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/orilla.html#pesca",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/orilla.html#mercado",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/orilla.html#aguachile",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/orilla.html#acuario",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f19",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f23",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/orilla.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f6",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/orilla.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f20",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/orilla.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f8",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/orilla.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/orilla.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/orilla.html#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/deporte.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/deporte.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/deporte.html#venados",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/deporte.html#futbol",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/deporte.html#correr",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/deporte.html#faro",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f15",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f16",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/deporte.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f17",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/deporte.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f15",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f18",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/deporte.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f7",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f21",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/deporte.html#indice",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/deporte.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/deporte.html#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/paseos.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/paseos.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/paseos.html#paseo-1",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/centro.html#fachadas",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/centro.html#machado",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/index.html#memoria",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/paseos.html#opcion-1",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/paseos.html#paseo-2",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/orilla.html#pesca",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/orilla.html#mercado",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/orilla.html#aguachile",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/paseos.html#opcion-2",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/paseos.html#paseo-3",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/orilla.html#acuario",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/deporte.html#faro",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/deporte.html#venados",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/paseos.html#opcion-3",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/paseos.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/paseos.html#arriba",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#contenido",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#cronicas",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/paseos.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f8",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f28",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f27",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#f25",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "https://lugares.inah.gob.mx/es/node/4835",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "https://estudioshistoricos.inah.gob.mx/revistaHistorias/wp-content/uploads/historias_20_129-136.pdf#page=3",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "https://visitmazatlan.mx/centro-historico/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "https://tics.mazatlan.gob.mx/tourist/es/mercados_centros_comerciales",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "https://tics.mazatlan.gob.mx/tourist/es/visitame/detalle/1",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "https://granacuario.com/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "https://sinaloa.gob.mx/promociona-sectur-el-carnaval-de-mazatlan-en-la-cdmx/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "https://sinaloa.gob.mx/el-carnaval-es-la-ventana-de-mazatlan-hacia-el-mundo/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "https://sinaloa.gob.mx/rugen-los-motores-en-el-desfile-de-la-semana-de-la-moto/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "https://sic.cultura.gob.mx/ficha.php?table=artista&table_id=2425",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "https://sic.cultura.gob.mx/ficha.php?table=artista&table_id=2420",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "https://www.venados.com/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "https://www.venados.com/venados-y-teodoro-mariscal-reciben-gran-fiesta-del-beisbol-en-mazatlan/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "https://www.chivasdecorazon.com.mx/es/noticias/39205/Con-polmica-arbitral-includa-Chivas-empata-ante-Mazatln",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "https://tics.mazatlan.gob.mx/tourist/es/playas",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "https://www.noroeste.com.mx/mazatlan/ventas-de-pescado-y-marisco-en-playa-norte-mazatlan-en-picada-por-baja-afluencia-turistica-CN14084987",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "https://tics.mazatlan.gob.mx/tourist/es/restaurantes/menu/150#page=2",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "https://visitmazatlan.mx/playas/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "https://visitmazatlan.mx/pesca-deportiva/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "https://carnavalmazatlan.com/es/historia/historia-del-carnaval/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "https://www.noroeste.com.mx/mazatlan/catrinas-calaveras-y-almas-de-ultratumba-encienden-el-ambiente-festivo-de-la-callejoneada-en-mazatlan-BG17229901",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "https://carnavalmazatlan.com/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "https://www.venados.com/calendarios/",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/centro.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/musica.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/orilla.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/deporte.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/index.html",
+      "ok": true
+    },
+    {
+      "ruta": "/fuentes.html",
+      "width": 390,
+      "js": false,
+      "href": "http://127.0.0.1:59424/fuentes.html#arriba",
+      "ok": true
+    }
+  ],
+  "interacciones": [
+    {
+      "prueba": "Texto al 200%",
+      "ruta": "/",
+      "width": 320,
+      "ancho": 320
+    },
+    {
+      "prueba": "Movimiento reducido",
+      "resultado": {
+        "reduce": true,
+        "fotogramas": 8,
+        "activas": []
+      }
+    },
+    {
+      "prueba": "Texto al 200%",
+      "ruta": "/centro.html",
+      "width": 320,
+      "ancho": 320
+    },
+    {
+      "prueba": "Texto al 200%",
+      "ruta": "/musica.html",
+      "width": 320,
+      "ancho": 320
+    },
+    {
+      "prueba": "Texto al 200%",
+      "ruta": "/orilla.html",
+      "width": 320,
+      "ancho": 320
+    },
+    {
+      "prueba": "Texto al 200%",
+      "ruta": "/deporte.html",
+      "width": 320,
+      "ancho": 320
+    },
+    {
+      "prueba": "Texto al 200%",
+      "ruta": "/paseos.html",
+      "width": 320,
+      "ancho": 320
+    },
+    {
+      "prueba": "Texto al 200%",
+      "ruta": "/fuentes.html",
+      "width": 320,
+      "ancho": 320
+    }
+  ],
+  "errores": [],
+  "navegador": "149.0.7827.55"
+}

@@ -1,0 +1,34 @@
+{
+  "modo": "demo-local",
+  "entradas": [
+    "build.mjs",
+    "contenido.mjs",
+    "fuentes.json",
+    "arte",
+    "estilo.css",
+    "server.mjs",
+    "pruebas"
+  ],
+  "rutas": [
+    "/",
+    "/centro.html",
+    "/musica.html",
+    "/orilla.html",
+    "/deporte.html",
+    "/paseos.html",
+    "/fuentes.html"
+  ],
+  "presupuesto": {
+    "codigo": 12000,
+    "imagen": 65000,
+    "lcp": 2500,
+    "cls": 0.1
+  },
+  "recorridos": [
+    "índice y retorno",
+    "paseos y capítulos",
+    "fuentes",
+    "colección",
+    "acceso restringido"
+  ]
+}
