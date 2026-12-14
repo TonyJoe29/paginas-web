@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; form-action 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<title>Ramón Loaiza · Aire acondicionado en El Quelite | Demo</title>
+<link rel="stylesheet" href="sal.css">
+<script src="sal.js" defer></script>
+</head>
+<body>
+<header>
+<strong>Ramón Loaiza</strong>
+<span>El Quelite · Mazatlán, Sin.</span>
+<b>Demo no oficial · Sin envíos</b>
+</header>
+<main>
+<section>
+<small>Aire acondicionado</small>
+<h1>¿Tu minisplit gotea o <em>ya no enfría?</em></h1>
+<noscript>Para probar la consulta activa JavaScript.</noscript>
+<h2>01 Elige tu situación</h2>
+<button data-caso="goteo" aria-pressed="true">Gotea por dentro<span>Reparación</span></button>
+<button data-caso="frio">No enfría<span>Reparación</span></button>
+<button data-caso="instalar">Quiero poner uno<span>Instalación</span></button>
+<button data-caso="mantener">Toca limpieza<span>Mantenimiento</span></button>
+<button data-caso="otro">No estoy seguro<span>Orientación</span></button>
+</section>
+<section class="panel">
+<svg aria-hidden="true" viewBox="0 0 500 237" fill="none" stroke="#133756" stroke-width="2" stroke-linejoin="round">
+<defs>
+<pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r=".8" fill="#91b6db" stroke="none"/></pattern>
+<pattern id="vent" width="17" height="20" patternUnits="userSpaceOnUse"><path d="M10 0L7 20" stroke="#8abbe5"/></pattern>
+</defs>
+<rect width="500" height="237" fill="url(#grid)"/>
+<g stroke="#165acb" stroke-width="1">
+<path d="M42 19H458M42 12V34M458 12V34M36 25l12-12M452 25l12-12M18 40V150M11 40H30M11 150H30"/>
+</g>
+<path fill="#a5cbe7" d="M44 50Q45 40 55 40H444Q458 40 458 59V126L445 145Q441 150 430 150H69Q57 150 53 142L42 120Z"/>
+<path fill="white" d="M42 54Q42 40 55 40H430Q444 40 444 55V112Q444 124 431 124H54Q42 124 42 112Z"/>
+<path d="M42 109H444M444 115L458 123M55 46H429" stroke-width="1"/>
+<path d="M69 124H425L417 145H77Z" fill="#163756"/>
+<path d="M74 125H422L417 144H79Z" fill="url(#vent)"/>
+<path d="M72 131H423L417 138H79Z" fill="#fff"/>
+<path stroke="#1755ca" d="M377 74h10v8H377v8h10M391 74h10v8H391v8h10"/>
+<circle cx="413" cy="87" r="3" fill="#1755ca" stroke="none"/>
+<g stroke="#125cd0" stroke-width="3" stroke-linecap="round">
+<path d="M169 159Q155 193 96 194M223 159Q196 219 130 219M269 159Q260 187 225 207M316 159Q311 199 277 219"/>
+<path d="M107 185L96 194L107 202M143 210L130 219L143 227M228 195L225 207L238 209M280 205L277 219L291 221"/>
+</g>
+<path fill="#ff9964" d="M400 161Q421 190 421 199A21 21 0 1 1 379 199Q379 190 400 161Z"/>
+<path stroke="white" stroke-width="4" d="M387 198Q387 207 396 210"/>
+</svg>
+<div id="ficha">
+<small>02 Consulta de prueba</small>
+<h2 id="servicio">Reparación</h2>
+<p id="pista">Indica desde cuándo gotea y dónde cae el agua. La causa requiere revisión.</p>
+<label for="marca">Marca del equipo (ejemplo)</label>
+<select id="marca" required aria-describedby="servicio pista error">
+<option value="">Elige una opción</option>
+<option value="x">Marca X</option>
+<option value="otra">No sé la marca</option>
+</select>
+<p role="alert" id="error"></p>
+<button id="preparar">Preparar consulta de prueba →</button>
+</div>
+<div id="resumen" hidden tabindex="-1">
+<small>Consulta de prueba · Nada enviado</small>
+<h2 id="tipo"></h2>
+<p id="datos"></p>
+<p>En una consulta real, comparte estos datos con el técnico y confirma cobertura, disponibilidad y costo antes de acordar una visita. Aquí no se agenda nada.</p>
+<button id="editar">Editar consulta</button>
+</div>
+</section>
+</main>
+<footer>Propuesta independiente · Servicios sujetos a confirmación. <a href="#pasos">Cómo pedir cotización ↓</a>
+<p id="pasos">Para pedir cotización, comparte con el técnico tu zona, el servicio y cuántos equipos son. Pregunta cuánto cuesta la revisión y qué incluye el presupuesto.</p></footer>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "sitio": "aire-quelite",
+  "runId": "49433b8c-6ab4-40fe-ab07-4fff6dd2f062",
+  "inicio": "2026-12-14T00:06:34.081Z",
+  "node": "v22.12.0",
+  "estado": "controles automáticos superados",
+  "fase": "evidencia",
+  "revision": "3a8f983",
+  "huella": "5b72db042f6ceaeb9e9f7a2a42a6a9e4a1ca35a05072d02b8c8ead4faff911eb",
+  "paquete": {
+    "archivos": 6,
+    "codigo": 8399,
+    "imagen": 0
+  },
+  "mediciones": {
+    "vistas": 10,
+    "recorridos": 6,
+    "enlaces": 10,
+    "lcpMax": 132,
+    "clsMax": 0
+  },
+  "navegador": "149.0.7827.55",
+  "fin": "2026-12-14T00:06:46.674Z"
+}

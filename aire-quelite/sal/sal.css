@@ -1,0 +1,39 @@
+*{box-sizing:border-box}
+body{font:1rem/1.45 system-ui;color:#123252;margin:auto;width:min(90%,1130px)}
+header,button{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}
+header,footer{padding:1.4rem 0;font-size:.9rem}
+header{border-bottom:1px solid #bccedf}
+strong{font-size:1.4rem;letter-spacing:-.05em}
+b{margin-left:auto;background:#ffe4d4;color:#843312;padding:.35rem .65rem;border-radius:4px}
+main{display:grid;grid-template-columns:1fr 1fr;gap:6%;margin:3rem 0;align-items:start}
+small{font-weight:700;text-transform:uppercase;letter-spacing:.12em}
+h1{font-size:clamp(3rem,5vw,4.6rem);line-height:1.02;letter-spacing:-.062em;margin:.2em 0 .55em;text-wrap:balance}
+em,a,small{color:#114ec2;font-style:normal}
+h2,label{display:block;font-size:1rem;font-weight:650}
+button,select{width:100%;background:white;font:inherit;padding:.85rem;border:1px solid #8ba4bf;border-radius:6px;color:inherit;cursor:pointer;margin-top:.5rem}
+button{justify-content:center;background:#104dcc;color:white;font-weight:650}
+[data-caso]{background:white;color:inherit;text-align:left;justify-content:space-between;border-color:#c4d3e3}
+button span{font-size:.88rem;font-weight:500}
+[aria-pressed=true]{border-color:#104dcc;box-shadow:inset 4px 0 #104dcc;color:#104dcc;background:#edf5ff}
+[aria-pressed=true] span:before{content:"✓ ";font-weight:bold}
+button:hover{border-color:#123252;background:#123252;color:white}
+:focus-visible{outline:3px solid #b04710;outline-offset:3px}
+.panel{background:#ecf5ff;border-radius:14px;padding:clamp(1rem,3vw,2rem)}
+svg{display:block;width:100%;margin-bottom:1.2rem}
+.panel h2{font-size:2rem;letter-spacing:-.04em;margin:.15em 0}
+p{margin:.4rem 0 1.3rem}
+#error{color:#972714;font-weight:650}
+#error:empty{margin:1rem 0}
+footer{border-top:1px solid #bccedf}
+a{display:inline-block;padding:.8rem}
+#pasos{max-width:72ch}
+@media(max-width:850px){
+main{grid-template-columns:100%;gap:2rem;margin:1.8rem auto}
+body{max-width:560px}
+b{margin:0}
+header{align-items:start;flex-direction:column;gap:.25rem;padding:1rem 0}
+h1{font-size:clamp(2.35rem,10vw,3.6rem)}
+.panel h2{font-size:1.55rem}
+[data-caso]{padding:.75rem;gap:.25rem}
+}
+@media(scripting:none){button,select,label{display:none}[data-caso]{display:flex;cursor:default}}

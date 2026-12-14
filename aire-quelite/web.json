@@ -1,0 +1,28 @@
+{
+  "modo": "demo-local",
+  "rutas": [
+    "/lima.html",
+    "/sal.html"
+  ],
+  "entradas": [
+    "sal",
+    "lima",
+    "build.mjs",
+    "server.mjs",
+    "pruebas"
+  ],
+  "presupuesto": {
+    "codigo": 122880,
+    "imagen": 0,
+    "lcp": 2500,
+    "cls": 0.1
+  },
+  "recorridos": [
+    "sal-goteo",
+    "sal-instalar",
+    "sal-mantener",
+    "lima-goteo",
+    "lima-instalar",
+    "lima-mantener"
+  ]
+}

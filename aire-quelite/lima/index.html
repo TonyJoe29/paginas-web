@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; form-action 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Ramón Loaiza · Aire acondicionado y minisplit · Demo no oficial</title>
+  <link rel="stylesheet" href="lima.css">
+  <script defer src="lima.js"></script>
+</head>
+<body>
+  <header>
+    <div><strong>Ramón Loaiza</strong><br>El Quelite, Mazatlán</div>
+    <b>Demo no oficial</b>
+  </header>
+  <main>
+    <section>
+      <small>Aire acondicionado y minisplit</small>
+      <h1>¿Qué necesita tu equipo?</h1>
+      <p>Elige un caso para preparar una solicitud de ejemplo. Nada se envía.</p>
+      <div id="casos">
+        <button disabled data-caso="goteo"><span>Gotea o no enfría<strong>Reparación</strong></span></button>
+        <button disabled data-caso="instalar"><span>Quiero colocar un equipo<strong>Instalación</strong></span></button>
+        <button disabled data-caso="mantener"><span>Busco una revisión preventiva<strong>Mantenimiento</strong></span></button>
+      </div>
+      <noscript>Activa JavaScript para probar la solicitud.</noscript>
+      <a href="#guia">Cómo pedir una cotización ↓</a>
+    </section>
+    <aside>
+      <div id="arte">
+        <svg viewBox="0 0 400 400" aria-hidden="true">
+          <defs>
+            <path id="aspa" d="M215 169 Q312 135 355 211 Q381 235 346 280 Q308 332 257 328 Q276 244 215 228Z"/>
+          </defs>
+          <g stroke="#8fbac3" fill="none">
+            <circle cx="200" cy="200" r="191" stroke-dasharray="1 7" stroke-width="9"/>
+            <circle cx="200" cy="200" r="176"/>
+          </g>
+          <g fill="#b3ebe0">
+            <use href="#aspa"/>
+            <use href="#aspa" transform="rotate(90 200 200)"/>
+            <use href="#aspa" transform="rotate(180 200 200)"/>
+            <use href="#aspa" transform="rotate(270 200 200)"/>
+          </g>
+          <circle cx="200" cy="200" r="44" fill="#ff754a" stroke="#082f42" stroke-width="8"/>
+          <circle cx="200" cy="200" r="12" fill="#082f42"/>
+        </svg>
+        <p>Describe lo que notas. La causa de una falla requiere revisión.</p>
+      </div>
+      <div id="ficha" hidden>
+        <small>Solicitud de ejemplo</small>
+        <h2 id="servicio"></h2>
+        <p id="consejo"></p>
+        <label for="marca">Marca del equipo</label>
+        <select id="marca" aria-describedby="servicio error">
+          <option value="">Elige una opción</option>
+          <option value="x">Marca X (ficticia)</option>
+          <option value="otra">Marca Y (ficticia)</option>
+          <option value="desconocida">No la sé</option>
+        </select>
+        <p id="error" role="alert"></p>
+        <button id="preparar">Preparar solicitud</button>
+      </div>
+      <div id="resumen" hidden tabindex="-1">
+        <small>Solicitud preparada · Nada enviado</small>
+        <h2></h2>
+        <p id="mensaje"></p>
+        <strong>Siguiente paso</strong>
+        <p>En una consulta real, comparte la solicitud por un canal verificado del técnico. Confirma cobertura, disponibilidad y costo de visita antes de agendar.</p>
+        <button id="editar">Editar solicitud</button>
+      </div>
+    </aside>
+  </main>
+  <footer id="guia" tabindex="-1">
+    <h2>Cómo pedir una cotización</h2>
+    <p>Indica tu localidad, cuántos equipos son, marca y capacidad si las conoces. Describe la falla o el trabajo deseado. Antes de acordar una visita, pregunta si cubren tu zona, cuándo podrían acudir, cuánto costaría y qué incluye el presupuesto.</p>
+    <p>Propuesta independiente sin vínculo con el técnico. Sin contacto ni reservas.</p>
+  </footer>
+</body>
+</html>

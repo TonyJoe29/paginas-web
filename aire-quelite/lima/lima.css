@@ -1,0 +1,70 @@
+* {box-sizing:border-box}
+body {
+  margin:auto;
+  width:min(92%,1160px);
+  font:1.1rem/1.45 Arial,sans-serif;
+  color:#082f42;
+  background:#f8f6ed;
+}
+header, #casos button {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+header {padding:1.3rem 0;border-bottom:2px solid;font-size:.94rem}
+header strong {font-size:1.5rem;letter-spacing:-.05em}
+b {background:#ff754a;padding:.4em .75em;border-radius:2px;text-align:center}
+main {display:grid;grid-template-columns:1fr 1fr;gap:6%;padding:3rem 0}
+small {font:bold .92rem/1.4 monospace;letter-spacing:.06em;text-transform:uppercase}
+h1,h2 {line-height:1;letter-spacing:-.055em;margin:.32em 0}
+h1 {font-size:clamp(2.6rem,5.6vw,4.8rem)}
+h2 {font-size:clamp(1.85rem,3.6vw,3rem)}
+p {max-width:64ch}
+button,select {font:inherit;color:inherit;width:100%;cursor:pointer;border:0;border-radius:0}
+#casos {border-top:2px solid;margin:1.6rem 0}
+#casos button {
+  border-bottom:1px solid;
+  padding:.75rem .5rem;
+  background:transparent;
+  text-align:left;
+}
+#casos strong {display:block;font-size:1.4rem;letter-spacing:-.03em}
+#casos button::after {
+  content:"↗";
+  font-size:1.6rem;
+  text-align:center;
+  min-width:1.55em;
+  border:1px solid;
+  border-radius:50%;
+}
+#casos button:enabled:hover,#casos [aria-pressed=true] {background:#b3ebe0}
+#casos button:enabled:hover::after,#casos [aria-pressed=true]::after {background:#082f42;color:white}
+a {color:inherit;text-underline-offset:.25em}
+aside {
+  background:#082f42;
+  color:white;
+  display:grid;
+  align-items:center;
+  padding:clamp(1rem,4vw,4rem);
+}
+aside small {color:#b3ebe0}
+#arte {text-align:center}
+svg {width:100%;max-width:420px;display:block;margin:auto}
+#arte p {max-width:34ch;margin:2rem auto 0}
+label {display:block;font-weight:bold;margin:2rem 0 .4rem}
+select,aside button {background:white;color:#082f42;padding:.9rem}
+aside button {font-weight:bold;background:#ff754a}
+aside button:hover {background:#b3ebe0}
+#error {color:#ffbb9e}
+:focus-visible {outline:3px solid #ad3214;outline-offset:3px}
+aside :focus-visible {outline-color:white}
+footer {border-top:2px solid;padding:2rem 0}
+@media(max-width:800px){
+  body {font-size:1rem}
+  header {font-size:.81rem}
+  header strong {font-size:1.16rem}
+  main {display:block;padding:2rem 0}
+  aside {margin-top:2rem;padding:1.4rem}
+  #casos button::after {content:"↓"}
+  svg {max-width:220px}
+}
