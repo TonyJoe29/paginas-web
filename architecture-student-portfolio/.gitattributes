@@ -1,0 +1,4 @@
+# Conservar los bytes del paquete auditado y la fuente histórica referenciada por SHA-256.
+publico/estilo.css -text
+publico/app.js -text linguist-generated=true
+estudio/umbral.mjs -text

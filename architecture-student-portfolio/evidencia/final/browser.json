@@ -1,0 +1,4542 @@
+{
+  "baseURL": "http://127.0.0.1:56291/",
+  "runId": "e7efee0b-321b-4df2-a6ba-74100b9fcb11",
+  "fecha": "2026-12-14T19:14:23.033Z",
+  "navegador": "149.0.7827.55",
+  "enlaces": [
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/#principal",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/#obras",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/#planos",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/perfil.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/#planta0",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-v0.webp",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-v1.webp",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/#planta0",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/#planta1",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/#planta2",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/#planta3",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/#corte",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/#alzado",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-alzado.svg",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-corte.svg",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-planta3.svg",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-planta2.svg",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-planta1.svg",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-planta0.svg",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/casa-patio.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/interseccion.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/horizonte.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/perfil.html#creditos",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/",
+      "href": "/#principal",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#principal",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#obras",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#planos",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/perfil.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio-v0.webp",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio-v1.webp",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#corte",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#alzado",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio-alzado.svg",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio-corte.svg",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio-planta0.svg",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/interseccion.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/horizonte.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/perfil.html#creditos",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#principal",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#principal",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#obras",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#planos",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/perfil.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-v0.webp",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-v1.webp",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#planta1",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#corte",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#alzado",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-alzado.svg",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-corte.svg",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-planta1.svg",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-planta0.svg",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/casa-patio.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/horizonte.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/perfil.html#creditos",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#principal",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#principal",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#obras",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#planos",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/perfil.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte-v0.webp",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte-v1.webp",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#corte",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#alzado",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte-alzado.svg",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte-corte.svg",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte-planta0.svg",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/casa-patio.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/interseccion.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/perfil.html#creditos",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#principal",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html#principal",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html#obras",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html#cv",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/casa-patio.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/interseccion.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/horizonte.html",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html#creditos",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html#principal",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/#principal",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/#obras",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/#planos",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/perfil.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/#planta0",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-v0.webp",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-v1.webp",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/#planta0",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/#planta1",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/#planta2",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/#planta3",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/#corte",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/#alzado",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-alzado.svg",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-corte.svg",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-planta3.svg",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-planta2.svg",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-planta1.svg",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-planta0.svg",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/casa-patio.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/interseccion.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/horizonte.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/perfil.html#creditos",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/",
+      "href": "/#principal",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#principal",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#obras",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#planos",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/perfil.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio-v0.webp",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio-v1.webp",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#corte",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#alzado",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio-alzado.svg",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio-corte.svg",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio-planta0.svg",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/interseccion.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/horizonte.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/perfil.html#creditos",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#principal",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#principal",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#obras",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#planos",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/perfil.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-v0.webp",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-v1.webp",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#planta1",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#corte",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#alzado",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-alzado.svg",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-corte.svg",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-planta1.svg",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-planta0.svg",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/casa-patio.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/horizonte.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/perfil.html#creditos",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#principal",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#principal",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#obras",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#planos",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/perfil.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte-v0.webp",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte-v1.webp",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#corte",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#alzado",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte-alzado.svg",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte-corte.svg",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte-planta0.svg",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/casa-patio.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/interseccion.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/perfil.html#creditos",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#principal",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html#principal",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html#obras",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html#cv",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/casa-patio.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/interseccion.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/horizonte.html",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html#creditos",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html#principal",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/#principal",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/#obras",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/#planos",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/perfil.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/#planta0",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-v0.webp",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-v1.webp",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/#planta0",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/#planta1",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/#planta2",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/#planta3",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/#corte",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/#alzado",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-alzado.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-corte.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-planta3.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-planta2.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-planta1.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-planta0.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/casa-patio.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/interseccion.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/horizonte.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/perfil.html#creditos",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/",
+      "href": "/#principal",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#principal",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#obras",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#planos",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/perfil.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio-v0.webp",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio-v1.webp",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#corte",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#alzado",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio-alzado.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio-corte.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio-planta0.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/interseccion.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/horizonte.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/perfil.html#creditos",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#principal",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#principal",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#obras",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#planos",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/perfil.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-v0.webp",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-v1.webp",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#planta1",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#corte",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#alzado",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-alzado.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-corte.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-planta1.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-planta0.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/casa-patio.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/horizonte.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/perfil.html#creditos",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#principal",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#principal",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#obras",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#planos",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/perfil.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte-v0.webp",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte-v1.webp",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#corte",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#alzado",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte-alzado.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte-corte.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte-planta0.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/casa-patio.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/interseccion.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/perfil.html#creditos",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#principal",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html#principal",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html#obras",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html#cv",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/casa-patio.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/interseccion.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/horizonte.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html#creditos",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html#principal",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/#principal",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/#obras",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/#planos",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/perfil.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/#planta0",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/umbral-v0.webp",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/umbral-v1.webp",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/#planta0",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/#planta1",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/#planta2",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/#planta3",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/#corte",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/#alzado",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/umbral-alzado.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/umbral-corte.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/umbral-planta3.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/umbral-planta2.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/umbral-planta1.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/umbral-planta0.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/casa-patio.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/interseccion.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/horizonte.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/perfil.html#creditos",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/",
+      "href": "/#principal",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#principal",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/casa-patio.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#obras",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#planos",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/casa-patio.html",
+      "href": "/perfil.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio-v0.webp",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio-v1.webp",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#corte",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#alzado",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio-alzado.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio-corte.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio-planta0.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/casa-patio.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/casa-patio.html",
+      "href": "/interseccion.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/casa-patio.html",
+      "href": "/horizonte.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/casa-patio.html",
+      "href": "/perfil.html#creditos",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#principal",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#principal",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/interseccion.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#obras",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#planos",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/interseccion.html",
+      "href": "/perfil.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-v0.webp",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-v1.webp",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#planta1",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#corte",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#alzado",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-alzado.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-corte.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-planta1.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-planta0.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/interseccion.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/interseccion.html",
+      "href": "/casa-patio.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/interseccion.html",
+      "href": "/horizonte.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/interseccion.html",
+      "href": "/perfil.html#creditos",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#principal",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#principal",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/horizonte.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#obras",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#planos",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/horizonte.html",
+      "href": "/perfil.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte-v0.webp",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte-v1.webp",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#corte",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#alzado",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte-alzado.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte-corte.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte-planta0.svg",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/horizonte.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/horizonte.html",
+      "href": "/casa-patio.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/horizonte.html",
+      "href": "/interseccion.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/horizonte.html",
+      "href": "/perfil.html#creditos",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#principal",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html#principal",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/perfil.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html#obras",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html#cv",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/perfil.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/perfil.html",
+      "href": "/casa-patio.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/perfil.html",
+      "href": "/interseccion.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/perfil.html",
+      "href": "/horizonte.html",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html#creditos",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html#principal",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/#principal",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/#obras",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/#planos",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/perfil.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/#planta0",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-v0.webp",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-v1.webp",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/#planta0",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/#planta1",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/#planta2",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/#planta3",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/#corte",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/#alzado",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-alzado.svg",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-corte.svg",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-planta3.svg",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-planta2.svg",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-planta1.svg",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/#maqueta",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/umbral-planta0.svg",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/casa-patio.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/interseccion.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/horizonte.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/perfil.html#creditos",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/",
+      "href": "/#principal",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#principal",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#obras",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#planos",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/perfil.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio-v0.webp",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio-v1.webp",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#corte",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#alzado",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio-alzado.svg",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio-corte.svg",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio-planta0.svg",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/interseccion.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/horizonte.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/perfil.html#creditos",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/casa-patio.html",
+      "href": "/casa-patio.html#principal",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#principal",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#obras",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#planos",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/perfil.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-v0.webp",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-v1.webp",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#planta1",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#corte",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#alzado",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-alzado.svg",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-corte.svg",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-planta1.svg",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion-planta0.svg",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/casa-patio.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/horizonte.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/perfil.html#creditos",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/interseccion.html",
+      "href": "/interseccion.html#principal",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#principal",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#obras",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#planos",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/perfil.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte-v0.webp",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte-v1.webp",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#planta0",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#corte",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#alzado",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte-alzado.svg",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte-corte.svg",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#maqueta",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte-planta0.svg",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/casa-patio.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/interseccion.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/perfil.html#creditos",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/horizonte.html",
+      "href": "/horizonte.html#principal",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html#principal",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html#obras",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html#cv",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/index.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/casa-patio.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/interseccion.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/horizonte.html",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html#creditos",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "ruta": "/perfil.html",
+      "href": "/perfil.html#principal",
+      "ok": true
+    }
+  ],
+  "errores": [],
+  "paginas": [
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "cls": 0.006509396701388889,
+      "lcpMs": 2280,
+      "ancho": 1440,
+      "triangulos": "86400"
+    },
+    {
+      "ruta": "/casa-patio.html",
+      "width": 1440,
+      "js": true,
+      "cls": 0.006397129388503086,
+      "lcpMs": 244,
+      "ancho": 1440,
+      "triangulos": "3060"
+    },
+    {
+      "ruta": "/interseccion.html",
+      "width": 1440,
+      "js": true,
+      "cls": 0.006397129388503086,
+      "lcpMs": 92,
+      "ancho": 1440,
+      "triangulos": "19320"
+    },
+    {
+      "ruta": "/horizonte.html",
+      "width": 1440,
+      "js": true,
+      "cls": 0.006397129388503086,
+      "lcpMs": 128,
+      "ancho": 1440,
+      "triangulos": "4104"
+    },
+    {
+      "ruta": "/perfil.html",
+      "width": 1440,
+      "js": true,
+      "cls": 0,
+      "lcpMs": 132,
+      "ancho": 1440
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "cls": 0,
+      "lcpMs": 172,
+      "ancho": 768,
+      "triangulos": "86400"
+    },
+    {
+      "ruta": "/casa-patio.html",
+      "width": 768,
+      "js": true,
+      "cls": 0,
+      "lcpMs": 60,
+      "ancho": 768,
+      "triangulos": "3060"
+    },
+    {
+      "ruta": "/interseccion.html",
+      "width": 768,
+      "js": true,
+      "cls": 0,
+      "lcpMs": 60,
+      "ancho": 768,
+      "triangulos": "19320"
+    },
+    {
+      "ruta": "/horizonte.html",
+      "width": 768,
+      "js": true,
+      "cls": 0,
+      "lcpMs": 68,
+      "ancho": 768,
+      "triangulos": "4104"
+    },
+    {
+      "ruta": "/perfil.html",
+      "width": 768,
+      "js": true,
+      "cls": 0,
+      "lcpMs": 84,
+      "ancho": 768
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "cls": 0.005811238639040407,
+      "lcpMs": 172,
+      "ancho": 390,
+      "triangulos": "86400"
+    },
+    {
+      "ruta": "/casa-patio.html",
+      "width": 390,
+      "js": true,
+      "cls": 0.005811238639040407,
+      "lcpMs": 104,
+      "ancho": 390,
+      "triangulos": "3060"
+    },
+    {
+      "ruta": "/interseccion.html",
+      "width": 390,
+      "js": true,
+      "cls": 0.005811238639040407,
+      "lcpMs": 48,
+      "ancho": 390,
+      "triangulos": "19320"
+    },
+    {
+      "ruta": "/horizonte.html",
+      "width": 390,
+      "js": true,
+      "cls": 0.005811238639040407,
+      "lcpMs": 76,
+      "ancho": 390,
+      "triangulos": "4104"
+    },
+    {
+      "ruta": "/perfil.html",
+      "width": 390,
+      "js": true,
+      "cls": 0,
+      "lcpMs": 84,
+      "ancho": 390
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "cls": 0,
+      "lcpMs": 0,
+      "ancho": 390
+    },
+    {
+      "ruta": "/casa-patio.html",
+      "width": 390,
+      "js": false,
+      "cls": 0,
+      "lcpMs": 0,
+      "ancho": 390
+    },
+    {
+      "ruta": "/interseccion.html",
+      "width": 390,
+      "js": false,
+      "cls": 0,
+      "lcpMs": 0,
+      "ancho": 390
+    },
+    {
+      "ruta": "/horizonte.html",
+      "width": 390,
+      "js": false,
+      "cls": 0,
+      "lcpMs": 0,
+      "ancho": 390
+    },
+    {
+      "ruta": "/perfil.html",
+      "width": 390,
+      "js": false,
+      "cls": 0,
+      "lcpMs": 0,
+      "ancho": 390
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "cls": 0.005755676240741729,
+      "lcpMs": 136,
+      "ancho": 320,
+      "triangulos": "86400"
+    },
+    {
+      "ruta": "/casa-patio.html",
+      "width": 320,
+      "js": true,
+      "cls": 0.005755676240741729,
+      "lcpMs": 48,
+      "ancho": 320,
+      "triangulos": "3060"
+    },
+    {
+      "ruta": "/interseccion.html",
+      "width": 320,
+      "js": true,
+      "cls": 0.005755676240741729,
+      "lcpMs": 92,
+      "ancho": 320,
+      "triangulos": "19320"
+    },
+    {
+      "ruta": "/horizonte.html",
+      "width": 320,
+      "js": true,
+      "cls": 0.005755676240741729,
+      "lcpMs": 44,
+      "ancho": 320,
+      "triangulos": "4104"
+    },
+    {
+      "ruta": "/perfil.html",
+      "width": 320,
+      "js": true,
+      "cls": 0,
+      "lcpMs": 68,
+      "ancho": 320
+    }
+  ],
+  "interacciones": [
+    {
+      "prueba": "Movimiento reducido",
+      "resultado": {
+        "reduce": true,
+        "activas": [],
+        "fotogramas": 6
+      }
+    }
+  ]
+}

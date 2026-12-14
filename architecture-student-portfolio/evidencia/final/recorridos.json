@@ -1,0 +1,45 @@
+{
+  "baseURL": "http://127.0.0.1:56291/",
+  "runId": "e7efee0b-321b-4df2-a6ba-74100b9fcb11",
+  "fecha": "2026-12-14T19:14:46.328Z",
+  "checks": [
+    "órbita",
+    "zoom",
+    "desplazar",
+    "interrupción",
+    "transición",
+    "niveles",
+    "documentos",
+    "cámaras",
+    "perfil",
+    "táctil",
+    "recuperación"
+  ],
+  "log": [
+    {
+      "proyecto": 0,
+      "niveles": 4,
+      "camaras": 2
+    },
+    {
+      "proyecto": 1,
+      "niveles": 1,
+      "camaras": 2
+    },
+    {
+      "proyecto": 2,
+      "niveles": 2,
+      "camaras": 2
+    },
+    {
+      "proyecto": 3,
+      "niveles": 1,
+      "camaras": 2
+    },
+    {
+      "pellizco": "2.49",
+      "anguloConservado": "0.808"
+    }
+  ],
+  "errors": []
+}

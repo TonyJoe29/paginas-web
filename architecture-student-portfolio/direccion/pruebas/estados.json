@@ -1,0 +1,33 @@
+[
+  [
+    "01",
+    9,
+    "sin imágenes se recupera inicio"
+  ],
+  [
+    "02",
+    6,
+    "sin imágenes se recupera inicio"
+  ],
+  [
+    "reduce",
+    [
+      "0s",
+      "none"
+    ],
+    "interrupción correcta"
+  ],
+  [
+    "no-preference",
+    [
+      "0.48s",
+      "none"
+    ],
+    "interrupción correcta"
+  ],
+  [
+    "03",
+    12,
+    "sin imágenes se recupera inicio"
+  ]
+]

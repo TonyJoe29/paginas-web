@@ -1,0 +1,7 @@
+{
+  "modo":"demo-local",
+  "entradas":["publico","fuente/datos.mjs","fuente/estudios.mjs","fuente/texturas.json","fuente/planos.mjs","fuente/geometria.mjs","build.mjs","server.mjs","pruebas/browser.mjs","pruebas/recorridos.mjs","pruebas/local.mjs"],
+  "rutas":["/","/casa-patio.html","/interseccion.html","/horizonte.html","/perfil.html"],
+  "presupuesto":{"codigo":690000,"imagen":350000,"lcp":4500,"cls":0.1},
+  "recorridos":["órbita","zoom","desplazar","niveles","transición","recuperación","cámaras","documentos","perfil","interrupción","táctil"]
+}

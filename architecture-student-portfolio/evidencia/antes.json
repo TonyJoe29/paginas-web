@@ -1,0 +1,17 @@
+{
+  "sitio": "architecture-student-portfolio",
+  "runId": "9f046bbf-ca89-4df0-aef7-4ac36340c238",
+  "inicio": "2026-12-14T19:08:17.178Z",
+  "node": "v22.12.0",
+  "estado": "bloqueado",
+  "fase": "evidencia",
+  "revision": "13ff22a",
+  "huella": "0e015b2d3a24a369c0c8aa1e8db0120eccdca423174f0bd503c5f4107affc362",
+  "paquete": {
+    "archivos": 36,
+    "codigo": 644725,
+    "imagen": 278848
+  },
+  "error": "Enlaces sin validar",
+  "fin": "2026-12-14T19:09:06.053Z"
+}

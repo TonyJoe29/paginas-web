@@ -1,10 +1,20 @@
+# Inés Valdés · Arquitectura
+
+[Entrega y mantenimiento](ENTREGA.md) · [Estado](checkpoint.md) · [Informe](PROJECT_INTELLIGENCE_REPORT.md)
+
+## Abrir desde el repositorio
+
+Con Node.js 22, ejecuta `node build.mjs` dentro de `architecture-student-portfolio` y abre `dist/index.html` en el navegador. El visor de Three.js ya está empaquetado en `publico/app.js`. El primer armado funciona sin instalar dependencias. El repositorio conserva las fuentes de los cuatro modelos en [fuente/geometria.mjs](fuente/geometria.mjs). Los ZIP, la salida generada, las dependencias locales y los materiales de investigación descartados o reservados quedan fuera de Git.
+
+Demo local F3. El desarrollo fue autorizado tras aprobar la identidad B, la excepción EX01 y la dirección 03. [Brief](CLIENT_BRIEF.md) · [Marca](BRAND.md) · [Dirección](DESIGN.md) · [Inventario](investigacion/INVENTARIO.md). El siguiente registro describe la preparación original.
+
 # architecture-student-portfolio · Preparación del piloto
 
-**Estado al 14 de diciembre de 2026 — pendiente de Project Brief específico.** No iniciar diseño, modelado, implementación ni publicación. El [Master Prompt V4.5](../web/creative-director/PROMPT_CODEX_V4.5.md) es obligatorio para este proyecto. Los ensayos y borradores locales previos quedan fuera de esta revisión y carecen de aprobación.
+**14 de diciembre de 2026 · [Brief definitivo recibido](CLIENT_BRIEF.md). [Marca R02 B aprobada](checkpoint.md).** El [Master Prompt V4.5](../web/creative-director/PROMPT_CODEX_V4.5.md) es obligatorio para este proyecto. Los ensayos y borradores locales previos quedan fuera de esta revisión y carecen de aprobación.
 
-## Entrada pendiente
+## Registro de entrada
 
-Cuando se reciba el Project Brief, contrastarlo con los antecedentes siguientes. Registrar revisión, objetivo, alcance, presupuesto, materiales autorizados, restricciones, exclusiones, verificaciones y decisiones en CLIENT_BRIEF.md, preservando revisiones anteriores. Abrir el checkpoint y el registro del Project Intelligence Report. Si hay discrepancias de producto, privacidad o derechos, resolverlas antes de actuar.
+Al recibir una nueva revisión del Project Brief, contrastarla con los antecedentes siguientes. Registrar revisión, objetivo, alcance, presupuesto, materiales autorizados, restricciones, exclusiones, verificaciones y decisiones en CLIENT_BRIEF.md, preservando revisiones anteriores. Abrir el checkpoint y el registro del Project Intelligence Report. Si hay discrepancias de producto, privacidad o derechos, resolverlas antes de actuar.
 
 ## Antecedentes del encargo V4.5 para contraste
 

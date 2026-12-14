@@ -1,0 +1,24 @@
+{
+  "sitio": "architecture-student-portfolio",
+  "runId": "e7efee0b-321b-4df2-a6ba-74100b9fcb11",
+  "inicio": "2026-12-14T19:13:54.856Z",
+  "node": "v22.12.0",
+  "estado": "controles automáticos superados",
+  "fase": "evidencia",
+  "revision": "13ff22a",
+  "huella": "60ac109e1a35d7021ecc51ccc17254270a681447bf8e39779b4b6b8ee598a787",
+  "paquete": {
+    "archivos": 41,
+    "codigo": 647495,
+    "imagen": 278848
+  },
+  "mediciones": {
+    "vistas": 25,
+    "recorridos": 11,
+    "enlaces": 615,
+    "lcpMax": 2280,
+    "clsMax": 0.006509396701388889
+  },
+  "navegador": "149.0.7827.55",
+  "fin": "2026-12-14T19:14:47.246Z"
+}
