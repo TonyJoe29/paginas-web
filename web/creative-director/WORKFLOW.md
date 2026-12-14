@@ -1,6 +1,21 @@
-# Creative Engineering Workflow — V0.2
+# Creative Engineering Workflow — V0.3
 
 Adaptación local del Double Diamond (Design Council); complementa la metodología de especificación existente. Cada fase tiene una salida y una condición de paso. Volver a fases previas si cambia una premisa.
+
+## Selección V0.3
+
+El responsable filtra información autorizada y verifica evento, tipo y cabecera nativa. Si falta el tipo o sigue activo V0.2, registrar versión real y aplicar manualmente el criterio faltante. Ningún conector pasa al director. Elige una fila y justifica combinaciones. Sin extras bastan bocetos, HTML y controles del proyecto.
+
+| Problema | Activar | Salida y prueba |
+|---|---|---|
+| Marca intercambiable | Universo y referencias, director | Tres bocetos con distinto orden, navegación y silueta. Revisar en gris sin marca. |
+| Proceso confuso | Relato y una técnica Marketing si procede | Pregunta, prueba y salida por paso. Verificar siguiente acción. |
+| Acción ambigua | Interacción y mapa de tarea | Nombre accesible aislado, foco, 320 px y recuperación. |
+| Jerarquía débil | Crítica Impeccable o revisor visual | Capturas y defecto prioritario. Taste queda en estudio. |
+| Transición confusa | Dirección de movimiento y especialista | Respuesta al gesto, interrupción, reducción y coste móvil. |
+| Defecto repetido | Aprendizaje y QA | Regresión independiente o propuesta pendiente de aprobación. |
+
+Consultar solo la fila pertinente del [registro](TOOL_RADAR.md). En el checkpoint registrar necesidad, recurso y revisión, responsable, entrada permitida, salida concreta, cambio observable y verificación. Distinguir uso y valor incremental.
 
 ## 0. Intake y selección de modo
 Elegir una sola carpeta, verificar Git/checkpoint y objetivo. Modo exploración: negocio nuevo, rediseño sustancial, dudas de posicionamiento; modo reducido: modificación acotada de dirección existente. Si falta acceso a fuentes o assets, registrar limitación y no simular búsqueda.
@@ -51,6 +66,27 @@ Entregar dirección seleccionada al responsable. Incorporar requirements en espe
 
 ## 5. Aprendizaje
 Retrospectiva: hipótesis, cambio, condición inicial/final, evidencia, limitaciones, causa y candidato a aprendizaje. Distinguir preferencia estética y resultado observado. Repetir en otro sector antes de promover reglas compartidas. No llevar memorias de cliente al catálogo; solo principio general anonimizado y evidencia permitida. No reemplazar web/MAZATLAN.md ni web/evals.
+
+## Ciclo creativo acotado
+
+Antes de empezar fijar minutos, iteraciones, llamadas y peso por caso. Como ensayo corto, 30 minutos, dos correcciones y un juez por disciplina, sin servicios de pago. Ajustar según el proyecto. Para cada recorrido anotar en el checkpoint entrada → acción → resultado → fallo → recuperación → prueba, versión y captura. Ejemplo sintético, Pliego → Tab a Cosido → Enter muestra preparación → opción equivocada → Espacio cierra y Tab cambia → comprobar foco y texto.
+
+1. Formular hipótesis sobre la tarea.
+2. Fijar aceptación, referencia y coste.
+3. Construir muestra representativa.
+4. Inspeccionar el render y la interacción reales.
+5. Obtener juicio creativo y técnico independientes.
+6. Elegir el defecto con más impacto.
+7. Corregir una causa aislada.
+8. Repetir tarea, error y regresiones en las mismas condiciones.
+9. Registrar antes y después, incluido resultado negativo.
+10. Conservar, descartar o refinar. Detener al cumplir, estancarse, agotar presupuesto o bloqueo. No aprobar pendientes obligatorios. Cambiar evidencia o juez antes de repetir.
+
+Adaptación del [manual recopilatorio sobre Lauren Tan](https://poteto.fyi/en/), en especial señales deterministas baratas y comprobación de la aplicación real. La secuencia es local. No se atribuyen sus diez pasos al manual.
+
+### Aprendizaje autorizado
+
+Adaptación de [Learn Taste](https://github.com/emilkowalski/skills/blob/8660acef2380863cd8a6f40febd208e4f396d0d2/skills/learn-taste/SKILL.md). Solo correcciones y rechazos explícitos del usuario, decisiones autorizadas, diffs y pruebas del proyecto. No leer historiales de Claude, otras sesiones o memorias ajenas. Clasificar gusto personal, marca del cliente, principio transferible, defecto funcional, regresión técnica o hipótesis. Una edición aislada no demuestra preferencia. Proponer fuente, alcance, motivo, contraejemplo, conflicto y prueba. Parar antes de persistir gustos hasta aprobación específica. Registrar aceptación o rechazo en decisiones vigentes, no crear DESIGN.md por defecto. Mantener marca local. Convertir defecto objetivo repetido en prueba mínima, comparar en otra categoría antes de promover y retirar reglas que uniformen negocios. Si no hay evidencia, cerrar sin regla.
 
 ## Ejemplos ilustrativos (no plantillas ni hechos sobre negocios concretos)
 - Taquería: producto y carta, rapidez para decidir, destino de pedido/visita disponible, fotografía auténtica si permitida; cartel/comanda o narrativa de oferta según brief.

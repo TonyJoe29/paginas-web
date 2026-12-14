@@ -1,0 +1,150 @@
+[
+  {
+    "id": 49,
+    "browser": "149.0.7827.55",
+    "bytes": 2746,
+    "input": 182,
+    "sha": "c0810abfec088768a56e96f88ae5c819a20d18191d39174031b1527a984b3501",
+    "views": [
+      {
+        "width": 320,
+        "overflow": 0,
+        "lcp": 116,
+        "cls": 0,
+        "heights": [
+          54,
+          54
+        ],
+        "names": [
+          "Ver preparación",
+          "Ver preparación"
+        ],
+        "reduce": true,
+        "unique": 0
+      },
+      {
+        "width": 390,
+        "overflow": 0,
+        "lcp": 52,
+        "cls": 0,
+        "heights": [
+          54,
+          54
+        ],
+        "names": [
+          "Ver preparación",
+          "Ver preparación"
+        ],
+        "reduce": true,
+        "unique": 0
+      },
+      {
+        "width": 768,
+        "overflow": 0,
+        "lcp": 52,
+        "cls": 0,
+        "heights": [
+          54,
+          54
+        ],
+        "names": [
+          "Ver preparación",
+          "Ver preparación"
+        ],
+        "reduce": false,
+        "unique": 0
+      },
+      {
+        "width": 1440,
+        "overflow": 0,
+        "lcp": 44,
+        "cls": 0,
+        "heights": [
+          54,
+          54
+        ],
+        "names": [
+          "Ver preparación",
+          "Ver preparación"
+        ],
+        "reduce": false,
+        "unique": 0
+      }
+    ],
+    "ms": 2667
+  },
+  {
+    "id": 76,
+    "browser": "149.0.7827.55",
+    "bytes": 2784,
+    "input": 182,
+    "sha": "3b75a652ee464048f256892a9494dc60d28f56d60b160d5404e232cf9cdf318f",
+    "views": [
+      {
+        "width": 320,
+        "overflow": 0,
+        "lcp": 48,
+        "cls": 0,
+        "heights": [
+          54,
+          79
+        ],
+        "names": [
+          "Ver preparación · Mapa estelar",
+          "Ver preparación · Bitácora de campo"
+        ],
+        "reduce": true,
+        "unique": 2
+      },
+      {
+        "width": 390,
+        "overflow": 0,
+        "lcp": 44,
+        "cls": 0,
+        "heights": [
+          54,
+          54
+        ],
+        "names": [
+          "Ver preparación · Mapa estelar",
+          "Ver preparación · Bitácora de campo"
+        ],
+        "reduce": true,
+        "unique": 2
+      },
+      {
+        "width": 768,
+        "overflow": 0,
+        "lcp": 52,
+        "cls": 0,
+        "heights": [
+          54,
+          54
+        ],
+        "names": [
+          "Ver preparación · Mapa estelar",
+          "Ver preparación · Bitácora de campo"
+        ],
+        "reduce": false,
+        "unique": 2
+      },
+      {
+        "width": 1440,
+        "overflow": 0,
+        "lcp": 60,
+        "cls": 0,
+        "heights": [
+          54,
+          54
+        ],
+        "names": [
+          "Ver preparación · Mapa estelar",
+          "Ver preparación · Bitácora de campo"
+        ],
+        "reduce": false,
+        "unique": 2
+      }
+    ],
+    "ms": 2698
+  }
+]
