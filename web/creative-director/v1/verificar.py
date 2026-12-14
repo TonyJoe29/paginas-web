@@ -26,7 +26,11 @@ for role, marker in (("web_brand_strategist", "Estrategia de marca V1.0 · TRIAL
     require(profile["sandbox_mode"] == "read-only", role)
     require(profile["features"] == dict.fromkeys(
         ("shell_tool", "apps", "plugins", "memories", "request_permissions_tool"), False), role)
-    require(marker in profile["developer_instructions"], role)
+    instructions = profile["developer_instructions"]
+    require(marker in instructions, role)
+    if role == "web_creative_director":
+        require("Dirección creativa V0.3 · TRIAL" in instructions, "versión del director")
+        require("Sin aprobación devuelve bloqueos" in instructions, "aprobación de BRAND")
     print(role, len(profile["developer_instructions"]), "caracteres")
 
 docs = [creative / (name + ".md") for name in
@@ -50,7 +54,9 @@ for name in ("CLIENT_BRIEF.md", "BRAND.md", "DESIGN.md"):
     require(read(creative / "templates" / name).startswith("# "), name)
 
 cases = read(creative / "v1/CASOS.md")
-for case in re.split(r"^## ", cases, flags=re.M)[1:]:
-    if case.startswith(("Reparación", "Cine")):
-        print(case.splitlines()[0], len(case), "caracteres")
+sections = re.split(r"^## ", cases, flags=re.M)[1:]
+for brief in ("CLIENT_BRIEF R1", "CLIENT_BRIEF C1"):
+    matches = [case for case in sections if case.partition("\n")[0].endswith(brief)]
+    require(len(matches) == 1 and matches[0].partition("\n")[2].strip(), brief)
+    print(matches[0].splitlines()[0], len(matches[0]), "caracteres")
 print("OK · perfiles, enlaces, secuencia y plantillas")

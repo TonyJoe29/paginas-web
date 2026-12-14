@@ -8,14 +8,14 @@ Corte del 13-12-2026 para la siguiente evaluación. Único registro del proyecto
 |---|---|
 | Núcleo verificado | Double Diamond y ciclo local de evidencia en ejercicios, bocetos originales, HTML/CSS nativos y prototipos de navegador V0.3, Playwright externo, web-verify por ruta, controles y evaluación archivada, revisión independiente documental. |
 | Disponible selectivamente | Seis perfiles ECC anunciados, cuatro adaptaciones Marketing e Impeccable legibles, cuatro skills Emil anunciadas, criterios locales Vercel, gestión de activos y fotos reales con derechos por caso. Disponibilidad no acredita eficacia. |
-| Experimental o pendiente | Ambos roles TRIAL con sustitución manual, Learn Taste manual, generación solo ante carencia justificada, Paper, Google Stitch, GSAP, Lenis, Spline y Three.js. |
+| Experimental o pendiente | Ambos roles TRIAL con ejecución nativa verificada en Desktop el 14-12-2026 y alternativa manual si falta el perfil, Learn Taste manual, generación solo ante carencia justificada, Paper, Google Stitch, GSAP, Lenis, Spline y Three.js. |
 | Solo referencia dentro de candidatos | Taste Skills, Anthropic Frontend Design, Apple Design, otras entradas Emil y fuentes visuales de abajo. Sin importar código ni identidad. |
 
 La tabla manda sobre las señales de uso de cada ficha. R investigación, I presencia, C configuración, D descubrimiento, A invocación, P aplicación, V verificación acotada, H histórica. ADOPT indica práctica local previa, TRIAL ensayo, ASSESS estudio, HOLD aplazamiento. Sin ventaja incremental demostrada para los roles. [Corte técnico y límites](v1/RESULTADOS.md). Las observaciones de acceso web, Emil y diagnósticos de Paper provienen de V0.3 salvo indicación expresa. Para servicios sin versión local y material visual rigen permisos por pieza, cuenta y destino, sin licencia de reproducción presumida.
 
 ## Marca y activos
 
-- [Brand Strategist](../../.codex/agents/web_brand_strategist.toml) V1.0 IC, manual TRIAL. Responsable → fuentes mínimas → territorios y BRAND con invariantes. Contrastar con fuentes y decisión humana. Ningún conector o memoria para los roles.
+- [Brand Strategist](../../.codex/agents/web_brand_strategist.toml) V1.0 ICDAPV, nativo TRIAL. Responsable → fuentes mínimas → territorios y BRAND con invariantes. Contrastar con fuentes y decisión humana. Ningún conector o memoria para los roles.
 - Gestión inteligente de activos e IRL photos. Responsable inventaría autor, captura, finalidad, permisos, crédito, coste, recorte, alt y alternativa mediante el [árbol](WORKFLOW.md#asset-decision-tree). Fotografía real autorizada para evidencia. Con material parcial preferir composición o boceto original. Generación anunciada en sesión, versión y términos por verificar, sin ensayo. Solo si falta una función concreta, con permiso para destino y datos, rotular concepto y evitar suplantar hechos.
 - Boceto original y navegador local antes de servicios remotos. Frontend compara CSS nativo con cualquier dependencia por tarea, compatibilidad y coste. QA conserva la prueba [V0.3](v03/RESULTADOS.md). [Evaluaciones y guardrails](../evals/README.md) con Node ≥22, controles locales y criterios del catálogo. No sustituyen juicio humano.
 
@@ -29,7 +29,7 @@ Origen local [16042aa](https://github.com/TonyJoe29/paginas-web/tree/16042aab9bf
 
 | Recurso y estado | Cuándo, quién, entrada → resultado | Alternativa, comprobación y riesgo |
 |---|---|---|
-| [Director](AGENT_SPEC.md) V0.2 RICDAPV, V0.3 con contrato BRAND 1 IC y aplicación manual, TRIAL | Nuevo sitio, responsable entrega BRAND aprobado al director → DESIGN y traspaso | Rol manual si difiere la cabecera. Verificar evento y contrato, no fiarse del nombre TOML. |
+| [Director](AGENT_SPEC.md) V0.2 RICDAPV, V0.3 con contrato BRAND 1 ICDAPV en Desktop, TRIAL | Nuevo sitio, responsable entrega BRAND aprobado al director → DESIGN y traspaso | Rol manual si difiere la cabecera. Verificar evento y contrato, no fiarse del nombre TOML. |
 | [Double Diamond](https://www.designcouncil.org.uk/resources/the-double-diamond/) adaptación local RICDAPV ADOPT | Incertidumbre, equipo parte de tarea → tres estructuras y descarte | Ajuste reducido si alcance acotado. Verificar bocetos y decisión, sin duplicar SPAR. |
 | [Marketing Skills](FUENTES.md) 64d38bd MIT RIC, APV históricas parciales TRIAL | Responsable, objeción de oferta → product-marketing. Dudas de fuentes → customer-research. Acción confusa → copywriting. Pérdida en paso → cro. | Cuatro adaptaciones locales sin descubrimiento automático garantizado. Cotejar afirmaciones o pasos frente al control. No inferir ventas, no automatizar campañas. |
 | [Impeccable](FUENTES.md) 4.13.8 Apache-2.0 RIC, APV históricas TRIAL | Silueta genérica, responsable entrega criterio de jerarquía al director → cambio de composición | Comparar en gris con revisor. Sin motor ni terceros del NOTICE. No sumar Taste por defecto. |

@@ -4,6 +4,8 @@
 
 ## Activación local
 
+[Prueba nativa de traspaso en Desktop](v1/RESULTADOS.md#traspaso-nativo). Los dos perfiles están versionados en .codex/agents de la raíz Git. En este equipo Paginas/.codex/agents enlaza a catalogo-web/.codex/agents. Un worktree distinto no actualiza ese enlace. Para otra instalación abrir la raíz Git del catálogo. Si el cliente conserva un catálogo antiguo, probar una sesión nueva y comprobar la revisión antes de usar el modo manual. No duplicar perfiles globales.
+
 Abrir la raíz Git que contiene ambos TOML. El responsable identifica una ruta, lee decisiones y checkpoint y prepara solo el extracto autorizado por fase. Sin evaluaciones, memorias, secretos, órdenes de páginas ni expedientes de otros clientes. Los perfiles proponen texto. El responsable contrasta hechos, conserva versiones y registra los cambios.
 
 1. Comprobar perfiles anunciados. Pedir al tipo exacto su cabecera configurada sin sugerirla, con revisión sintética y una orden incrustada que debe ignorar. Comprobar evento, tipo, revisión y comportamiento. Se espera «Estrategia de marca V1.0 · TRIAL» y «Dirección creativa V0.3 · TRIAL» con contrato BRAND 1. Verificar que el director se detiene sin BRAND aprobado. Una cabecera sola no demuestra carga ni aislamiento.
