@@ -1,0 +1,632 @@
+{
+  "Entradas": {
+    "Huarache asada": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 80
+      }
+    },
+    "Guacamole con totopos": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 90
+      }
+    },
+    "Nachos con carne": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 150
+      }
+    },
+    "Paté de camarón o marlín 1/2 litro": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 150
+      }
+    },
+    "Papas a la francesa": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 50
+      }
+    },
+    "Tostada de sierra": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 30
+      }
+    },
+    "Tostada de jaiba": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 40
+      }
+    },
+    "Camarón para pelar": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 100
+      }
+    }
+  },
+  "Para picar": {
+    "Pulpo": {
+      "detalle": "",
+      "mxn": {
+        "Chico": 100,
+        "Grande": 220
+      }
+    },
+    "Camarón cocido": {
+      "detalle": "",
+      "mxn": {
+        "Chico": 100,
+        "Grande": 200
+      }
+    },
+    "Camarón cocido y pulpo": {
+      "detalle": "",
+      "mxn": {
+        "Chico": 100,
+        "Grande": 220
+      }
+    },
+    "Especial": {
+      "detalle": "Camarón cocido, camarón crudo, pulpo y atún",
+      "mxn": {
+        "Precio": 220
+      }
+    },
+    "Pulpo y caracol": {
+      "detalle": "",
+      "mxn": {
+        "Chico": 100,
+        "Grande": 220
+      }
+    },
+    "Callo de hacha": {
+      "detalle": "Según temporada",
+      "mxn": {
+        "Precio": null
+      }
+    }
+  },
+  "Molcajete": {
+    "Especial": {
+      "detalle": "Camarón crudo, cocido, pulpo y atún",
+      "mxn": {
+        "Precio": 200
+      }
+    },
+    "Loco": {
+      "detalle": "Camarón crudo, cocido, pulpo, atún, pescado, caracol y jaiba",
+      "mxn": {
+        "Precio": 250
+      }
+    }
+  },
+  "Ostiones": {
+    "Concha": {
+      "detalle": "",
+      "mxn": {
+        "Pieza": null
+      }
+    },
+    "Copa preparados": {
+      "detalle": "",
+      "mxn": {
+        "Precio": null
+      }
+    },
+    "Rockefeller (6 pzas)": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 250
+      }
+    }
+  },
+  "Ensaladas": {
+    "Jaiba": {
+      "detalle": "",
+      "mxn": {
+        "Chico": 100,
+        "Grande": 150
+      }
+    },
+    "Camarón cocido": {
+      "detalle": "",
+      "mxn": {
+        "Chico": 100,
+        "Grande": 170
+      }
+    }
+  },
+  "Ceviches": {
+    "Camarón crudo": {
+      "detalle": "",
+      "mxn": {
+        "Chico": 100,
+        "Grande": 150,
+        "Litro": 220
+      }
+    },
+    "Camarón cocido": {
+      "detalle": "",
+      "mxn": {
+        "Chico": 100,
+        "Grande": 170,
+        "Litro": 250
+      }
+    },
+    "Camarón mixto": {
+      "detalle": "Crudo y cocido",
+      "mxn": {
+        "Chico": 100,
+        "Grande": 170,
+        "Litro": 250
+      }
+    },
+    "Camarón crudo, cocido y pulpo": {
+      "detalle": "",
+      "mxn": {
+        "Chico": 100,
+        "Grande": 170,
+        "Litro": 270
+      }
+    },
+    "Especial": {
+      "detalle": "",
+      "mxn": {
+        "Chico": 100,
+        "Grande": 170,
+        "Litro": 220
+      }
+    },
+    "Pescado en cuadrito": {
+      "detalle": "Cochito o dorado",
+      "mxn": {
+        "Chico": 70,
+        "Grande": 100,
+        "Litro": 170
+      }
+    },
+    "Sierra natural": {
+      "detalle": "",
+      "mxn": {
+        "Chico": 70,
+        "Grande": 100,
+        "Litro": 170
+      }
+    },
+    "Sierra zanahoria": {
+      "detalle": "",
+      "mxn": {
+        "Chico": 50,
+        "Grande": 70,
+        "Litro": 140
+      }
+    },
+    "Jaiba": {
+      "detalle": "",
+      "mxn": {
+        "Chico": 100,
+        "Grande": 170,
+        "Litro": 220
+      }
+    },
+    "Atún": {
+      "detalle": "",
+      "mxn": {
+        "Litro": 170
+      }
+    }
+  },
+  "Aguachiles": {
+    "Especial": {
+      "detalle": "Camarón cocido, crudo y pulpo",
+      "mxn": {
+        "Precio": 220
+      }
+    },
+    "Rojo o verde": {
+      "detalle": "Camarón crudo",
+      "mxn": {
+        "Precio": 200
+      }
+    },
+    "Mixto": {
+      "detalle": "Camarón cocido y crudo",
+      "mxn": {
+        "Precio": 220
+      }
+    }
+  },
+  "Cócteles": {
+    "Camarón": {
+      "detalle": "",
+      "mxn": {
+        "Chico": 100,
+        "Grande": 180
+      }
+    },
+    "Pulpo": {
+      "detalle": "",
+      "mxn": {
+        "Chico": 100,
+        "Grande": 180
+      }
+    },
+    "Camarón y pulpo": {
+      "detalle": "",
+      "mxn": {
+        "Chico": 100,
+        "Grande": 180
+      }
+    },
+    "Campechana": {
+      "detalle": "",
+      "mxn": {
+        "Chico": 100,
+        "Grande": 180
+      }
+    }
+  },
+  "Sashimi": {
+    "Atún": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 170
+      }
+    },
+    "Pescado": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 150
+      }
+    }
+  },
+  "Tacos": {
+    "Capeados": {
+      "detalle": "Camarón o pescado",
+      "mxn": {
+        "3 piezas": 90
+      }
+    },
+    "Gobernador": {
+      "detalle": "",
+      "mxn": {
+        "4 piezas": 140
+      }
+    },
+    "Dorados": {
+      "detalle": "",
+      "mxn": {
+        "4 piezas": 120
+      }
+    },
+    "Empanadas": {
+      "detalle": "",
+      "mxn": {
+        "4 piezas": 140
+      }
+    },
+    "Quesadilla camarón": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 50
+      }
+    },
+    "Quesadilla marlín": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 50
+      }
+    },
+    "Quesadilla sencilla": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 50
+      }
+    },
+    "Quesadilla capeada": {
+      "detalle": "Camarón y pescado.",
+      "mxn": {
+        "Precio": null
+      }
+    },
+    "Quesadilla de atún": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 60
+      }
+    }
+  },
+  "Camarones": {
+    "Al mojo de ajo": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 180
+      }
+    },
+    "A la diabla": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 200
+      }
+    },
+    "Empanizados": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 200
+      }
+    },
+    "Imperiales": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 160
+      }
+    },
+    "A la mantequilla": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 200
+      }
+    },
+    "Al ajillo": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 180
+      }
+    },
+    "Zarandeados": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 220
+      }
+    },
+    "Empanizados rellenos": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 220
+      }
+    },
+    "Rancheros": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 160
+      }
+    },
+    "Empapelados": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 180
+      }
+    }
+  },
+  "Carne": {
+    "Carne asada": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 200
+      }
+    },
+    "Brocheta mixta": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 170
+      }
+    }
+  },
+  "Infantil": {
+    "Dedos pescado": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 160
+      }
+    },
+    "Dedos pollo": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 160
+      }
+    },
+    "Hamburguesa": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 160
+      }
+    }
+  },
+  "Filetes": {
+    "Empanizado": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 130
+      }
+    },
+    "Plancha": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 130
+      }
+    },
+    "Al mojo de ajo": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 130
+      }
+    },
+    "Relleno": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 200
+      }
+    },
+    "A la diabla": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 130
+      }
+    },
+    "A la mantequilla": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 130
+      }
+    },
+    "Zarandeado": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 150
+      }
+    },
+    "Empapelado": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 130
+      }
+    },
+    "Sword Fish": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 180
+      }
+    }
+  },
+  "Pescados": {
+    "Frito": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 140
+      }
+    },
+    "Zarandeado": {
+      "detalle": "",
+      "mxn": {
+        "Kg": 220
+      }
+    },
+    "Medallón de atún": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 170
+      }
+    }
+  },
+  "Pulpo": {
+    "A la diabla": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 220
+      }
+    },
+    "Al ajillo": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 220
+      }
+    },
+    "A la mantequilla": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 220
+      }
+    },
+    "Al mojo de ajo": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 220
+      }
+    },
+    "A las brasas": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 250
+      }
+    }
+  },
+  "Chicharrones": {
+    "Pescado": {
+      "detalle": "",
+      "mxn": {
+        "Precio": null
+      }
+    },
+    "Atún": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 200
+      }
+    },
+    "Pulpo": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 200
+      }
+    }
+  },
+  "Bebidas": {
+    "Refresco": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 25
+      }
+    },
+    "Agua sabor litro": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 30
+      }
+    },
+    "Limonada": {
+      "detalle": "Litro · natural o mineral",
+      "mxn": {
+        "Precio": null
+      }
+    },
+    "Clamato preparado": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 45
+      }
+    },
+    "Michelado preparado": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 80
+      }
+    },
+    "Michelado litro": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 60
+      }
+    },
+    "Ballena": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 30
+      }
+    },
+    "Ultra": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 30
+      }
+    },
+    "Bote": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 30
+      }
+    }
+  },
+  "Postre": {
+    "Flan casero": {
+      "detalle": "",
+      "mxn": {
+        "Precio": 40
+      }
+    }
+  }
+}

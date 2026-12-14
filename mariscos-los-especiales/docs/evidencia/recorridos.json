@@ -1,0 +1,19 @@
+{
+  "baseURL": "http://127.0.0.1:53376/",
+  "runId": "e84f8f92-ff29-4c88-8f2a-52065f07d310",
+  "fecha": "2026-12-14T01:03:49.155Z",
+  "errores": [],
+  "checks": [
+    "datos",
+    "teclado",
+    "sin-acentos",
+    "plural",
+    "vacio",
+    "recuperacion",
+    "categoria",
+    "visita"
+  ],
+  "total": 94,
+  "coincidencias": 30,
+  "pasos": 10
+}

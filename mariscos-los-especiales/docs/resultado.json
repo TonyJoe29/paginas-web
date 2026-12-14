@@ -1,0 +1,24 @@
+{
+  "sitio": "mariscos-los-especiales",
+  "runId": "e84f8f92-ff29-4c88-8f2a-52065f07d310",
+  "inicio": "2026-12-14T01:03:40.760Z",
+  "node": "v22.12.0",
+  "estado": "controles automáticos superados",
+  "fase": "evidencia",
+  "revision": "4a0b93a",
+  "huella": "cfe93e826956f702cd82db2db60c36046f20299c98b70bae936a15d19967d73a",
+  "paquete": {
+    "archivos": 5,
+    "codigo": 5821,
+    "imagen": 0
+  },
+  "mediciones": {
+    "vistas": 5,
+    "recorridos": 8,
+    "enlaces": 350,
+    "lcpMax": 252,
+    "clsMax": 0
+  },
+  "navegador": "149.0.7827.55",
+  "fin": "2026-12-14T01:03:49.289Z"
+}

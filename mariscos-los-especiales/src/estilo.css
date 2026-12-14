@@ -1,0 +1,93 @@
+@font-face{font-family:Anton;src:url(anton.woff2) format('woff2');font-display:swap}
+*{box-sizing:border-box}
+:root{--ink:#102e4d;--red:#bd3019;--paper:#fff8e7;--gold:#ffb641}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.45 Arial,sans-serif}
+.wrap{width:min(88%,1180px);margin:auto}
+a,button,summary{color:inherit;font-weight:700;cursor:pointer;text-underline-offset:4px}
+a:hover,summary:hover{text-decoration:underline 2px}
+:focus-visible{outline:3px solid #1675be;outline-offset:3px}
+header{border-bottom:2px solid}
+header nav,.acciones,.franja nav,.cab,.campo,.plato,.prices,.marca{display:flex;align-items:center;gap:24px}
+header nav{height:76px}
+header a{padding:6px 0}
+details a,summary,footer a{display:inline-block;padding:4px 0}
+summary{display:list-item}
+header a,.franja a,.cta,#indice a{text-decoration:none}
+.marca{margin-right:auto;gap:10px;font:24px Anton;text-transform:uppercase}
+.hero{display:grid;grid-template-columns:55% 45%;align-items:center;padding:clamp(32px,4vw,60px) 0}
+.hero img{width:100%;height:auto}
+.kicker,em,label{text-transform:uppercase;font:bold 14px/1.4 Arial;letter-spacing:.13em}
+.kicker{margin:0 0 16px}
+h1,h2,h3,.franja a{font:400 1em/1.1 Anton,Impact,sans-serif;text-transform:uppercase;margin:0}
+h1{font-size:min(7.19vw,96px);letter-spacing:-.015em}
+h1 span{display:block;color:var(--red);font-size:.72em}
+.intro{font:italic clamp(19px,2vw,28px) Georgia,serif;margin:18px 0 26px}
+.acciones{flex-wrap:wrap;gap:14px 24px}
+.cta{display:inline-block;padding:14px 24px;background:var(--red);color:white;border-radius:6px}
+.franja,footer{background:var(--ink);color:var(--paper)}
+.franja nav{justify-content:space-around;padding:18px 0}
+.franja a{font-size:clamp(19px,2vw,29px);letter-spacing:.04em}
+i{font-style:normal;color:var(--gold);font-size:22px}
+.carta,footer{padding:48px 0}
+.cab{justify-content:space-between}
+h2{font-size:clamp(48px,5.5vw,76px)}
+.campo{border:2px solid var(--ink);background:white;border-radius:6px;gap:0}
+input,button{background:transparent;border:none;color:inherit;font:inherit;padding:12px}
+button{font-weight:bold;color:var(--red)}
+input{width:100%;min-width:0}
+#filtro{width:min(46%,470px)}
+label{display:block;margin-bottom:5px;font-size:12px}
+.aviso,details,.back,#estado{font-size:15px}
+.aviso{margin:18px 0 8px}
+#estado:not(:empty){margin-top:20px;font-weight:bold}
+.layout{display:flex;gap:6%;align-items:start;margin-top:26px;border-top:3px solid}
+#indice{width:24%;padding:14px 0;position:sticky;top:0;max-height:95vh;overflow:auto}
+#indice a,.back{display:block;padding:10px 6px}
+#indice a{border-bottom:1px solid #102e4d40}
+#indice a:hover,#indice a:focus-visible{background:#ffdb93}
+.lista{flex:1;min-width:0}
+section{padding:26px 0}
+h3{color:var(--red);font-size:40px}
+em{vertical-align:middle;margin-right:10px}
+ul{list-style:none;margin:6px 0;padding:0}
+.plato{justify-content:space-between;border-bottom:1px dashed #102e4d66;padding:18px 0}
+strong{font-size:20px}
+small{display:block;font-size:16px}
+.prices{font-size:15px;flex-wrap:wrap;gap:8px 16px;font-variant-numeric:tabular-nums}
+.prices span{white-space:nowrap}
+b{font-size:18px}
+.back{width:fit-content}
+footer .acciones{margin:26px 0}
+footer .cta{background:var(--gold);color:var(--ink)}
+[hidden]{display:none!important}
+@media(max-width:950px){
+.acciones{font-size:15px;gap:14px}
+.plato{flex-direction:column;align-items:start;gap:6px}
+}
+@media(max-width:720px){
+.wrap{width:90%}
+header nav{height:62px;gap:12px;font-size:14px}
+.marca{font-size:18px;gap:5px}
+.marca svg{width:30px}
+.hero{text-align:center;display:flex;flex-direction:column-reverse;padding:15px 0 26px}
+.hero img{width:min(62%,245px);margin-bottom:14px}
+.kicker{font-size:11px;margin-bottom:10px}
+h1{font-size:min(13vw,80px)}
+.intro{margin:13px 0 18px;font-size:17px}
+.acciones{justify-content:center;font-size:14px}
+.cta{padding:13px 16px}
+.franja nav{gap:3px;padding:0;justify-content:space-between}
+.franja a{font-size:clamp(14px,4.3vw,22px);padding:16px 0}
+i{font-size:12px}
+.carta,footer{padding:28px 0}
+.cab,.layout{display:block}
+#filtro{width:100%;margin-top:18px}
+#indice{width:auto;position:static;display:grid;grid-template-columns:1fr 1fr;font-size:16px;max-height:none}
+footer .acciones{align-items:start;flex-direction:column}
+}
+@media(max-width:370px){
+.marca svg{display:none}
+.acciones{font-size:13px;gap:10px}
+.cta{padding:13px 10px}
+}
+.acciones a,.franja a{min-height:28px;display:inline-flex;align-items:center}

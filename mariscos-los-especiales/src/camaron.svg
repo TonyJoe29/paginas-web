@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380">
+<defs>
+<pattern id="rayas" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(37)"><path stroke="#102e4d" stroke-width="2" d="M0 0V6"/></pattern>
+<path id="ola" d="M10 0q20 16 40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0t40 0"/>
+<path id="estrella" d="M0-22Q3-2 16 0Q2 2 0 22Q-3 2-16 0Q-3-3 0-22" fill="#102e4d"/>
+</defs>
+<circle cx="299" cy="183" r="157" fill="#ffb641"/>
+<g stroke="#102e4d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<use href="#ola" y="330"/><use href="#ola" y="346"/><use href="#ola" y="362"/>
+<path d="M161 131Q21 130 35 63C47 7 165 23 229 57S401 107 464 39M158 139C32 145 22 88 87 75S260 134 337 33" stroke-width="3"/>
+<g fill="#f44e2d">
+<path d="M167 134L87 99L133 102L129 90L171 102Q232 52 314 97Q288 133 293 192C232 172 221 225 140 157L94 158Z"/>
+<path d="M312 93Q375 103 397 143Q350 148 328 205L292 190Q278 139 312 93Z"/>
+<path d="M394 137Q428 169 420 211Q377 194 341 226L324 201Q344 146 394 137Z"/>
+<path d="M421 204Q428 256 389 278Q375 249 338 250L339 222Q374 190 421 204Z"/>
+<path d="M395 274Q360 308 317 297L311 264L341 244Q377 243 395 274Z"/>
+<path d="M323 298Q285 302 253 270L270 249L316 260Z"/>
+<path d="M270 249Q250 203 195 214Q202 245 240 253Q186 240 162 283Q218 310 270 267Z"/>
+</g>
+<g fill="url(#rayas)" stroke="none">
+<path d="M143 154Q228 181 297 122L292 190Q216 178 210 196Z"/>
+<path d="M291 158L363 115L327 201L292 190ZM344 164L407 158L339 221L321 200ZM340 224L415 208L382 262L339 247ZM344 245L374 285L318 263L318 294L260 266Z"/>
+</g>
+<path d="M118 146L176 149Q209 147 225 129M191 166Q217 168 246 149M213 111L257 99M230 116L268 106M220 223L253 245M189 280L238 262M204 287L247 266" stroke-width="3"/>
+<path d="M169 178L125 195L77 174M207 192L142 221L105 208M267 182L246 202L168 193M288 191L275 214L257 217M308 198L295 221L268 230M323 209L314 231L286 240M339 229L307 249" stroke-width="4"/>
+<circle cx="180" cy="125" r="15" fill="#fff7df"/><circle cx="177" cy="126" r="6" fill="#102e4d"/>
+<path d="M302 121L313 107M354 164L383 148M374 213L401 211M353 256L371 267" stroke="#fff7df" stroke-width="4"/>
+<g transform="translate(103 286) rotate(-22)">
+<path fill="#fff7df" d="M-55 0A55 55 0 0 1 55 0Z"/><path d="M-44 0A44 44 0 0 1 44 0M0 0V-42M0 0L-33-28M0 0L33-28" stroke-width="4"/></g>
+</g>
+<use href="#estrella" x="461" y="115"/><use href="#estrella" x="69" y="207"/><use href="#estrella" x="462" y="285"/>
+</svg>

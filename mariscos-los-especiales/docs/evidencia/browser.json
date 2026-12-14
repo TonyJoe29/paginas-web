@@ -1,0 +1,2866 @@
+{
+  "baseURL": "http://127.0.0.1:53376/",
+  "runId": "e84f8f92-ff29-4c88-8f2a-52065f07d310",
+  "fecha": "2026-12-14T01:03:47.431Z",
+  "errores": [],
+  "navegador": "149.0.7827.55",
+  "paginas": [
+    {
+      "ruta": "/",
+      "width": 1440,
+      "height": 900,
+      "js": true,
+      "ancho": 1440,
+      "cls": 0,
+      "lcpMs": 252
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "height": 1024,
+      "js": true,
+      "ancho": 768,
+      "cls": 0,
+      "lcpMs": 164
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "height": 844,
+      "js": true,
+      "ancho": 390,
+      "cls": 0,
+      "lcpMs": 200
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "height": 720,
+      "js": true,
+      "ancho": 320,
+      "cls": 0,
+      "lcpMs": 184
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "height": 844,
+      "js": false,
+      "ancho": 390,
+      "cls": 0
+    }
+  ],
+  "enlaces": [
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#inicio",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#aguachiles",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#ceviches",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#cocteles",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#tacos",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#aguachiles",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#ceviches",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#cocteles",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#para-picar",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#molcajete",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#ostiones",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#tacos",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#entradas",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#ensaladas",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#sashimi",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#camarones",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#filetes",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#pescados",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#pulpo",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#chicharrones",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#carne",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#infantil",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#bebidas",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#postre",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "https://www.google.com/maps/search/?api=1&query=Mariscos+Los+Especiales+Mazatlan&query_place_id=ChIJrWROoOxTn4YR7niNi7VFxh0",
+      "ok": true,
+      "maps": true,
+      "phone": false
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "tel:+526691765901",
+      "ok": true,
+      "maps": false,
+      "phone": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#inicio",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#inicio",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#aguachiles",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#ceviches",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#cocteles",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#tacos",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#aguachiles",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#ceviches",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#cocteles",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#para-picar",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#molcajete",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#ostiones",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#tacos",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#entradas",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#ensaladas",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#sashimi",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#camarones",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#filetes",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#pescados",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#pulpo",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#chicharrones",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#carne",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#infantil",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#bebidas",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#postre",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "https://www.google.com/maps/search/?api=1&query=Mariscos+Los+Especiales+Mazatlan&query_place_id=ChIJrWROoOxTn4YR7niNi7VFxh0",
+      "ok": true,
+      "maps": true,
+      "phone": false
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "tel:+526691765901",
+      "ok": true,
+      "maps": false,
+      "phone": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#inicio",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#inicio",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#aguachiles",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#ceviches",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#cocteles",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#tacos",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#aguachiles",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#ceviches",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#cocteles",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#para-picar",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#molcajete",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#ostiones",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#tacos",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#entradas",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#ensaladas",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#sashimi",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#camarones",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#filetes",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#pescados",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#pulpo",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#chicharrones",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#carne",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#infantil",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#bebidas",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#postre",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "https://www.google.com/maps/search/?api=1&query=Mariscos+Los+Especiales+Mazatlan&query_place_id=ChIJrWROoOxTn4YR7niNi7VFxh0",
+      "ok": true,
+      "maps": true,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "tel:+526691765901",
+      "ok": true,
+      "maps": false,
+      "phone": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#inicio",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#inicio",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#aguachiles",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#ceviches",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#cocteles",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#tacos",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#aguachiles",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#ceviches",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#cocteles",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#para-picar",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#molcajete",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#ostiones",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#tacos",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#entradas",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#ensaladas",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#sashimi",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#camarones",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#filetes",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#pescados",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#pulpo",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#chicharrones",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#carne",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#infantil",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#bebidas",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#postre",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "https://www.google.com/maps/search/?api=1&query=Mariscos+Los+Especiales+Mazatlan&query_place_id=ChIJrWROoOxTn4YR7niNi7VFxh0",
+      "ok": true,
+      "maps": true,
+      "phone": false
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "tel:+526691765901",
+      "ok": true,
+      "maps": false,
+      "phone": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#inicio",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#inicio",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#aguachiles",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#ceviches",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#cocteles",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#tacos",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#aguachiles",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#ceviches",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#cocteles",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#para-picar",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#molcajete",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#ostiones",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#tacos",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#entradas",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#ensaladas",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#sashimi",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#camarones",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#filetes",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#pescados",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#pulpo",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#chicharrones",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#carne",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#infantil",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#bebidas",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#postre",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#carta",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#visita",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "https://www.google.com/maps/search/?api=1&query=Mariscos+Los+Especiales+Mazatlan&query_place_id=ChIJrWROoOxTn4YR7niNi7VFxh0",
+      "ok": true,
+      "maps": true,
+      "phone": false
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "tel:+526691765901",
+      "ok": true,
+      "maps": false,
+      "phone": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#inicio",
+      "ok": true,
+      "maps": false,
+      "phone": false
+    }
+  ],
+  "interacciones": [
+    {
+      "prueba": "Movimiento reducido",
+      "resultado": {
+        "reduce": true,
+        "fotogramas": 17,
+        "activas": [],
+        "done": true
+      }
+    }
+  ]
+}
