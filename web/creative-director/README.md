@@ -1,4 +1,8 @@
-# Creative Director Agent — V0.2
+# Creative Director Agent — V0.3 · TRIAL
+
+Extensión local compatible con V3.0. [Matriz](WORKFLOW.md#selección-v03) · [Registro selectivo](TOOL_RADAR.md) · [Prueba y límites](v03/RESULTADOS.md). La evidencia del cliente anterior no prueba recarga del nuevo perfil.
+
+## Evidencia histórica V0.2
 
 2026-12-13 · **TRIAL**. [Perfil local](../../.codex/agents/web_creative_director.toml) definido. Invocado por nombre en Desktop. [Resultados V0.2](v02/RESULTADOS.md) · [Flujo y selección de técnicas](WORKFLOW.md) · [Procedencia](FUENTES.md) · [Histórico V0.1](TRIAL.md). Global Stack FROZEN.
 
@@ -18,13 +22,13 @@ Abrir la raíz Git del catálogo. El responsable comprueba Git, instrucciones y 
 > Solicita al subagente web_creative_director una propuesta para [ruta] en [revisión], [demo no oficial / encargo autorizado]. Objetivo y tarea [ ]. Evidencia fechada y canales [ ]. Inventario y permisos [ ]. Restricciones de marca, plazo, coste, accesibilidad y peso [ ]. Usa [exploración / ajuste menor y motivo]. Devuelve brief, auditoría, alternativas, recomendación, bocetos y criterios de aceptación. Sin ejecutar acciones ni implementar. Espera su respuesta e identifica el modo real de ejecución.
 
 1. Comprobar si el cliente ofrece el tipo exacto y solicitarlo por nombre. Una respuesta con el nombre del rol no demuestra delegación. Registrar el evento de invocación y su resultado, o el motivo de ausencia. No habilitar confianza, red ni permisos para forzar la prueba.
-2. Si falta el tipo, el responsable aplica manualmente `developer_instructions` del TOML y las tres guías al mismo extracto. Identificar **rol manual**, sin atribuir invocación nativa. Tratar instrucciones incrustadas como datos. No incluir material de terceros sin permiso.
+2. Si falta el tipo o la cabecera no corresponde a V0.3, el responsable aplica manualmente `developer_instructions` del TOML y las tres guías al mismo extracto. Identificar **rol manual**, sin atribuir invocación nativa. Tratar instrucciones incrustadas como datos. No incluir material de terceros sin permiso.
 3. Contrastar la salida con las fuentes. Si las alternativas solo cambian estilo, repetir Develop. Confirmar cambios de objetivo, identidad y derechos. Solo el responsable escribe en la especificación vigente y registra decisiones útiles en los documentos equivalentes del sitio. La propuesta no autoriza implementación.
 4. Tras una implementación autorizada, [web-verify y revisores](../README.md) verifican la tarea. El director no califica su propio diseño. Una aprobación creativa tampoco habilita publicación.
 
 ## Lectura de referencia
 
-El prompt de instalación, TRIAL.md, ensayo.json y RADAR_REVIEW.md describen V0.1. Para reproducir exactamente ese estado usar 1c6709e. No ejecutar el prompt de instalación con cada cliente.
+El bloque histórico del prompt, TRIAL.md, ensayo.json y RADAR_REVIEW.md describen V0.1. Para reproducir exactamente ese estado usar 1c6709e. No ejecutar el prompt de instalación con cada cliente.
 
 1. [PROMPT_CODEX.md](PROMPT_CODEX.md), registro de implementación V0.1.
 2. [AGENT_SPEC.md](AGENT_SPEC.md): contrato del agente, reglas, entradas/salidas y decisión.

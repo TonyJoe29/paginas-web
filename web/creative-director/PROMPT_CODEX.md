@@ -1,4 +1,8 @@
-# Prompt de implementación — Creative Director V0.1 (2026-12-13)
+# Encargo local V0.3
+
+Para V3.0 identifica carpeta, versión, permisos, tarea, evidencia y presupuesto. Conserva el método y el stack global congelado. En exploración usa web_creative_director con paquete mínimo y [matriz](WORKFLOW.md#selección-v03). Verifica la versión o declara uso manual. Solicita tres bocetos estructurales y decisión antes de implementar. Separa dirección, implementación y revisión. Registra capacidad, efecto y coste. Usa web-verify, el mapa de tarea y el ciclo acotado. Conserva evidencia contraria y solicita aprobación antes de persistir gustos. Sin extras continúa con herramientas nativas. Sin publicación ni transmisión implícita.
+
+## Archivo histórico, no volver a ejecutar · Creative Director V0.1 (2026-12-13)
 
 Actúa como senior AI engineer, creative systems architect y responsable del repositorio paginas-web. Implementa el prototipo project-local de Creative Director descrito en web/creative-director/README.md y todos sus documentos enlazados. No desarrolles una página aún ni cambies ningún sitio existente. Comunícate en español.
 
