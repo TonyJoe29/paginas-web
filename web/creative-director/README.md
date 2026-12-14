@@ -1,6 +1,6 @@
 # Creative & Branding Stack V1.0
 
-[Prompt maestro](PROMPT_CODEX.md) · [Flujo y activación](WORKFLOW.md) · [Contratos](AGENT_SPEC.md) · [Plantillas](TEMPLATES.md) · [Registro fijo](TOOL_RADAR.md) · [Comprobación y reversión](v1/RESULTADOS.md)
+[Master Prompt V4.5](PROMPT_CODEX_V4.5.md) · [Prompt anterior](PROMPT_CODEX.md) · [Flujo y activación](WORKFLOW.md) · [Contratos](AGENT_SPEC.md) · [Plantillas](TEMPLATES.md) · [Registro fijo](TOOL_RADAR.md) · [Comprobación y reversión](v1/RESULTADOS.md)
 
 ## Método base de dirección digital
 
