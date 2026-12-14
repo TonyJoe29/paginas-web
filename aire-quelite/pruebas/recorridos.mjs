@@ -5,7 +5,9 @@ const {runId,baseURL,interacciones}=JSON.parse(readFileSync(dir+'browser.json'))
 assert.equal(runId,process.env.WEB_RUN_ID)
 const checks=[]
 for(const sitio of ['sal','lima']){
-  for(const caso of ['goteo','instalar','mantener']){
+  const casos=['goteo','instalar','mantener','frio']
+  if(sitio==='sal')casos.push('otro')
+  for(const caso of casos){
     const rows=interacciones.filter(i=>i.sitio===sitio&&i.caso===caso)
     assert.deepEqual(rows.map(i=>i.width).sort((a,b)=>a-b),[320,390,768,1440])
     checks.push(sitio+'-'+caso)

@@ -58,7 +58,8 @@ try{
       await foto(js?'inicio':'sinjs')
       if(js){
         const marca=page.locator('#marca')
-        for(const [caso,servicio] of Object.entries(casos)){
+        const adicionales=sitio==='sal'?{otro:'orientación'}:{}
+        for(const [caso,servicio] of Object.entries({...casos,frio:'reparación',...adicionales})){
           const boton=page.locator('[data-caso="'+caso+'"]').first()
           if(caso==='goteo'){
             for(let i=0;i<25&&!await boton.evaluate(el=>el===document.activeElement);i++)await page.keyboard.press('Tab')
@@ -71,18 +72,25 @@ try{
             assert(await page.locator('#error').isVisible())
             if(width===320)await foto('error')
           }
-          await marca.selectOption('x')
+          const valor=['frio','otro'].includes(caso)?(sitio==='sal'?'otra':'desconocida'):'x'
+          await marca.selectOption(valor)
           const marcaTexto=await marca.locator('option:checked').innerText()
           await page.locator('#preparar').click()
           const resumen=page.locator('#resumen')
           await resumen.waitFor({state:'visible'})
           const texto=await resumen.innerText()
           assert(texto.toLowerCase().includes(servicio),texto)
-          assert(texto.toLowerCase().includes(marcaTexto.toLowerCase()),texto)
+          if(valor==='x')assert(texto.toLowerCase().includes(marcaTexto.toLowerCase()),texto)
+          else assert.match(texto,/marca desconocida|no sé la marca/i)
+          if(caso==='goteo')assert.match(texto,/gotea por dentro/i)
+          if(caso==='frio')assert.match(texto,/no enfría/i)
+          assert.match(texto,/nada enviado/i)
+          assert.match(texto,/cobertura/i)
+          assert(await resumen.evaluate(el=>el===document.activeElement))
           assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
           if(caso==='goteo'&&width!==768)await foto('resumen')
           await page.locator('#editar').click()
-          assert.equal(await marca.inputValue(),'x')
+          assert.equal(await marca.inputValue(),valor)
           report.interacciones.push({sitio,width,caso,texto})
         }
         if(width<400){

@@ -21,11 +21,11 @@
 <h1>¿Tu minisplit gotea o <em>ya no enfría?</em></h1>
 <noscript>Para probar la consulta activa JavaScript.</noscript>
 <h2>01 Elige tu situación</h2>
-<button data-caso="goteo" aria-pressed="true">Gotea por dentro<span>Reparación</span></button>
-<button data-caso="frio">No enfría<span>Reparación</span></button>
-<button data-caso="instalar">Quiero poner uno<span>Instalación</span></button>
-<button data-caso="mantener">Toca limpieza<span>Mantenimiento</span></button>
-<button data-caso="otro">No estoy seguro<span>Orientación</span></button>
+<button disabled data-caso="goteo" aria-pressed="true">Gotea por dentro<span>Reparación</span></button>
+<button disabled data-caso="frio">No enfría<span>Reparación</span></button>
+<button disabled data-caso="instalar">Quiero poner uno<span>Instalación</span></button>
+<button disabled data-caso="mantener">Toca limpieza<span>Mantenimiento</span></button>
+<button disabled data-caso="otro">No estoy seguro<span>Orientación</span></button>
 </section>
 <section class="panel">
 <svg aria-hidden="true" viewBox="0 0 500 237" fill="none" stroke="#133756" stroke-width="2" stroke-linejoin="round">
@@ -63,7 +63,7 @@
 <option value="otra">No sé la marca</option>
 </select>
 <p role="alert" id="error"></p>
-<button id="preparar">Preparar consulta de prueba →</button>
+<button id="preparar">Preparar consulta de prueba</button>
 </div>
 <div id="resumen" hidden tabindex="-1">
 <small>Consulta de prueba · Nada enviado</small>

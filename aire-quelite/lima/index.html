@@ -20,7 +20,8 @@
       <h1>¿Qué necesita tu equipo?</h1>
       <p>Elige un caso para preparar una solicitud de ejemplo. Nada se envía.</p>
       <div id="casos">
-        <button disabled data-caso="goteo"><span>Gotea o no enfría<strong>Reparación</strong></span></button>
+        <button disabled data-caso="goteo"><span>Gotea por dentro<strong>Reparación</strong></span></button>
+        <button disabled data-caso="frio"><span>No enfría<strong>Reparación</strong></span></button>
         <button disabled data-caso="instalar"><span>Quiero colocar un equipo<strong>Instalación</strong></span></button>
         <button disabled data-caso="mantener"><span>Busco una revisión preventiva<strong>Mantenimiento</strong></span></button>
       </div>
@@ -53,7 +54,7 @@
         <h2 id="servicio"></h2>
         <p id="consejo"></p>
         <label for="marca">Marca del equipo</label>
-        <select id="marca" aria-describedby="servicio error">
+        <select id="marca" required aria-describedby="servicio consejo error">
           <option value="">Elige una opción</option>
           <option value="x">Marca X (ficticia)</option>
           <option value="otra">Marca Y (ficticia)</option>

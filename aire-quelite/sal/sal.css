@@ -16,7 +16,7 @@ button{justify-content:center;background:#104dcc;color:white;font-weight:650}
 button span{font-size:.88rem;font-weight:500}
 [aria-pressed=true]{border-color:#104dcc;box-shadow:inset 4px 0 #104dcc;color:#104dcc;background:#edf5ff}
 [aria-pressed=true] span:before{content:"✓ ";font-weight:bold}
-button:hover{border-color:#123252;background:#123252;color:white}
+button:enabled:hover{border-color:#123252;background:#123252;color:white}
 :focus-visible{outline:3px solid #b04710;outline-offset:3px}
 .panel{background:#ecf5ff;border-radius:14px;padding:clamp(1rem,3vw,2rem)}
 svg{display:block;width:100%;margin-bottom:1.2rem}

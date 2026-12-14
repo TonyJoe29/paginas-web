@@ -18,6 +18,9 @@
     "cls": 0.1
   },
   "recorridos": [
+    "sal-otro",
+    "sal-frio",
+    "lima-frio",
     "sal-goteo",
     "sal-instalar",
     "sal-mantener",

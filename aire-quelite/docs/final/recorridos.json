@@ -1,0 +1,15 @@
+{
+  "runId": "f33de66f-be9a-49a9-8469-6f2d452fe88e",
+  "baseURL": "http://127.0.0.1:58263/",
+  "checks": [
+    "sal-goteo",
+    "sal-instalar",
+    "sal-mantener",
+    "sal-frio",
+    "sal-otro",
+    "lima-goteo",
+    "lima-instalar",
+    "lima-mantener",
+    "lima-frio"
+  ]
+}

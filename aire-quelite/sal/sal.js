@@ -22,6 +22,7 @@ function editar() {
 }
 
 for (const boton of opciones) {
+  boton.disabled = false;
   boton.setAttribute('aria-pressed', boton === caso);
   boton.onclick = () => {
     caso.setAttribute('aria-pressed', 'false');

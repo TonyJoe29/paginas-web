@@ -1,0 +1,477 @@
+{
+  "baseURL": "http://127.0.0.1:58263/",
+  "runId": "f33de66f-be9a-49a9-8469-6f2d452fe88e",
+  "fecha": "2026-12-14T00:08:14.168Z",
+  "navegador": "149.0.7827.55",
+  "paginas": [
+    {
+      "ruta": "/sal.html",
+      "width": 390,
+      "js": true,
+      "ancho": 390,
+      "lcpMs": 132,
+      "cls": 0,
+      "enlaces": [
+        {
+          "href": "#pasos",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "ruta": "/sal.html",
+      "width": 320,
+      "js": true,
+      "ancho": 320,
+      "lcpMs": 100,
+      "cls": 0,
+      "enlaces": [
+        {
+          "href": "#pasos",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "ruta": "/sal.html",
+      "width": 768,
+      "js": true,
+      "ancho": 768,
+      "lcpMs": 104,
+      "cls": 0,
+      "enlaces": [
+        {
+          "href": "#pasos",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "ruta": "/sal.html",
+      "width": 1440,
+      "js": true,
+      "ancho": 1440,
+      "lcpMs": 104,
+      "cls": 0,
+      "enlaces": [
+        {
+          "href": "#pasos",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "ruta": "/sal.html",
+      "width": 390,
+      "js": false,
+      "ancho": 390,
+      "cls": 0,
+      "enlaces": [
+        {
+          "href": "#pasos",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "ruta": "/lima.html",
+      "width": 390,
+      "js": true,
+      "ancho": 390,
+      "lcpMs": 72,
+      "cls": 0,
+      "enlaces": [
+        {
+          "href": "#guia",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "ruta": "/lima.html",
+      "width": 320,
+      "js": true,
+      "ancho": 320,
+      "lcpMs": 68,
+      "cls": 0,
+      "enlaces": [
+        {
+          "href": "#guia",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "ruta": "/lima.html",
+      "width": 768,
+      "js": true,
+      "ancho": 768,
+      "lcpMs": 72,
+      "cls": 0,
+      "enlaces": [
+        {
+          "href": "#guia",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "ruta": "/lima.html",
+      "width": 1440,
+      "js": true,
+      "ancho": 1440,
+      "lcpMs": 80,
+      "cls": 0,
+      "enlaces": [
+        {
+          "href": "#guia",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "ruta": "/lima.html",
+      "width": 390,
+      "js": false,
+      "ancho": 390,
+      "cls": 0,
+      "enlaces": [
+        {
+          "href": "#guia",
+          "ok": true
+        }
+      ]
+    }
+  ],
+  "enlaces": [
+    {
+      "ruta": "/sal.html",
+      "width": 390,
+      "js": true,
+      "href": "#pasos",
+      "ok": true
+    },
+    {
+      "ruta": "/sal.html",
+      "width": 320,
+      "js": true,
+      "href": "#pasos",
+      "ok": true
+    },
+    {
+      "ruta": "/sal.html",
+      "width": 768,
+      "js": true,
+      "href": "#pasos",
+      "ok": true
+    },
+    {
+      "ruta": "/sal.html",
+      "width": 1440,
+      "js": true,
+      "href": "#pasos",
+      "ok": true
+    },
+    {
+      "ruta": "/sal.html",
+      "width": 390,
+      "js": false,
+      "href": "#pasos",
+      "ok": true
+    },
+    {
+      "ruta": "/lima.html",
+      "width": 390,
+      "js": true,
+      "href": "#guia",
+      "ok": true
+    },
+    {
+      "ruta": "/lima.html",
+      "width": 320,
+      "js": true,
+      "href": "#guia",
+      "ok": true
+    },
+    {
+      "ruta": "/lima.html",
+      "width": 768,
+      "js": true,
+      "href": "#guia",
+      "ok": true
+    },
+    {
+      "ruta": "/lima.html",
+      "width": 1440,
+      "js": true,
+      "href": "#guia",
+      "ok": true
+    },
+    {
+      "ruta": "/lima.html",
+      "width": 390,
+      "js": false,
+      "href": "#guia",
+      "ok": true
+    }
+  ],
+  "errores": [],
+  "interacciones": [
+    {
+      "sitio": "sal",
+      "width": 390,
+      "caso": "goteo",
+      "texto": "CONSULTA DE PRUEBA · NADA ENVIADO\nReparación\n\nGotea por dentro · Marca X\n\nEn una consulta real, comparte estos datos con el técnico y confirma cobertura, disponibilidad y costo antes de acordar una visita. Aquí no se agenda nada.\n\nEditar consulta"
+    },
+    {
+      "sitio": "sal",
+      "width": 390,
+      "caso": "instalar",
+      "texto": "CONSULTA DE PRUEBA · NADA ENVIADO\nInstalación\n\nQuiero poner uno · Marca X\n\nEn una consulta real, comparte estos datos con el técnico y confirma cobertura, disponibilidad y costo antes de acordar una visita. Aquí no se agenda nada.\n\nEditar consulta"
+    },
+    {
+      "sitio": "sal",
+      "width": 390,
+      "caso": "mantener",
+      "texto": "CONSULTA DE PRUEBA · NADA ENVIADO\nMantenimiento\n\nToca limpieza · Marca X\n\nEn una consulta real, comparte estos datos con el técnico y confirma cobertura, disponibilidad y costo antes de acordar una visita. Aquí no se agenda nada.\n\nEditar consulta"
+    },
+    {
+      "sitio": "sal",
+      "width": 390,
+      "caso": "frio",
+      "texto": "CONSULTA DE PRUEBA · NADA ENVIADO\nReparación\n\nNo enfría · No sé la marca\n\nEn una consulta real, comparte estos datos con el técnico y confirma cobertura, disponibilidad y costo antes de acordar una visita. Aquí no se agenda nada.\n\nEditar consulta"
+    },
+    {
+      "sitio": "sal",
+      "width": 390,
+      "caso": "otro",
+      "texto": "CONSULTA DE PRUEBA · NADA ENVIADO\nOrientación\n\nNo estoy seguro · No sé la marca\n\nEn una consulta real, comparte estos datos con el técnico y confirma cobertura, disponibilidad y costo antes de acordar una visita. Aquí no se agenda nada.\n\nEditar consulta"
+    },
+    {
+      "sitio": "sal",
+      "width": 390,
+      "prueba": "Movimiento reducido",
+      "resultado": {
+        "reduce": true,
+        "fotogramas": 88,
+        "activas": []
+      }
+    },
+    {
+      "sitio": "sal",
+      "width": 320,
+      "caso": "goteo",
+      "texto": "CONSULTA DE PRUEBA · NADA ENVIADO\nReparación\n\nGotea por dentro · Marca X\n\nEn una consulta real, comparte estos datos con el técnico y confirma cobertura, disponibilidad y costo antes de acordar una visita. Aquí no se agenda nada.\n\nEditar consulta"
+    },
+    {
+      "sitio": "sal",
+      "width": 320,
+      "caso": "instalar",
+      "texto": "CONSULTA DE PRUEBA · NADA ENVIADO\nInstalación\n\nQuiero poner uno · Marca X\n\nEn una consulta real, comparte estos datos con el técnico y confirma cobertura, disponibilidad y costo antes de acordar una visita. Aquí no se agenda nada.\n\nEditar consulta"
+    },
+    {
+      "sitio": "sal",
+      "width": 320,
+      "caso": "mantener",
+      "texto": "CONSULTA DE PRUEBA · NADA ENVIADO\nMantenimiento\n\nToca limpieza · Marca X\n\nEn una consulta real, comparte estos datos con el técnico y confirma cobertura, disponibilidad y costo antes de acordar una visita. Aquí no se agenda nada.\n\nEditar consulta"
+    },
+    {
+      "sitio": "sal",
+      "width": 320,
+      "caso": "frio",
+      "texto": "CONSULTA DE PRUEBA · NADA ENVIADO\nReparación\n\nNo enfría · No sé la marca\n\nEn una consulta real, comparte estos datos con el técnico y confirma cobertura, disponibilidad y costo antes de acordar una visita. Aquí no se agenda nada.\n\nEditar consulta"
+    },
+    {
+      "sitio": "sal",
+      "width": 320,
+      "caso": "otro",
+      "texto": "CONSULTA DE PRUEBA · NADA ENVIADO\nOrientación\n\nNo estoy seguro · No sé la marca\n\nEn una consulta real, comparte estos datos con el técnico y confirma cobertura, disponibilidad y costo antes de acordar una visita. Aquí no se agenda nada.\n\nEditar consulta"
+    },
+    {
+      "sitio": "sal",
+      "width": 320,
+      "prueba": "Movimiento reducido",
+      "resultado": {
+        "reduce": true,
+        "fotogramas": 88,
+        "activas": []
+      }
+    },
+    {
+      "sitio": "sal",
+      "width": 768,
+      "caso": "goteo",
+      "texto": "CONSULTA DE PRUEBA · NADA ENVIADO\nReparación\n\nGotea por dentro · Marca X\n\nEn una consulta real, comparte estos datos con el técnico y confirma cobertura, disponibilidad y costo antes de acordar una visita. Aquí no se agenda nada.\n\nEditar consulta"
+    },
+    {
+      "sitio": "sal",
+      "width": 768,
+      "caso": "instalar",
+      "texto": "CONSULTA DE PRUEBA · NADA ENVIADO\nInstalación\n\nQuiero poner uno · Marca X\n\nEn una consulta real, comparte estos datos con el técnico y confirma cobertura, disponibilidad y costo antes de acordar una visita. Aquí no se agenda nada.\n\nEditar consulta"
+    },
+    {
+      "sitio": "sal",
+      "width": 768,
+      "caso": "mantener",
+      "texto": "CONSULTA DE PRUEBA · NADA ENVIADO\nMantenimiento\n\nToca limpieza · Marca X\n\nEn una consulta real, comparte estos datos con el técnico y confirma cobertura, disponibilidad y costo antes de acordar una visita. Aquí no se agenda nada.\n\nEditar consulta"
+    },
+    {
+      "sitio": "sal",
+      "width": 768,
+      "caso": "frio",
+      "texto": "CONSULTA DE PRUEBA · NADA ENVIADO\nReparación\n\nNo enfría · No sé la marca\n\nEn una consulta real, comparte estos datos con el técnico y confirma cobertura, disponibilidad y costo antes de acordar una visita. Aquí no se agenda nada.\n\nEditar consulta"
+    },
+    {
+      "sitio": "sal",
+      "width": 768,
+      "caso": "otro",
+      "texto": "CONSULTA DE PRUEBA · NADA ENVIADO\nOrientación\n\nNo estoy seguro · No sé la marca\n\nEn una consulta real, comparte estos datos con el técnico y confirma cobertura, disponibilidad y costo antes de acordar una visita. Aquí no se agenda nada.\n\nEditar consulta"
+    },
+    {
+      "sitio": "sal",
+      "width": 1440,
+      "caso": "goteo",
+      "texto": "CONSULTA DE PRUEBA · NADA ENVIADO\nReparación\n\nGotea por dentro · Marca X\n\nEn una consulta real, comparte estos datos con el técnico y confirma cobertura, disponibilidad y costo antes de acordar una visita. Aquí no se agenda nada.\n\nEditar consulta"
+    },
+    {
+      "sitio": "sal",
+      "width": 1440,
+      "caso": "instalar",
+      "texto": "CONSULTA DE PRUEBA · NADA ENVIADO\nInstalación\n\nQuiero poner uno · Marca X\n\nEn una consulta real, comparte estos datos con el técnico y confirma cobertura, disponibilidad y costo antes de acordar una visita. Aquí no se agenda nada.\n\nEditar consulta"
+    },
+    {
+      "sitio": "sal",
+      "width": 1440,
+      "caso": "mantener",
+      "texto": "CONSULTA DE PRUEBA · NADA ENVIADO\nMantenimiento\n\nToca limpieza · Marca X\n\nEn una consulta real, comparte estos datos con el técnico y confirma cobertura, disponibilidad y costo antes de acordar una visita. Aquí no se agenda nada.\n\nEditar consulta"
+    },
+    {
+      "sitio": "sal",
+      "width": 1440,
+      "caso": "frio",
+      "texto": "CONSULTA DE PRUEBA · NADA ENVIADO\nReparación\n\nNo enfría · No sé la marca\n\nEn una consulta real, comparte estos datos con el técnico y confirma cobertura, disponibilidad y costo antes de acordar una visita. Aquí no se agenda nada.\n\nEditar consulta"
+    },
+    {
+      "sitio": "sal",
+      "width": 1440,
+      "caso": "otro",
+      "texto": "CONSULTA DE PRUEBA · NADA ENVIADO\nOrientación\n\nNo estoy seguro · No sé la marca\n\nEn una consulta real, comparte estos datos con el técnico y confirma cobertura, disponibilidad y costo antes de acordar una visita. Aquí no se agenda nada.\n\nEditar consulta"
+    },
+    {
+      "sitio": "lima",
+      "width": 390,
+      "caso": "goteo",
+      "texto": "SOLICITUD PREPARADA · NADA ENVIADO\nReparación\n\nHola, quisiera cotizar el servicio de reparación para un minisplit de Marca X (ficticia). Gotea por dentro. ¿Qué incluye y cuánto costaría?\n\nSiguiente paso\n\nEn una consulta real, comparte la solicitud por un canal verificado del técnico. Confirma cobertura, disponibilidad y costo de visita antes de agendar.\n\nEditar solicitud"
+    },
+    {
+      "sitio": "lima",
+      "width": 390,
+      "caso": "instalar",
+      "texto": "SOLICITUD PREPARADA · NADA ENVIADO\nInstalación\n\nHola, quisiera cotizar el servicio de instalación para un minisplit de Marca X (ficticia). ¿Qué incluye y cuánto costaría?\n\nSiguiente paso\n\nEn una consulta real, comparte la solicitud por un canal verificado del técnico. Confirma cobertura, disponibilidad y costo de visita antes de agendar.\n\nEditar solicitud"
+    },
+    {
+      "sitio": "lima",
+      "width": 390,
+      "caso": "mantener",
+      "texto": "SOLICITUD PREPARADA · NADA ENVIADO\nMantenimiento\n\nHola, quisiera cotizar el servicio de mantenimiento para un minisplit de Marca X (ficticia). ¿Qué incluye y cuánto costaría?\n\nSiguiente paso\n\nEn una consulta real, comparte la solicitud por un canal verificado del técnico. Confirma cobertura, disponibilidad y costo de visita antes de agendar.\n\nEditar solicitud"
+    },
+    {
+      "sitio": "lima",
+      "width": 390,
+      "caso": "frio",
+      "texto": "SOLICITUD PREPARADA · NADA ENVIADO\nReparación\n\nHola, quisiera cotizar el servicio de reparación para un minisplit de marca desconocida. No enfría. ¿Qué incluye y cuánto costaría?\n\nSiguiente paso\n\nEn una consulta real, comparte la solicitud por un canal verificado del técnico. Confirma cobertura, disponibilidad y costo de visita antes de agendar.\n\nEditar solicitud"
+    },
+    {
+      "sitio": "lima",
+      "width": 390,
+      "prueba": "Movimiento reducido",
+      "resultado": {
+        "reduce": true,
+        "fotogramas": 74,
+        "activas": []
+      }
+    },
+    {
+      "sitio": "lima",
+      "width": 320,
+      "caso": "goteo",
+      "texto": "SOLICITUD PREPARADA · NADA ENVIADO\nReparación\n\nHola, quisiera cotizar el servicio de reparación para un minisplit de Marca X (ficticia). Gotea por dentro. ¿Qué incluye y cuánto costaría?\n\nSiguiente paso\n\nEn una consulta real, comparte la solicitud por un canal verificado del técnico. Confirma cobertura, disponibilidad y costo de visita antes de agendar.\n\nEditar solicitud"
+    },
+    {
+      "sitio": "lima",
+      "width": 320,
+      "caso": "instalar",
+      "texto": "SOLICITUD PREPARADA · NADA ENVIADO\nInstalación\n\nHola, quisiera cotizar el servicio de instalación para un minisplit de Marca X (ficticia). ¿Qué incluye y cuánto costaría?\n\nSiguiente paso\n\nEn una consulta real, comparte la solicitud por un canal verificado del técnico. Confirma cobertura, disponibilidad y costo de visita antes de agendar.\n\nEditar solicitud"
+    },
+    {
+      "sitio": "lima",
+      "width": 320,
+      "caso": "mantener",
+      "texto": "SOLICITUD PREPARADA · NADA ENVIADO\nMantenimiento\n\nHola, quisiera cotizar el servicio de mantenimiento para un minisplit de Marca X (ficticia). ¿Qué incluye y cuánto costaría?\n\nSiguiente paso\n\nEn una consulta real, comparte la solicitud por un canal verificado del técnico. Confirma cobertura, disponibilidad y costo de visita antes de agendar.\n\nEditar solicitud"
+    },
+    {
+      "sitio": "lima",
+      "width": 320,
+      "caso": "frio",
+      "texto": "SOLICITUD PREPARADA · NADA ENVIADO\nReparación\n\nHola, quisiera cotizar el servicio de reparación para un minisplit de marca desconocida. No enfría. ¿Qué incluye y cuánto costaría?\n\nSiguiente paso\n\nEn una consulta real, comparte la solicitud por un canal verificado del técnico. Confirma cobertura, disponibilidad y costo de visita antes de agendar.\n\nEditar solicitud"
+    },
+    {
+      "sitio": "lima",
+      "width": 320,
+      "prueba": "Movimiento reducido",
+      "resultado": {
+        "reduce": true,
+        "fotogramas": 77,
+        "activas": []
+      }
+    },
+    {
+      "sitio": "lima",
+      "width": 768,
+      "caso": "goteo",
+      "texto": "SOLICITUD PREPARADA · NADA ENVIADO\nReparación\n\nHola, quisiera cotizar el servicio de reparación para un minisplit de Marca X (ficticia). Gotea por dentro. ¿Qué incluye y cuánto costaría?\n\nSiguiente paso\n\nEn una consulta real, comparte la solicitud por un canal verificado del técnico. Confirma cobertura, disponibilidad y costo de visita antes de agendar.\n\nEditar solicitud"
+    },
+    {
+      "sitio": "lima",
+      "width": 768,
+      "caso": "instalar",
+      "texto": "SOLICITUD PREPARADA · NADA ENVIADO\nInstalación\n\nHola, quisiera cotizar el servicio de instalación para un minisplit de Marca X (ficticia). ¿Qué incluye y cuánto costaría?\n\nSiguiente paso\n\nEn una consulta real, comparte la solicitud por un canal verificado del técnico. Confirma cobertura, disponibilidad y costo de visita antes de agendar.\n\nEditar solicitud"
+    },
+    {
+      "sitio": "lima",
+      "width": 768,
+      "caso": "mantener",
+      "texto": "SOLICITUD PREPARADA · NADA ENVIADO\nMantenimiento\n\nHola, quisiera cotizar el servicio de mantenimiento para un minisplit de Marca X (ficticia). ¿Qué incluye y cuánto costaría?\n\nSiguiente paso\n\nEn una consulta real, comparte la solicitud por un canal verificado del técnico. Confirma cobertura, disponibilidad y costo de visita antes de agendar.\n\nEditar solicitud"
+    },
+    {
+      "sitio": "lima",
+      "width": 768,
+      "caso": "frio",
+      "texto": "SOLICITUD PREPARADA · NADA ENVIADO\nReparación\n\nHola, quisiera cotizar el servicio de reparación para un minisplit de marca desconocida. No enfría. ¿Qué incluye y cuánto costaría?\n\nSiguiente paso\n\nEn una consulta real, comparte la solicitud por un canal verificado del técnico. Confirma cobertura, disponibilidad y costo de visita antes de agendar.\n\nEditar solicitud"
+    },
+    {
+      "sitio": "lima",
+      "width": 1440,
+      "caso": "goteo",
+      "texto": "SOLICITUD PREPARADA · NADA ENVIADO\nReparación\n\nHola, quisiera cotizar el servicio de reparación para un minisplit de Marca X (ficticia). Gotea por dentro. ¿Qué incluye y cuánto costaría?\n\nSiguiente paso\n\nEn una consulta real, comparte la solicitud por un canal verificado del técnico. Confirma cobertura, disponibilidad y costo de visita antes de agendar.\n\nEditar solicitud"
+    },
+    {
+      "sitio": "lima",
+      "width": 1440,
+      "caso": "instalar",
+      "texto": "SOLICITUD PREPARADA · NADA ENVIADO\nInstalación\n\nHola, quisiera cotizar el servicio de instalación para un minisplit de Marca X (ficticia). ¿Qué incluye y cuánto costaría?\n\nSiguiente paso\n\nEn una consulta real, comparte la solicitud por un canal verificado del técnico. Confirma cobertura, disponibilidad y costo de visita antes de agendar.\n\nEditar solicitud"
+    },
+    {
+      "sitio": "lima",
+      "width": 1440,
+      "caso": "mantener",
+      "texto": "SOLICITUD PREPARADA · NADA ENVIADO\nMantenimiento\n\nHola, quisiera cotizar el servicio de mantenimiento para un minisplit de Marca X (ficticia). ¿Qué incluye y cuánto costaría?\n\nSiguiente paso\n\nEn una consulta real, comparte la solicitud por un canal verificado del técnico. Confirma cobertura, disponibilidad y costo de visita antes de agendar.\n\nEditar solicitud"
+    },
+    {
+      "sitio": "lima",
+      "width": 1440,
+      "caso": "frio",
+      "texto": "SOLICITUD PREPARADA · NADA ENVIADO\nReparación\n\nHola, quisiera cotizar el servicio de reparación para un minisplit de marca desconocida. No enfría. ¿Qué incluye y cuánto costaría?\n\nSiguiente paso\n\nEn una consulta real, comparte la solicitud por un canal verificado del técnico. Confirma cobertura, disponibilidad y costo de visita antes de agendar.\n\nEditar solicitud"
+    }
+  ]
+}
