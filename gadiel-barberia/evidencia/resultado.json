@@ -1,0 +1,24 @@
+{
+  "sitio": "gadiel-barberia",
+  "runId": "378c48d6-5f66-47bb-9165-5ca926a47f23",
+  "inicio": "2026-12-14T00:51:32.417Z",
+  "node": "v22.12.0",
+  "estado": "controles automáticos superados",
+  "fase": "evidencia",
+  "revision": "d3c3dfd",
+  "huella": "a7fdde525a3884907dd50a77871cdd7874c49f7ddc5bea74550f597da2cf5e78",
+  "paquete": {
+    "archivos": 5,
+    "codigo": 5498,
+    "imagen": 0
+  },
+  "mediciones": {
+    "vistas": 5,
+    "recorridos": 6,
+    "enlaces": 10,
+    "lcpMax": 136,
+    "clsMax": 0.013152880012057722
+  },
+  "navegador": "Chromium 149.0.7827.55",
+  "fin": "2026-12-14T00:51:38.697Z"
+}

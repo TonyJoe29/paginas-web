@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 190" fill="#133555"><g fill="#b03824"><path id="destello" d="M41 32q1 20 14 21-13 1-14 21-1-20-14-21 13-1 14-21"/><use href="#destello" transform="translate(176 92) scale(.72)"/><use href="#destello" transform="translate(189 10) scale(.45)"/></g><g transform="rotate(-28 125 95)">
+<g id="blade"><path d="M75 104Q102 91 129 91L232 44Q222 64 127 100L81 116Z"/>
+<ellipse cx="57" cy="118" rx="26" ry="19" fill="none" stroke="#133555" stroke-width="9"/>
+<path fill="none" stroke="#fcf4df" stroke-width="2" d="M135 91L218 53M78 112Q70 91 44 103"/></g>
+<use href="#blade" transform="translate(0 190) scale(1 -1)"/>
+<path d="M39 59Q20 59 13 43Q9 39 8 46Q12 64 31 70"/>
+<circle cx="121" cy="95" r="10"/><circle cx="121" cy="95" r="6" fill="#fcf4df"/><path d="M117 97l8-4" stroke="#133555" stroke-width="2"/></g></svg>

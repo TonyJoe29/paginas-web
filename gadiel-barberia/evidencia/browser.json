@@ -1,0 +1,145 @@
+{
+  "runId": "378c48d6-5f66-47bb-9165-5ca926a47f23",
+  "baseURL": "http://127.0.0.1:51315/",
+  "fecha": "2026-12-14T00:51:36.809Z",
+  "errores": [],
+  "paginas": [
+    {
+      "ruta": "/",
+      "width": 1440,
+      "height": 960,
+      "js": true,
+      "ancho": 1440,
+      "lcpMs": 136,
+      "cls": 0
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "height": 1024,
+      "js": true,
+      "ancho": 768,
+      "lcpMs": 88,
+      "cls": 0.013152880012057722
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "height": 844,
+      "js": true,
+      "ancho": 390,
+      "lcpMs": 100,
+      "cls": 0
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "height": 700,
+      "js": true,
+      "ancho": 320,
+      "lcpMs": 92,
+      "cls": 0
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "height": 844,
+      "js": false,
+      "ancho": 390
+    }
+  ],
+  "enlaces": [
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#carta",
+      "ok": true
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#visita",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#carta",
+      "ok": true
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#visita",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#carta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#visita",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#carta",
+      "ok": true
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#visita",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#carta",
+      "ok": true
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#visita",
+      "ok": true
+    }
+  ],
+  "interacciones": [
+    {
+      "prueba": "Interrupción",
+      "resultado": {
+        "reduce": false,
+        "fotogramas": 15,
+        "activas": [
+          220,
+          119.96726528158156
+        ],
+        "fracciones": [
+          0.5,
+          0.5,
+          1
+        ]
+      }
+    },
+    {
+      "prueba": "Movimiento reducido",
+      "resultado": {
+        "reduce": true,
+        "fotogramas": 15,
+        "activas": [],
+        "fracciones": [
+          0.5,
+          0.5,
+          1
+        ]
+      }
+    }
+  ],
+  "navegador": "Chromium 149.0.7827.55"
+}

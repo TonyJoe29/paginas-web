@@ -1,0 +1,76 @@
+*{box-sizing:border-box}
+:root{--ink:#133555;--brick:#a53120;--paper:#fcf4df;--rule:#13355560;--serif:Georgia,'Times New Roman',serif}
+body{margin:auto;width:min(1100px,90%);background:var(--paper);color:var(--ink);font:16px/1.5 Arial,sans-serif}
+nav,footer,.folio,.marcas{display:flex;align-items:center;justify-content:space-between}
+nav,.folio,h1 span,h2,footer,small{font:bold 12px/1.4 Arial,sans-serif;text-transform:uppercase;letter-spacing:.12em}
+nav{border-bottom:4px double;padding:10px 0;gap:28px}
+nav span{margin-right:auto}
+small{color:var(--brick);margin-left:auto}
+a{display:flex;align-items:center;color:inherit;text-decoration:none;min-height:44px}
+a:hover{text-decoration:underline;text-underline-offset:5px}
+header{display:flex;align-items:center;justify-content:center;gap:4%;padding:32px 0 38px;border-bottom:2px solid}
+img{width:21%;height:auto}
+h1{margin:0;text-align:center;font:italic bold clamp(72px,14vw,176px)/.92 var(--serif);letter-spacing:-.085em;padding-right:.08em}
+h1 span{display:block;color:var(--brick);font-size:clamp(12px,1.4vw,18px);letter-spacing:.24em;margin-top:17px}
+#carta{display:grid;grid-template-columns:1.55fr 1fr;align-items:center;gap:7%;padding:42px 0}
+fieldset,legend{margin:0;padding:0;border:0;min-width:0}
+legend,dialog h2{font:bold clamp(28px,3.4vw,46px)/1.1 var(--serif);letter-spacing:-.045em;text-transform:none}
+fieldset p{margin:8px 0 24px}
+label{display:grid;grid-template-columns:auto 1fr auto 18%;align-items:center;gap:16px;min-height:74px;border-top:1px solid var(--rule);cursor:pointer}
+label:last-child{border-bottom:1px solid var(--rule)}
+label:hover strong{text-decoration:underline;text-underline-offset:5px}
+input{width:22px;height:22px;margin:0;accent-color:var(--brick);cursor:pointer}
+strong,b{font:bold clamp(24px,2.5vw,33px)/1.2 var(--serif);letter-spacing:-.035em}
+b{text-align:right}
+label:has(:checked),h2{color:var(--brick)}
+:focus-visible{outline:3px solid var(--brick);outline-offset:4px}
+aside,dialog{background:var(--ink);color:var(--paper);padding:30px;border:0}
+aside{mask:radial-gradient(circle at 6px 0,transparent 4px,black 4.5px) top/12px 51% repeat-x,radial-gradient(circle at 6px 100%,transparent 4px,black 4.5px) bottom/12px 51% repeat-x}
+.folio{border-bottom:1px dashed #fcf4df91;padding-bottom:14px}
+#resumen{display:grid;grid-template-columns:1fr auto;margin:20px 0 14px}
+#resumen time{grid-column:1/-1}
+.escala{height:30px;background:#ffffff45;mask:linear-gradient(black,black) top/100% 7px no-repeat,repeating-linear-gradient(90deg,black 0 3px,transparent 3px 2.5%)}
+.escala i{display:block;background:#ffac84;height:100%;transform:scaleX(.5);transform-origin:left;transition:transform .22s ease-out}
+.hora i{transform:scaleX(1)}
+.marcas{font-size:13px;margin:5px 0 20px}
+.marcas span{flex:1}
+.marcas span:nth-child(2){text-align:center}
+.marcas span:last-child{text-align:right}
+button{width:100%;background:var(--paper);color:var(--ink);font:bold 16px Arial,sans-serif;padding:16px 8px;border:none;cursor:pointer}
+legend{text-wrap:balance}
+button:hover{background:#ffcfaa}
+button:focus-visible{outline-color:var(--paper)}
+aside p{font-size:13px;text-align:center;margin:12px 0 0}
+#visita{border-top:4px double;display:flex;justify-content:space-between;padding:30px 0;gap:24px;line-height:1.65}
+h2{margin:0 0 10px}
+#visita strong{font-size:23px}
+footer{border-top:1px solid;padding:24px 0;letter-spacing:.05em;gap:16px;font-size:11px}
+dialog{width:min(460px,94%)}
+dialog::backdrop{background:#081f35bd}
+dialog h2{margin-top:24px;color:inherit}
+#detalle{font-weight:bold;color:#ffcfaa}
+@media(max-width:900px){
+#carta{gap:4%;grid-template-columns:1.25fr 1fr}
+aside{padding:24px 18px}
+label{gap:10px}
+nav,small{font-size:10px}
+#visita{font-size:14px}
+}
+@media(max-width:740px){
+nav{gap:0;flex-wrap:wrap;padding:10px 0 0}
+nav span,small{width:50%}
+small{order:-1;text-align:right}
+nav span{order:-2}
+a{font-size:11px;letter-spacing:.04em}
+header{gap:0;padding:23px 0}
+h1{font-size:17vw}
+h1 span{font-size:2.9vw;letter-spacing:.09em;margin-top:10px}
+img{width:20%}
+#carta{display:block;padding:24px 0}
+legend{font-size:clamp(24px,7.1vw,30px)}fieldset p{font-size:14px;margin:8px 0 16px}
+label{min-height:60px;font-size:14px;grid-template-columns:auto 1fr auto 17%;gap:8px}
+label strong,label b{font-size:clamp(19px,5.6vw,25px)}
+aside{margin-top:24px}
+#visita,footer{display:grid}
+}
+@media(prefers-reduced-motion:reduce){.escala i{transition:none}}

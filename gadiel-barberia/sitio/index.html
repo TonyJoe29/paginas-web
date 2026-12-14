@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; form-action 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="format-detection" content="telephone=no">
+<title>Gadiel · Peluquería y Barbería en Mazatlán | Demo no oficial</title>
+<link rel="icon" href="oficio.svg">
+<link rel="stylesheet" href="estilo.css">
+<script defer src="carta.js"></script>
+</head>
+<body>
+<nav aria-label="Principal"><span>Mazatlán, Sin.</span><a href="#carta">Servicios</a><a href="#visita">Ubicación y horarios ↓</a><small>Demo no oficial</small></nav>
+<header>
+<img src="oficio.svg" alt="" width="250" height="190">
+<h1>Gadiel<span>Peluquería y Barbería</span></h1>
+<img src="peine.svg" alt="" width="250" height="190">
+</header>
+<main>
+<section id="carta" aria-label="Servicios">
+<fieldset>
+<legend>¿Corte, barba o los dos?</legend>
+<p>Elige tu servicio · Precios en MXN</p>
+<label><input type="radio" name="servicio" value="Corte" checked><strong>Corte</strong><time datetime="PT30M">30 min</time><b>$200</b></label>
+<label><input type="radio" name="servicio" value="Barba" ><strong>Barba</strong><time datetime="PT30M">30 min</time><b>$160</b></label>
+<label><input type="radio" name="servicio" value="Corte y barba" ><strong>Corte y barba</strong><time datetime="PT60M">60 min</time><b>$350</b></label>
+</fieldset>
+<aside hidden>
+<div class="folio">Tu selección <span>MZT &nbsp; / &nbsp; 317</span></div>
+<div id="resumen" aria-live="polite" aria-atomic="true"></div>
+<div class="escala" aria-hidden="true"><i></i></div>
+<div class="marcas" aria-hidden="true"><span>0</span><span>30</span><time datetime="PT60M">60 min</time></div>
+<button id="simular" aria-haspopup="dialog">Simular paso a Booksy</button>
+<p>Ficha no disponible al consultar. Tarifas de referencia.</p>
+</aside>
+<noscript>Activa JavaScript para simular el paso a Booksy. La ficha no estaba disponible al consultar.</noscript>
+</section>
+<section id="visita" aria-label="Información para tu visita">
+<div><h2>Visítanos</h2>Bernardo Vázquez 317<br>Mazatlán, Sinaloa</div>
+<div><h2>Horario de referencia</h2>Lunes a viernes · 10:00–19:00<br>Sábado · 10:00–16:00<br>Domingo · Cerrado</div>
+<div><h2>Teléfono</h2><strong>669 148 3164</strong><br>Confirma tarifas y horarios antes de ir.</div>
+</section>
+</main>
+<footer>Gadiel · Barbería clásica y contemporánea <span>Demo no oficial · Ilustraciones conceptuales</span></footer>
+<dialog aria-labelledby="fin" aria-describedby="detalle estado">
+<div class="folio">Simulación · Booksy</div>
+<h2 id="fin">Aquí termina la demo</h2>
+<p id="detalle"></p>
+<p id="estado">No se creó ninguna cita. La ficha de Gadiel en Booksy no estaba disponible al consultarla. Confirma el canal de reserva con la barbería.</p>
+<button id="volver">Volver a los servicios</button>
+</dialog>
+</body>
+</html>

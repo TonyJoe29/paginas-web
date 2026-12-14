@@ -1,0 +1,14 @@
+{
+  "runId": "378c48d6-5f66-47bb-9165-5ca926a47f23",
+  "baseURL": "http://127.0.0.1:51315/",
+  "fecha": "2026-12-14T00:51:38.609Z",
+  "errores": [],
+  "checks": [
+    "frontera",
+    "carta",
+    "teclado",
+    "simulación",
+    "regreso",
+    "visita"
+  ]
+}
