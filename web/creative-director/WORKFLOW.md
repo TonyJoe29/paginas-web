@@ -10,8 +10,8 @@ Double Diamond organiza decisiones creativas dentro del método vigente. El resp
 | 2. Discover · investigación de marca | Responsable obtiene fuentes autorizadas, competencia y evidencia visual fechada. Estratega contrasta motivaciones, identidad auténtica, señales culturales y contradicciones. |
 | 3. Define · territorios | Estratega compara dos o tres posiciones en proyectos nuevos significativos. Cambiar tensión, promesa, prueba y relato. Descartar variantes cosméticas. |
 | 4. Define · fundamentos | Estratega recomienda BRAND.md con invariantes identificados y riesgos. Responsable obtiene aprobación humana de la versión para explorar. Si falta, parar aquí. |
-| 5. Develop · exploración digital | Director traduce identidad aprobada en tres estructuras distintas, incluye coste y descartes. Ante conflicto documenta fuente, impacto y alternativa y vuelve al paso 4. |
-| 6. Develop · prototipos | Director especifica y bosqueja la apertura y una decisión representativa móvil y escritorio. Responsable materializa solo la muestra autorizada. Vincular en DESIGN.md cada decisión a un invariante y prueba. |
+| 5. Develop · exploración digital | El responsable verifica fotos esenciales y pasa el inventario. V0.4 traduce la marca aprobada en tres experiencias, comercial premium, editorial cinematográfica y experimental inmersiva. Justificar coste y descartes. Ante conflicto documenta fuente, impacto y alternativa y vuelve al paso 4. |
+| 6. Develop · prototipos | Director especifica apertura y recorrido. Responsable materializa cada muestra autorizada con fotos reales en alta fidelidad, móvil y escritorio. Segunda pasada del director con evidencia del render y revisión independiente antes de decidir. Vincular en DESIGN.md cada decisión a un invariante y prueba. |
 | 7. Develop · aprobación creativa humana | Registrar persona autorizada, fecha, revisiones, prototipo elegido, alcance y reservas. Silencio o elección del agente no habilitan frontend. |
 | 8. Deliver · implementación | Frontend ejecuta la opción aprobada en el stack mínimo del cliente. Respetar derechos, estados y presupuesto. Desviación sustancial vuelve a aprobación. |
 | 9. Deliver · revisión independiente | Revisores por riesgo inspeccionan resultado real contra contratos y criterios. Separar pruebas automáticas, juicio visual y pendientes. |
@@ -22,7 +22,7 @@ Double Diamond organiza decisiones creativas dentro del método vigente. El resp
 
 Proyecto nuevo, rediseño o duda de posición activa el recorrido completo. Con marca ya aprobada comprobar vigencia en 2–4 y preservar fundamentos. Para un ajuste acotado documentar alcance y aprobación vigente, omitir exploración redundante y repetir controles afectados. Si cambia identidad, objetivo o alcance, detener la vía reducida. Para un ensayo sintético se permite simular traspasos marcados como bloqueados, sin implementar ni aprobar.
 
-El responsable filtra información autorizada y verifica evento, tipo y cabecera nativa. Si falta el tipo o difiere la versión o el contrato, registrar versión real y aplicar manualmente el contrato completo. Ningún conector pasa al director. Elige una fila y justifica combinaciones. Sin extras bastan bocetos, HTML y controles del proyecto.
+El responsable filtra información autorizada y verifica evento, tipo y cabecera nativa. Si falta el tipo o difiere la versión o el contrato, registrar versión real y aplicar manualmente el contrato completo. Ningún conector pasa al director. Elige una fila y justifica combinaciones. Sin extras usar HTML y controles del proyecto con fotografía real. Los bocetos preliminares no habilitan la aprobación.
 
 | Problema | Activar | Salida y prueba |
 |---|---|---|
@@ -54,17 +54,25 @@ Elegir cero o una técnica por pregunta. Registrar qué cambió, qué evidencia 
 
 Auditar primero los recursos mediante el árbol de esta guía. Separar los que prueban algo del negocio de los que solo ambientan. Marcar faltantes, tomas alcanzables y alternativa de bajo coste. Sin permisos o archivos, no inferir contenido ni prometer un recorte. Salida mínima: inventario fechado, problema y oportunidad que una web puede resolver.
 
-Buscar selectivamente referencias de competencia para entender necesidades, otras industrias para explorar composición, fotografía, arquitectura, edición e identidad para ritmo y materialidad. Si son pertinentes consultar Awwwards o Godly para narrativa e interacción, Land-book para jerarquía y Mobbin para recorridos. Una tendencia requiere ejemplos contrastados. Sin acceso, declarar el límite y usar material legítimo o bocetos propios. No subir datos privados ni sortear restricciones. Registrar [fuente, intención y transferencia](TEMPLATES.md) en el documento existente.
+Buscar selectivamente referencias de competencia para entender necesidades, otras industrias para explorar composición, fotografía, arquitectura, edición e identidad para ritmo y materialidad. En proyectos culturales de alta ambición contrastar 12–18 referencias independientes entre turismo, cultura, museos, periodismo, edición, fotografía, narrativa y movimiento. Registrar cobertura real y límites. Si son pertinentes consultar Awwwards o Godly para narrativa e interacción, Land-book para jerarquía y Mobbin para recorridos. Una tendencia requiere ejemplos contrastados. Sin acceso, declarar el límite y usar material legítimo o bocetos propios. No subir datos privados ni sortear restricciones. Registrar [fuente, intención y transferencia](TEMPLATES.md) en el documento existente.
 
 ### Prueba de diferenciación
 
 Antes de seleccionar, dibujar la secuencia de funciones y el primer viewport de cada opción sin marca ni color. Retirar la foto principal y probar con texto largo, ancho de 320 px y una persona que duda. ¿Se reconoce el problema, la oferta, la evidencia y la acción real? Si solo cambia la decoración, replantear el orden, la prueba o la narrativa. Si una cabecera repetida es la mejor solución, registrar por qué. Relacionar tipografía, color y animación con intención o tarea. Si el movimiento no comunica ni orienta, probar la versión estática. Comparar alternativas con el mismo presupuesto y registrar descartes.
 
 ### Asset decision tree
-1. Abundancia de recursos reales con permiso: seleccionar fotos según propósito (evidencia, deseo, orientación), calidad/crop/alt, identidad y presupuestos. Verificar licencia, créditos y derechos de publicación.
-2. Material parcial: priorizar lo auténtico; completar con tipografía, composición, gráficos, fotografías complementarias con licencia o, solo si es necesario y autorizado, conceptos generativos etiquetados. Distinguir recurso real de ilustración.
-3. Sin recursos: tipografía, composición editorial, geometría o ilustraciones propias; solicitar lista de tomas necesarias. Imagen conceptual nunca suplantará establecimiento, producto real ni personas. Si no hay permiso, enlace a origen solo cuando apropiado, no hotlink ni descarga automática. No enviar materiales privados a servicios externos sin permiso.
-Cada activo: fuente, fecha, tipo, derechos, crédito, destino y estado. Sin derechos verificados, excluir de publicación.
+
+V0.4 · Fotografía real obligatoria. Antes de componer, fijar usos esenciales con al menos una apertura y las escenas necesarias para identificar el sujeto. Aplicar en proyectos nuevos, rediseños y nuevas experiencias visuales. Mantenimiento puntual sin cambios de dirección conserva la vía reducida. No reabrir pilotos cerrados.
+
+1. Buscar en orden material original del cliente, sesión autorizada, institución, documental, banco licenciado y archivo histórico. Verificar sujeto y época. Sin compras, contactos, publicación ni transmisión privada sin autorización. Ilustración, IA, una URL, un lugar ajeno o permisos inciertos no cubren usos esenciales.
+2. Por uso registrar ID, prioridad, sujeto, fecha y lugar, función, archivo, autor, fuente, permiso para cada destino y recorte, crédito, consentimiento si corresponde, vigencia, recortes móvil y escritorio, alt, formato, peso y responsable de cotejo. Identificar archivo histórico. Los gráficos pueden complementar. Si falla la carga, preservar sentido y tarea mediante texto.
+3. Antes del paso 5 registrar estado en el inventario y enlazarlo desde DESIGN cuando exista. **BLOQUEADO** si faltan inventario, apertura o cualquier foto esencial verificada. Detener propuestas visuales, aprobación e implementación dependiente. Entregar plan de adquisición por toma y continuar investigación autorizada. **PARCIAL** si solo faltan secundarias. Explorar con las esenciales reales. Antes de aprobar, resolver o retirar usos secundarios con justificación. **PREPARADO** si todos los usos previstos están disponibles, revisados y autorizados. Repetir al cambiar archivos, alcance o derechos. El permiso local no se extiende a publicación.
+
+### Prueba y crítica de la dirección
+
+Contrastar variante nativa y técnica candidata del radar si resuelve un problema verificable. Separar hipótesis de medición. Variar estructura entre capítulos manteniendo orientación. Entregar renders de apertura y decisión por ruta, 390 y 1440 px. Comprobar 320 y 768, texto al 200 %, teclado, movimiento reducido e historial.
+
+Devolver renders al director por canal permitido. Si no puede examinarlos, declarar el límite y realizar esa pasada en modo manual con inspección local. Registrar hallazgo, causa, corrección y repetición. Encargar crítica independiente de impacto, autenticidad, composición, recursos, inmersión y utilidad, separada de controles técnicos. Antes del paso 7 exigir PREPARADO, prototipos de alta fidelidad y revisiones. Implementación solo tras decisión humana. Publicación aparte.
 
 ## Ciclo creativo acotado
 

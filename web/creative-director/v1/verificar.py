@@ -29,13 +29,18 @@ for role, marker in (("web_brand_strategist", "Estrategia de marca V1.0 · TRIAL
     instructions = profile["developer_instructions"]
     require(marker in instructions, role)
     if role == "web_creative_director":
-        require("Dirección creativa V0.3 · TRIAL" in instructions, "versión del director")
+        require("Dirección creativa V0.4 · TRIAL" in instructions, "versión del director")
         require("Sin aprobación devuelve bloqueos" in instructions, "aprobación de BRAND")
-    print(role, len(profile["developer_instructions"]), "caracteres")
+        for marker in ("Fotografía real obligatoria", "BLOQUEADO", "PARCIAL", "PREPARADO",
+                       "alta fidelidad", "Crítica visual", "decisión humana"):
+            require(marker in instructions, f"Falta {marker} en el director")
+    print(role, len(instructions), "caracteres")
 
 docs = [creative / (name + ".md") for name in
         ("README", "WORKFLOW", "AGENT_SPEC", "TOOL_RADAR", "PROMPT_CODEX", "TEMPLATES")]
 docs += [root / "AGENTS.md", root / "web/README.md", creative / "v1/RESULTADOS.md"]
+docs += [creative / "v04" / "RESULTADOS.md", creative / "v04" / "PROTOCOLO.md",
+         creative / "templates" / "DESIGN.md"]
 for doc in docs:
     for link in re.findall(r"\]\(([^)]+)\)", read(doc)):
         if link.startswith("https://"):
@@ -52,6 +57,14 @@ require(re.findall(r"^\| (\d+)\.", flow, re.M) == [str(i) for i in range(1, 12)]
 for name in ("CLIENT_BRIEF.md", "BRAND.md", "DESIGN.md"):
     require(name in flow and name in read(creative / "PROMPT_CODEX.md"), name)
     require(read(creative / "templates" / name).startswith("# "), name)
+
+for doc in ("WORKFLOW.md", "TEMPLATES.md", "templates/DESIGN.md"):
+    body = read(creative / doc)
+    for state in ("BLOQUEADO", "PARCIAL", "PREPARADO"):
+        require(state in body, f"Falta {state} en {doc}")
+    for obsolete in ("Sin recursos: tipografía", "Si no hace falta fotografía", "alternativa sin imágenes"):
+        require(obsolete not in body, f"Excepción fotográfica obsoleta en {doc}")
+require("web_creative_director V0.4" in read(root / "AGENTS.md"), "método base")
 
 cases = read(creative / "v1/CASOS.md")
 sections = re.split(r"^## ", cases, flags=re.M)[1:]

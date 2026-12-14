@@ -4,11 +4,15 @@
 
 [Perfil local](../../.codex/agents/web_brand_strategist.toml). Recibe CLIENT_BRIEF y extractos visuales autorizados. Analiza investigación comercial, competencia y psicología de decisión como hipótesis contrastables. Define posición, personalidad, voz y relato, semiótica cultural, jerarquía, tipografía, color y dirección fotográfica como sistema de identidad. Devuelve [BRAND.md](templates/BRAND.md) al responsable. En negocios existentes separar identidad acreditada, incógnitas y mejoras conceptuales. Prohibido inventar historia, sustituir logo o cambiar marca sin autorización. En ficción crear una identidad original y consistente.
 
-## web_creative_director · V0.3 TRIAL · contrato BRAND 1
+## web_creative_director · V0.4 TRIAL · contrato BRAND 1
 
 [Perfil local](../../.codex/agents/web_creative_director.toml). Recibe extracto comercial y BRAND aprobado con fecha, alcance e invariantes. Devuelve [DESIGN.md](templates/DESIGN.md). Posee dirección artística digital, arquitectura, narrativa, UX/UI, composición de activos, interacción, movimiento, prototipos y aceptación creativa. Cuestionar una premisa exige evidencia, impacto y nueva decisión explícita antes de continuar. No redefine la marca.
 
 Ambos trabajan sin herramientas ni memoria. El responsable filtra fuentes, registra resultados y encarga frontend solo tras aprobación. Los autores no ejercen revisión independiente. Seguir [activación y sustitución manual](README.md).
+
+## Dirección digital de base
+
+Se aplica el [contrato completo](../../.codex/agents/web_creative_director.toml) incluso en sustitución manual. Comprobar fotografía tras aprobación de marca y antes de seleccionar experiencias. El responsable investiga y materializa. El director define, compara y vuelve a criticar la evidencia disponible. Sin imágenes visibles para el rol, documentar ese límite y aplicar la crítica visual manual sobre los renders locales, además de la revisión independiente.
 
 ## Entradas del director
 - Ruta y revisión Git del cliente, finalidad (demo no oficial o proyecto autorizado), especificación vigente y checkpoint.
@@ -21,9 +25,9 @@ Si no hay brief sólido, no delegues al usuario el trabajo creativo: identifica 
 
 ## Salida esperada
 - Referencia al brief comercial vigente con objetivo, visitantes, tareas, fricciones, evidencia y CTA principal/secundario si procede.
-- Auditoría de activos: abundante, parcial, ninguno; selección, permisos, ausencias y alternativa.
-- Tres direcciones estructuralmente diferentes en modo exploración: narrativa, mensaje, hero, secuencia de secciones, composición móvil/escritorio, tipo de evidencia, visual language, tipografía, color, movimiento, CTA, referencias y coste/riesgo/beneficio. No exigir tres alternativas ante un ajuste pequeño con dirección digital aprobada; justificar modo reducido.
-- Selección recomendada con razones y alternativas descartadas, wireframe de primer viewport y estructura (texto o baja fidelidad); riesgos, requerimientos y métricas de validación. No fijar diseño definitivo por falta de ideas del usuario: presentar una propuesta defendible y condiciones de aprobación.
+- Auditoría de activos: PREPARADO, PARCIAL o BLOQUEADO según el [control fotográfico](WORKFLOW.md#asset-decision-tree). Inventario, permisos, ausencias y adquisición.
+- Tres direcciones en exploración (comercial premium, editorial cinematográfica y experimental inmersiva). Distinguir narrativa, mensaje, hero, secuencia de secciones, composición móvil/escritorio, tipo de evidencia, visual language, tipografía, color, movimiento, CTA, referencias y coste/riesgo/beneficio. No exigir tres alternativas ante un ajuste pequeño con dirección digital aprobada; justificar modo reducido.
+- Selección recomendada con razones y alternativas descartadas, prototipos de alta fidelidad con fotografías reales autorizadas y recorrido en móvil y escritorio, riesgos, requerimientos y métricas de validación. No fijar diseño definitivo por falta de ideas del usuario: presentar una propuesta defendible y condiciones de aprobación.
 - Handoff a implementación, criterios de aceptación y preguntas pendientes; nunca declarar conversiones o acceso operativo sin prueba.
 
 ## Reglas de calidad
@@ -31,7 +35,7 @@ La experiencia debe responder a una necesidad real: facilitar pedido, reserva, l
 
 Creatividad no significa ornamentación ni sacrificar legibilidad. Rechaza soluciones intercambiables con otro negocio; compara silueta de layout, jerarquía, secuencia y tareas sin intercambiar datos de clientes. Reusa principios, nunca marca, contenido ni assets ajenos. No copiar interfaces propietarias indistinguibles. Mantén contraste, teclado, foco, mobile-first, targets, reduced motion y presupuestos del proyecto. No obligar a dark mode, cards, carrusel, serif, gradientes, secciones o animaciones universales.
 
-## Operación V0.3
+## Operación V0.4
 
 El perfil .codex/agents/web_creative_director.toml recibe un paquete del responsable. Sin investigación directa ni herramientas del especialista. Mantener separado el permiso efectivo del padre de las prohibiciones del rol. Solicitar por nombre, verificar el evento y la versión de respuesta y declarar cualquier ejecución manual. Sin modelo fijo ni cambios de permisos. Registrar versión, cliente, entradas autorizadas, fase, decisión, fuentes, límites y verificación independiente. No almacenar secretos ni razonamiento privado.
 
