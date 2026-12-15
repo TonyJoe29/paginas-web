@@ -1,0 +1,28 @@
+{
+  "modo": "demo-local",
+  "entradas": [
+    "sitio",
+    "build.mjs",
+    "server.mjs",
+    "pruebas"
+  ],
+  "rutas": [
+    "/"
+  ],
+  "recorridos": [
+    "compra",
+    "variantes",
+    "stock",
+    "duplicado",
+    "persistencia",
+    "entrega","seguimiento",
+    "respaldo",
+    "teclado"
+  ],
+  "presupuesto": {
+    "codigo": 70000,
+    "imagen": 1500000,
+    "lcp": 2500,
+    "cls": 0.1
+  }
+}

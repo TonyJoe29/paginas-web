@@ -1,0 +1,47 @@
+{
+  "version": "149.0.7827.55",
+  "resultados": [
+    {
+      "r": "a",
+      "w": 390,
+      "errores": [
+        "locator.tap: Timeout 3500ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-t=\"25\"]').first()\u001b[22m\n\u001b[2m    - locator resolved to <button data-t=\"25\" data-accion=\"talla\" aria-pressed=\"false\" aria-disabled=\"true\">25</button>\u001b"
+      ]
+    },
+    {
+      "r": "b",
+      "w": 390,
+      "errores": [
+        "locator.tap: Timeout 3500ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-t=\"25\"]').first()\u001b[22m\n\u001b[2m    - locator resolved to <button data-t=\"25\" data-accion=\"talla\" aria-pressed=\"false\" aria-disabled=\"true\">25</button>\u001b"
+      ]
+    },
+    {
+      "r": "c",
+      "w": 390,
+      "errores": [
+        "locator.tap: Timeout 3500ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-t=\"25\"]').first()\u001b[22m\n\u001b[2m    - locator resolved to <button data-t=\"25\" data-accion=\"talla\" aria-pressed=\"false\" aria-disabled=\"true\">25</button>\u001b"
+      ]
+    },
+    {
+      "r": "a",
+      "w": 1440,
+      "errores": [
+        "page.waitForSelector: Timeout 3500ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#metodo') to be visible\u001b[22m\n"
+      ]
+    },
+    {
+      "r": "c",
+      "w": 1440,
+      "errores": [
+        "page.waitForSelector: Timeout 3500ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#metodo') to be visible\u001b[22m\n"
+      ]
+    },
+    {
+      "r": "b",
+      "w": 1440,
+      "errores": [
+        "page.waitForSelector: Timeout 3500ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#metodo') to be visible\u001b[22m\n"
+      ]
+    }
+  ]
+}
