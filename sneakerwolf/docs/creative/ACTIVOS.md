@@ -1,0 +1,23 @@
+# Control SW-V2 · 14 diciembre 2026
+BRAND 1 SW-B1 A aprobado hoy por usuario. Responsable de archivos e inspección local, Codex. Alcance de todos los IDs, prototipos locales y capturas de revisión en escritorio y móvil. Sin publicación. Sin personas. No se afirma vínculo comercial ni producto en tienda.
+
+## S · apertura, detalle, giro y comparación · esencial
+[Sneaker de Artec Group inc. / Artec 3D](https://www.artec3d.com/3d-models/sneaker), escaneo físico con fotogrametría. Archivo sneaker_pbr.zip, 103326374 bytes, SHA256 8AF72B6C720BB1FE4A58D98D245FB1CD38705A3D3B0E991B4AC0CFF859DD128E, obtenido de descarga pública del autor, original temporal fuera del repositorio. Lugar y fecha de captura desconocidos. Paquete de 2020. Sin derivar tallas ni versión comercial de la inscripción Columbia Montrail.
+
+Para esta descarga rige la [licencia incluida](../../prototipos/medios/licencia.txt) que identifica expresamente este modelo, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). La ficha general anuncia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Mantener crédito, enlaces, modificaciones y licencia en ambos formatos. Adaptación, visualización, ampliaciones y recortes permitidos con atribución, sin vencimiento indicado mientras se cumplan condiciones. Sin cesión de marca. Revisar con titular antes de uso público.
+
+En prototipos/medios, par.gz 11896356 bytes de model.dae, 415815 vértices, 805290 triángulos originales, índices intactos, coordenadas, normales y UV cuantizadas a 16 bits con error máximo por componente 0.5/32767. Sin cambiar proporciones. tejido.jpg 1720701 bytes de defaultMat_albedo.jpeg 8192² a 3072². Luz calculada, sin mapas PBR secundarios. Se pierde microdetalle. No constituye prueba colorimétrica. Seis renders transparentes de ese mismo escaneo WebP 1460 × 860, por nombre y bytes. Perfil exterior azul y naranja perfil 190178, tres cuartos frontal frente 179148, tacos suela 162190, cordones arriba 226592, perfil opuesto lado 219072 y tres cuartos trasero talon 169974. Usar como alternativa ligera y texto descriptivo ante fallo. Prueba inicial en prueba.png.
+
+## P · combinación editorial · esencial
+Playera carbón con bolsillo y etiqueta naranja, ficticia, vector propio de Codex derivado de A.svg hoy, playera.svg 490 bytes, marco 490 × 475. Permitido íntegro o recortado en ambos formatos de la demo local y evidencia sin caducidad prevista, sin marcas. Crédito interno. Sin otros recursos gráficos externos.
+
+## Inspección
+[390](control-390.png) y [1440](control-1440.png). PREPARADO y APTA para S y P en muestra inicial. Codex observó contornos completos, continuidad de cordones y suela, textos de marca orientados según cara sin espejo, contraste de bolsillo y detalle reconocible. No afirmar legibilidad de microtexto ni equivalencia a una unidad de la tienda. Revalidar al componer y cambiar escala. Ninguna imagen de Instagram. Ninguna imagen de local real. Archivo histórico solo textual.
+
+## SW-P2 · segunda inspección
+Miniaturas mini-*.webp, 200 × 118, derivadas por Codex de S para el selector con la misma licencia y atribución. Bytes de arriba 7156, frente 6114, lado 7518, perfil 6120, suela 6884 y talón 6120. Los renders de control, antes, ruta y comparativa son capturas de revisión local realizadas hoy por Codex, con los mismos créditos y restricciones de S y P, sin uso público. Revisión visual de conjunto y ángulos en [DESIGN](DESIGN.md). Correcciones de encuadre y lupa comprobadas. APTA para este alcance. Sin verificación física de materiales o autenticidad comercial.
+
+## SW-D3 · activos entregados
+14 diciembre 2026, Codex. Los mismos permisos de adaptación y atribución de S y P cubren la revisión local de la demo en los dos formatos. Créditos en el pie y licencia original conservada en el proyecto. Sin publicación. sitio/medios conserva las seis vistas WebP, textura y playera de SW-V2. conjunto.webp es recorte de escala completa a 810 × 477 de talon.webp, 43896 bytes para composición de ropa. marca.svg es un icono tipográfico provisional S dibujado por Codex, 48 × 48, solo demo. Las capturas del informe están sujetas a los mismos límites.
+
+malla.png es un mapa RGB sin pérdida de 2048 × 2263, 12092829 bytes generado por preparar-malla.mjs desde par.gz. Índices por diferencias. La representación decodificada en Chromium tiene el mismo SHA-256 que la malla descomprimida de SW-V2, bd04e544f725713b55fd25f65501705fa0df133e1d565e933081080b6107a786. Durante movimiento se dibuja una selección simplificada, luego se recupera el detalle completo. Inspección de Codex y revisión independiente de movimiento. PREPARADO y APTA para demo. No trasladar las autorizaciones a marca, inventario real o publicación.

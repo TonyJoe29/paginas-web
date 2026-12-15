@@ -1,0 +1,74 @@
+{
+  "chromium": "149.0.7827.55",
+  "log": [
+    {
+      "width": 390,
+      "i": 1,
+      "bytes": 471275,
+      "msHastaControl": 390
+    },
+    {
+      "width": 390,
+      "i": 2,
+      "bytes": 590153,
+      "msHastaControl": 448
+    },
+    {
+      "width": 390,
+      "i": 3,
+      "bytes": 382084,
+      "msHastaControl": 394
+    },
+    {
+      "width": 1440,
+      "i": 1,
+      "bytes": 471275,
+      "msHastaControl": 390
+    },
+    {
+      "width": 1440,
+      "i": 2,
+      "bytes": 590153,
+      "msHastaControl": 489
+    },
+    {
+      "width": 1440,
+      "i": 3,
+      "bytes": 382084,
+      "msHastaControl": 406
+    },
+    {
+      "width": 320,
+      "i": 1,
+      "bytes": 471275
+    },
+    {
+      "width": 320,
+      "i": 2,
+      "bytes": 590153
+    },
+    {
+      "width": 320,
+      "i": 3,
+      "bytes": 382084
+    },
+    {
+      "width": 768,
+      "i": 1,
+      "bytes": 471275
+    },
+    {
+      "width": 768,
+      "i": 2,
+      "bytes": 590153
+    },
+    {
+      "width": 768,
+      "i": 3,
+      "bytes": 382084
+    }
+  ],
+  "errors": [],
+  "sinJS": 3,
+  "falloMalla": 3
+}
