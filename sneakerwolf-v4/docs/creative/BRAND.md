@@ -1,0 +1,7 @@
+# Identidad conservada · SW4-B1
+
+El encargo V4 aprueba un refinamiento monocromo, fotográfico y urbano con el logo original. Se conserva el fondo de la firma. Tipografía de sistema sans serif. Los fondos blancos y grises distinguen lectura, fotografía y ayuda. El acento cromático procede de prendas, calzado y cajas. Nombres concretos y etiquetas explícitas de archivo. Evitar urgencia, garantías y novedades sin respaldo.
+
+Posición propuesta por web_brand_strategist V1.0 TRIAL, boutique multimarca de Mazatlán con fotos propias y atención local. Evidencia de contexto en la publicación 1, producto en 17 y 18 y local en 2. La identidad permanece aprobada, las dos propuestas de retícula esperan elección.
+
+[Inventario histórico](PUBLICACIONES.csv), [orígenes](ACTIVOS.csv), [vistas de producto](ACTIVOS-F3.csv) y [tamaños actuales](dimensiones.csv). Se reutilizan los 65 archivos de V3. modelo.jpg corresponde a originales/ig1-1.jpg, publicación 1 de @sneakerwolf_mzt del 24 de enero de 2025. Fotógrafo individual sin identificar. Solo contexto en menú, modelo de espaldas dentro de la tienda, sin enlace a prenda. Permiso declarado por el usuario para demo local. No se redistribuyen imágenes. No se importaron fotos de fabricantes por similitud de producto. La ficha de Trainer usa tres fotogramas de 337 px. El Vulcanized blanco tiene tres fotos de 1440 px de ancho. La campaña se reconsideraría con material de Trainer en mayor resolución.
