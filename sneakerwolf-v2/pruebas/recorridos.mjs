@@ -1,0 +1,145 @@
+import assert from 'node:assert/strict'
+import {baseURL,browser,dir,guardar,pagina,chromium} from './comun.mjs'
+import {mkdtempSync} from 'node:fs'
+import {join} from 'node:path'
+import {tmpdir} from 'node:os'
+const checks=[],medidas=[]
+try{
+ for(const width of [390,1440]){
+  const p=await pagina(width,true,width===390?'reduce':'no-preference')
+  const go=s=>width===390?p.locator(s).first().tap():p.locator(s).first().press('Enter')
+  const act=(a,v)=>go('[data-act="'+a+'"]'+(v===undefined?'':'[data-val="'+v+'"]'))
+  const snap=async name=>{
+   await p.evaluate(()=>Promise.all([...document.images].filter(i=>i.complete&&i.naturalWidth).map(i=>i.decode())))
+   assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),name+' desborde')
+   await p.screenshot({path:dir+'/'+name+width+'.jpg',quality:85,fullPage:true})
+  }
+  await p.goto(baseURL)
+  if(width===390){await act('menu');await go('dialog a[href="#lista-Tenis"]');await p.waitForSelector('#resultados')}
+  await go('.buscar')
+  await p.waitForURL('**/#buscar')
+  await p.waitForSelector('h1:has-text("Buscar")')
+  await p.fill('input[type=search]','ninguno')
+  await p.waitForSelector('#resultados h2')
+  await go('#resultados [data-act=reset]')
+  await p.fill('input[type=search]','Brísa')
+  if(!await p.isVisible('[data-f=color]'))await go('summary')
+  for(const [k,v] of Object.entries({tipo:'Tenis',color:'Azul',precio:'$2,000 o más',orden:'Mayor precio',talla:'26'})){
+   await p.selectOption('[data-f='+k+']',v)
+  }
+  assert.equal(await p.locator('.item').count(),0)
+  await p.selectOption('[data-f=talla]','24')
+  await snap('busqueda')
+  await go('.item');await p.waitForSelector('#ampliar')
+  assert.equal(await p.innerText('[data-act=color][aria-pressed=true]'),'Azul')
+  await act('volver');await p.waitForSelector('#resultados')
+  assert.equal(await p.inputValue('input[type=search]'),'Brísa')
+  await go('.item');await p.waitForSelector('#ampliar')
+  await act('foto',2);await act('zoom');await p.waitForSelector('dialog .zoom');await p.keyboard.press('Escape')
+  await act('foto',0)
+  await snap('ficha')
+  assert(!await p.evaluate(()=>performance.getEntriesByType('resource').some(e=>e.name.includes('malla.png'))))
+  await act('giro')
+  await p.waitForSelector('canvas')
+  const toma=()=>p.evaluate(()=>document.querySelector('canvas').toDataURL().slice(-3000))
+  const initial=await toma()
+  await p.locator('canvas').press('ArrowRight')
+  await p.waitForTimeout(300)
+  assert.notEqual(await toma(),initial)
+  const rect=await p.locator('canvas').boundingBox()
+  await p.mouse.move(rect.x+55,rect.y+80);await p.mouse.down();await p.mouse.move(rect.x+170,rect.y+80,{steps:4});await p.mouse.up()
+  await go('[data-v="3"]');assert.notEqual(await toma(),initial)
+  await go('[data-v="0"]');await go('[data-v="4"]')
+  await go('[data-v="2"]')
+  await snap('visor')
+  medidas.push(await p.evaluate(()=>({ancho:innerWidth,bytes3D:performance.getEntriesByType('resource').filter(e=>/malla.png|noche.webp|ao.webp|normal.webp|visor.js/.test(e.name)).reduce((n,e)=>n+e.encodedBodySize,0),gpu:document.querySelector('canvas').getContext('webgl2').getError()})))
+  await act('cerrar')
+  assert(await p.evaluate(()=>document.activeElement.dataset.act==='giro'))
+  const agotada=p.locator('[data-val="p0-1-2"]')
+  assert(await agotada.isDisabled())
+  await agotada.press('Enter');assert.match(await p.innerText('#stock'),/agotada/)
+  await act('agregar');assert.match(await p.innerText('#stock'),/Elige/)
+  await act('talla','p0-1-0');await act('agregar')
+  await p.waitForSelector('.fila')
+  await act('mas')
+  await p.waitForSelector('[data-act=mas]:disabled')
+  await act('menos');await p.waitForSelector('[data-act=menos]:disabled')
+  await go('main a[href="#catalogo"]')
+  await p.waitForSelector('#resultados');await snap('catalogo')
+  await act('comparar','0-0');await act('comparar','1-0')
+  await p.waitForSelector('.dos');await act('cerrar')
+  await go('a[href="#par-12-0"]');await p.waitForSelector('#ampliar')
+  await act('foto',1);await snap('ropa')
+  await act('talla','p12-0-0');await act('agregar')
+  await p.waitForSelector('.fila:nth-child(2)')
+  await p.reload();await p.waitForSelector('.fila:nth-child(2)')
+  await act('quitar','p12-0-0');await p.waitForSelector('.fila:nth-child(2)',{state:'detached'})
+  await p.goBack();await p.waitForSelector('#ampliar')
+  await act('talla','p12-0-0');await act('agregar');await p.waitForSelector('.fila:nth-child(2)')
+  await snap('bolsa')
+  assert.match(await p.innerText('aside'),/3,840/)
+  await go('aside a');await p.waitForSelector('[data-act=confirmar]')
+  const t=await p.context().newPage()
+  await t.goto(baseURL+'#revisar');await t.waitForSelector('[data-act=confirmar]')
+  await snap('revision')
+  const ticket=await p.evaluate(()=>revision)
+  await act('confirmar');await p.waitForSelector('text=Compra simulada completa')
+  await t.click('[data-act=confirmar]');await t.waitForURL('**/#bolsa')
+  await t.close()
+  await p.evaluate(async ticket=>{await tienda.confirmar(...ticket)},ticket)
+  await p.reload();await p.waitForSelector('text=Compra simulada completa')
+  await snap('pedido')
+  const valida=await p.evaluate(async()=>{
+   const a=(await tienda.leer()).estado
+   let rechazo=false
+   try{await tienda.cambiar('p0-1-0',2)}catch{rechazo=true}
+   return [a.pedidos.length,a.stock['p0-1-0'],a.stock['p12-0-0'],rechazo]
+  })
+  assert.deepEqual(valida,[1,1,1,true])
+  const copia=await p.context().storageState({indexedDB:true})
+  await p.context().close()
+  const nuevo=await browser.newContext({storageState:copia})
+  const paginaNueva=await nuevo.newPage()
+  await paginaNueva.goto(baseURL+'#historial')
+  await paginaNueva.waitForSelector('a[href^="#pedido-"]')
+  await nuevo.close()
+ }
+ const p=await pagina(320)
+ await p.addInitScript(()=>{HTMLCanvasElement.prototype.getContext=()=>null})
+ await p.route('**/a11.webp',r=>r.abort())
+ await p.goto(baseURL+'#par-0-0')
+ await p.click('[data-act=giro]')
+ await p.waitForSelector('dialog p:has-text("Vista estática")')
+ assert(await p.isVisible('dialog img'))
+ await p.keyboard.press('Escape')
+ await p.goto(baseURL+'#par-1-0')
+ await p.waitForSelector('#ampliar span:has-text("Imagen no disponible")')
+ await p.click('.grid .item');await p.waitForSelector('h1:has-text("Chamarra")')
+ await p.click('[data-act=volver]');await p.waitForSelector('h1:has-text("Samba")')
+ await p.click('[data-act=volver]');await p.waitForSelector('h1:has-text("Brisa")')
+ for(const route of ['catalogo','par-12-0','conjuntos','lista-Accesorios']){
+  await p.goto(baseURL+'#'+route)
+  await p.waitForTimeout(150)
+  await p.evaluate(()=>document.documentElement.style.fontSize='200%')
+  assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),route+' 200%')
+ }
+ await p.context().close()
+ checks.push('compra','variantes','stock','duplicado','persistencia','visor','respaldo','teclado','imagen ausente','historial','comparación')
+ const perfil=mkdtempSync(join(tmpdir(),'sw-perfil-'))
+ for(const inicio of [true,false]){
+  const ctx=await chromium.launchPersistentContext(perfil,{viewport:{width:390,height:844}})
+  try{
+   const tab=ctx.pages()[0]
+   await tab.goto(baseURL+'#historial')
+   await tab.waitForSelector('main h1')
+   if(inicio)await tab.evaluate(async()=>{
+    const {estado:s}=await tienda.cambiar('p1-0-0',1)
+    await tienda.confirmar(crypto.randomUUID(),s.revision,239000)
+    await tienda.cambiar('p6-0-0',1)
+   })
+   else assert.deepEqual(await tab.evaluate(()=>[estado.pedidos.length,estado.stock['p1-0-0'],estado.bolsa['p6-0-0']]),[1,1,1])
+  }finally{await ctx.close()}
+ }
+ checks.push('reinicio de Chromium con el mismo perfil')
+ guardar('recorridos',{checks,medidas})
+}finally{await browser.close()}

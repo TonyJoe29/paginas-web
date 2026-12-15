@@ -1,0 +1,33 @@
+{
+  "baseURL": "http://127.0.0.1:55669/",
+  "runId": "7f909d2e-72a7-4ca3-87f7-b585d1acfe66",
+  "fecha": "2026-12-15T15:45:41.799Z",
+  "navegador": "149.0.7827.55",
+  "errores": [],
+  "checks": [
+    "compra",
+    "variantes",
+    "stock",
+    "duplicado",
+    "persistencia",
+    "visor",
+    "respaldo",
+    "teclado",
+    "imagen ausente",
+    "historial",
+    "comparación",
+    "reinicio de Chromium con el mismo perfil"
+  ],
+  "medidas": [
+    {
+      "ancho": 390,
+      "bytes3D": 1544610,
+      "gpu": 0
+    },
+    {
+      "ancho": 1440,
+      "bytes3D": 1544610,
+      "gpu": 0
+    }
+  ]
+}
