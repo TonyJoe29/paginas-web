@@ -1,0 +1,7 @@
+{
+  "modo": "demo-local",
+  "rutas": ["/"],
+  "entradas": ["index.html", "estilo.css", "sitio.js", "fotos", "build.mjs", "server.mjs", "pruebas"],
+  "presupuesto": {"codigo": 60000, "imagen": 240000, "total": 1000000, "lcp": 2500, "cls": 0.1},
+  "recorridos": ["Selección requerida", "Modalidades", "Galería", "Consulta sin envío", "Sin JavaScript"]
+}

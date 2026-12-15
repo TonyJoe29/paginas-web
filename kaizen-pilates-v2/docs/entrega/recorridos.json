@@ -1,0 +1,14 @@
+{
+  "runId": "bff18ecf-047d-46b7-b730-07a26295d17b",
+  "baseURL": "http://127.0.0.1:51897/",
+  "fecha": "2026-12-15T04:55:11.631Z",
+  "navegador": "149.0.7827.55",
+  "errores": [],
+  "checks": [
+    "Selección requerida",
+    "Modalidades",
+    "Galería",
+    "Consulta sin envío",
+    "Sin JavaScript"
+  ]
+}

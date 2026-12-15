@@ -1,0 +1,535 @@
+{
+  "runId": "bff18ecf-047d-46b7-b730-07a26295d17b",
+  "baseURL": "http://127.0.0.1:51897/",
+  "fecha": "2026-12-15T04:55:08.562Z",
+  "navegador": "149.0.7827.55",
+  "errores": [],
+  "paginas": [
+    {
+      "ruta": "/",
+      "width": 1440,
+      "js": true,
+      "ancho": 1440,
+      "lcpMs": 408,
+      "cls": 0
+    },
+    {
+      "ruta": "/",
+      "width": 768,
+      "js": true,
+      "ancho": 768,
+      "lcpMs": 200,
+      "cls": 0
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": true,
+      "ancho": 390,
+      "lcpMs": 200,
+      "cls": 0
+    },
+    {
+      "ruta": "/",
+      "width": 320,
+      "js": true,
+      "ancho": 320,
+      "lcpMs": 168,
+      "cls": 0
+    },
+    {
+      "ruta": "/",
+      "width": 390,
+      "js": false,
+      "ancho": 390
+    }
+  ],
+  "enlaces": [
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#clases",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#inicio",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#estudio",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#ubicacion",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#privada",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#duo",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#ubicacion",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "https://www.google.com/maps/search/?api=1&query=Kaizen+Pilates+Mazatlan&query_place_id=ChIJHUmqJWqrmIYRpmstAVa_GsE",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "tel:+526692303483",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "https://www.instagram.com/kaizen_authenticpilates/",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 1440,
+      "js": true,
+      "href": "#inicio",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#clases",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#inicio",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#estudio",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#ubicacion",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#privada",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#duo",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#ubicacion",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "https://www.google.com/maps/search/?api=1&query=Kaizen+Pilates+Mazatlan&query_place_id=ChIJHUmqJWqrmIYRpmstAVa_GsE",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "tel:+526692303483",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "https://www.instagram.com/kaizen_authenticpilates/",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 768,
+      "js": true,
+      "href": "#inicio",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#clases",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#inicio",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#estudio",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#ubicacion",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#privada",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#duo",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#ubicacion",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "https://www.google.com/maps/search/?api=1&query=Kaizen+Pilates+Mazatlan&query_place_id=ChIJHUmqJWqrmIYRpmstAVa_GsE",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "tel:+526692303483",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "https://www.instagram.com/kaizen_authenticpilates/",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 390,
+      "js": true,
+      "href": "#inicio",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#clases",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#inicio",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#estudio",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#ubicacion",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#privada",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#duo",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#visita",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#ubicacion",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "https://www.google.com/maps/search/?api=1&query=Kaizen+Pilates+Mazatlan&query_place_id=ChIJHUmqJWqrmIYRpmstAVa_GsE",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "tel:+526692303483",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "https://www.instagram.com/kaizen_authenticpilates/",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 320,
+      "js": true,
+      "href": "#inicio",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#clases",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#inicio",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#estudio",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#ubicacion",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#visita",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#privada",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#duo",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#visita",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#ubicacion",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "fotos/pasillo.jpg",
+      "ok": true,
+      "recurso": "/fotos/pasillo.jpg"
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "fotos/sala.jpg",
+      "ok": true,
+      "recurso": "/fotos/sala.jpg"
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "fotos/equipo.jpg",
+      "ok": true,
+      "recurso": "/fotos/equipo.jpg"
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "https://www.google.com/maps/search/?api=1&query=Kaizen+Pilates+Mazatlan&query_place_id=ChIJHUmqJWqrmIYRpmstAVa_GsE",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "tel:+526692303483",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "https://www.instagram.com/kaizen_authenticpilates/",
+      "ok": true,
+      "recurso": null
+    },
+    {
+      "width": 390,
+      "js": false,
+      "href": "#inicio",
+      "ok": true,
+      "recurso": null
+    }
+  ],
+  "interacciones": [
+    {
+      "prueba": "Movimiento reducido",
+      "resultado": {
+        "reduce": true,
+        "activas": [],
+        "fotogramas": 24
+      }
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; form-action 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conoce el estudio Kaizen Pilates en Marina Mazatlán. Explora las clases privadas y en dúo y prepara tu primera visita.">
+  <title>Kaizen Pilates · Clases privadas y en dúo en Mazatlán</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script defer src="sitio.js"></script>
+</head>
+<body>
+<a class="salto" href="#clases">Saltar a las clases</a>
+<header id="inicio">
+  <a class="marca" href="#inicio">Kaizen <i>Pilates</i></a>
+  <nav aria-label="Principal">
+    <a href="#estudio">El estudio</a>
+    <a href="#ubicacion" class="ubicacion">Ubicación</a>
+    <a href="#visita" class="borde">Primera clase <span aria-hidden="true">↘</span></a>
+  </nav>
+</header>
+<main>
+  <section class="portada" aria-labelledby="titulo">
+    <img src="fotos/sala.jpg" width="1200" height="1600" alt="Sala de Kaizen Pilates con aparatos junto a los ventanales" fetchpriority="high">
+    <div>
+      <small>Pilates en Mazatlán</small>
+      <h1 id="titulo">¿Cómo quieres <i>practicar?</i></h1>
+      <div class="opciones">
+        <a href="#privada">Clase privada <span aria-hidden="true">↗</span></a>
+        <a href="#duo">Clase en dúo <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="clases" class="doble" tabindex="-1" aria-label="Modalidades de Pilates">
+    <div>
+      <small>01　 /　 Clases de Pilates</small>
+      <div class="selector" role="group" aria-label="Elige una modalidad">
+        <button data-tipo="privada" aria-controls="individual">Privada</button>
+        <button data-tipo="duo" aria-controls="pareja">En dúo</button>
+      </div>
+      <div aria-live="polite">
+        <article id="individual">
+          <h2 id="privada">Clase <i>privada</i></h2>
+          <p>Practicas de forma individual. Cuéntale a quien te guía qué movimientos conoces y cuáles te gustaría explorar. Los ejercicios se adaptan a tu nivel.</p>
+          <p>Para empezar, pregunta por un horario para una persona.</p>
+        </article>
+        <article id="pareja">
+          <h2 id="duo">Clase <i>en dúo</i></h2>
+          <p>Elige con quién compartir la clase. Pueden contarle al estudio qué experiencia tiene cada persona y qué espera de la práctica.</p>
+          <p>Antes de escribir, elijan un horario que les funcione a ambas.</p>
+        </article>
+      </div>
+      <button id="abrir" class="accion" aria-haspopup="dialog" hidden>Preparar consulta <span aria-hidden="true">↗</span></button>
+      <a href="#visita" class="texto">Qué esperar de tu primera clase ↓</a>
+    </div>
+    <img id="practica" src="fotos/equipo.jpg" alt="Aparatos frente al espejo del estudio" width="1200" height="1600" loading="lazy">
+  </section>
+
+  <section id="estudio" aria-labelledby="sala">
+    <div class="fila">
+      <div><small>02　 /　 Recorrido fotográfico</small><h2 id="sala">El <i>estudio</i></h2></div>
+      <div class="controles" hidden>
+        <button id="anterior" aria-label="Foto anterior" aria-controls="foto">←</button>
+        <button id="siguiente" aria-label="Foto siguiente" aria-controls="foto">→</button>
+      </div>
+    </div>
+    <figure>
+      <img id="foto" src="fotos/recepcion.jpg" width="1200" height="1600" loading="lazy" alt="Mostrador de recepción con el nombre de Kaizen Pilates">
+      <figcaption aria-live="polite" aria-atomic="true">
+        <small id="numero">Kaizen Pilates</small>
+        <h3 id="lugar">La recepción</h3>
+        <p id="detalle">El nombre de Kaizen sobre el mostrador te ayuda a reconocer el estudio al llegar.</p>
+        <a href="#ubicacion" class="texto">Cómo llegar ↓</a>
+      </figcaption>
+    </figure>
+    <noscript><p><a href="fotos/pasillo.jpg">Ver los casilleros</a> · <a href="fotos/sala.jpg">Ver la sala</a> · <a href="fotos/equipo.jpg">Ver los aparatos</a></p></noscript>
+  </section>
+
+  <section id="visita" class="doble" aria-labelledby="primera">
+    <div><small>03　 /　 Antes de ir</small><h2 id="primera">Tu primera <i>clase</i></h2>
+      <p>Puedes empezar sin experiencia. En tu primera sesión, quien te guía observa cómo te mueves y adapta los ejercicios a tu nivel.</p>
+    </div>
+    <div>
+      <details open><summary>¿Cómo elijo una clase?</summary>
+        <p>Si quieres practicar de forma individual, elige privada. Si ya tienes con quién ir, consulta por una clase en dúo.</p>
+      </details>
+      <details><summary>¿Qué necesito llevar?</summary>
+        <p>Antes de salir, pregunta al estudio por la ropa, los calcetines y cualquier material que necesites para tu sesión.</p>
+      </details>
+      <details><summary>¿Cómo confirmo mi visita?</summary>
+        <p>Consulta directamente con Kaizen el precio, la duración, la hora y el acceso al local. Espera su confirmación antes de ir.</p>
+      </details>
+      <button class="accion consulta" hidden aria-haspopup="dialog">Preparar consulta <span aria-hidden="true">↗</span></button>
+      <p class="nota">Demo local. Puedes preparar un mensaje sin enviarlo ni reservar.</p>
+      <noscript><p>Ejemplo de consulta para el estudio. «Hola, me gustaría probar Pilates. ¿Qué horarios tienen y qué necesito llevar?»</p></noscript>
+    </div>
+  </section>
+</main>
+<footer id="ubicacion">
+  <small>04　 /　 Ubicación y contacto</small>
+  <div class="fila">
+    <div><h2>Marina <i>Mazatlán</i></h2>
+      <address>Plaza Encanto Business Center<br>Av. Carlos Canseco 6052, Marina Mazatlán<br>82103 Mazatlán, Sinaloa</address>
+      <a class="texto" href="https://www.google.com/maps/search/?api=1&amp;query=Kaizen+Pilates+Mazatlan&amp;query_place_id=ChIJHUmqJWqrmIYRpmstAVa_GsE" rel="noreferrer">Abrir en Google Maps ↗</a>
+    </div>
+    <div class="contacto">
+      <a href="tel:+526692303483">669 230 3483</a>
+      <a href="https://www.instagram.com/kaizen_authenticpilates/" rel="noreferrer">@kaizen_authenticpilates ↗</a>
+      <a href="#inicio">Volver al inicio ↑</a>
+    </div>
+  </div>
+  <p class="nota">Fotografías de Kaizen Pilates · Junio de 2024. Demostración local sin reservas ni envíos.</p>
+</footer>
+
+<dialog aria-labelledby="consulta">
+  <button id="cerrar" aria-label="Cerrar consulta">×</button>
+  <small>Vista previa local</small>
+  <h2 id="consulta">Tu <i>consulta</i></h2>
+  <div id="eleccion">
+    <fieldset><legend>¿Qué clase te interesa?</legend>
+      <label><input type="radio" name="tipo" value="privada"> Privada</label>
+      <label><input type="radio" name="tipo" value="duo"> En dúo</label>
+    </fieldset>
+    <p id="error" role="alert"></p>
+    <button id="preparar" class="accion">Preparar mensaje →</button>
+  </div>
+  <div id="borrador" hidden>
+    <label for="mensaje">Revisa y edita tu mensaje</label>
+    <p id="aviso" role="status"></p>
+    <textarea id="mensaje" rows="6" autocomplete="off" spellcheck="false" aria-describedby="aviso"></textarea>
+    <button id="editar" class="texto">← Cambiar modalidad</button>
+  </div>
+  <p class="nota">No se envía nada. El texto se borra al cerrar esta ventana. Solo el estudio puede confirmar tu lugar.</p>
+</dialog>
+</body></html>

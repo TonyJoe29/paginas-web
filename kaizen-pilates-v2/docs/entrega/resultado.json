@@ -1,0 +1,24 @@
+{
+  "sitio": "kaizen-pilates-v2",
+  "runId": "bff18ecf-047d-46b7-b730-07a26295d17b",
+  "inicio": "2026-12-15T04:55:01.032Z",
+  "node": "v22.12.0",
+  "estado": "controles automáticos superados",
+  "fase": "evidencia",
+  "revision": "8f330fc",
+  "huella": "c103abdc0cd7c9ecf7c2d2dda743bf4371eb3906e19a6b3327b2d666c592e474",
+  "paquete": {
+    "archivos": 7,
+    "codigo": 11152,
+    "imagen": 225140
+  },
+  "mediciones": {
+    "vistas": 5,
+    "recorridos": 5,
+    "enlaces": 68,
+    "lcpMax": 408,
+    "clsMax": 0
+  },
+  "navegador": "149.0.7827.55",
+  "fin": "2026-12-15T04:55:11.754Z"
+}

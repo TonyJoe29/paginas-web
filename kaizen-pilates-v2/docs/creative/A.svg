@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" font-family="Arial" fill="#103d40">
+<title>Kaizen Pilates · Primera visita · Estudio tipográfico conceptual</title>
+<rect width="1200" height="760" fill="#f5f8f6"/>
+<g font-size="17" letter-spacing="2"><text x="48" y="52">KAIZEN PILATES  /  MAZATLÁN</text><text x="1152" text-anchor="end" y="52">MARCA 01   ·   PROPUESTA A</text></g>
+<path d="M48 80H1152M48 596H1152" stroke="currentColor" color="#103d40"/>
+<rect x="717" y="110" width="435" height="456" fill="#103d40"/>
+<g fill="none" stroke="#a7efe0" stroke-width="2"><path d="M754 532V320a179 170 0 0 1 358 0 V532"/><path d="M766 532V328a168 162 0 0 1 336 0 V532"/><path d="M778 532V336a157 154 0 0 1 314 0 V532"/><path d="M790 532V344a146 146 0 0 1 292 0 V532"/><path d="M802 532V352a135 138 0 0 1 270 0 V532"/><path d="M814 532V360a124 130 0 0 1 248 0 V532"/><path d="M826 532V368a113 122 0 0 1 226 0 V532"/><path d="M838 532V376a102 114 0 0 1 204 0 V532"/><path d="M850 532V384a91 106 0 0 1 182 0 V532"/><path d="M862 532V392a80 98 0 0 1 160 0 V532"/><path d="M874 532V400a69 90 0 0 1 138 0 V532"/><path d="M886 532V408a58 82 0 0 1 116 0 V532"/><path d="M898 532V416a47 74 0 0 1 94 0 V532"/><path d="M910 532V424a36 66 0 0 1 72 0 V532"/><path d="M922 532V432a25 58 0 0 1 50 0 V532"/><path d="M934 532V440a14 50 0 0 1 28 0 V532"/></g>
+<circle cx="933" cy="415" r="20" fill="#ff8765"/>
+<g font-family="Corbel, Arial" font-weight="bold" font-size="122" letter-spacing="-6"><text x="43" y="227">Tu primera</text><text x="43" y="347">visita.</text></g>
+<circle cx="58" cy="408" r="10" fill="#ff8765"/><path d="M80 408H645" stroke="#103d40"/>
+<g font-size="32"><text x="48" y="479">¿Cómo llego al estudio?</text><text x="48" y="525">¿Qué necesito para empezar?</text></g>
+<text x="48" y="652" font-size="26">Corbel Bold   +   Arial</text>
+<text x="48" y="703" font-size="18">Orientación   /   Claridad   /   Cercanía</text>
+<rect x="572" y="630" width="143" height="55" fill="#103D40" stroke="#103d40" stroke-width=".5"/><text x="572" y="716" font-size="16">#103D40</text><rect x="717" y="630" width="143" height="55" fill="#A7EFE0" stroke="#103d40" stroke-width=".5"/><text x="717" y="716" font-size="16">#A7EFE0</text><rect x="862" y="630" width="143" height="55" fill="#FF8765" stroke="#103d40" stroke-width=".5"/><text x="862" y="716" font-size="16">#FF8765</text><rect x="1007" y="630" width="143" height="55" fill="#F5F8F6" stroke="#103d40" stroke-width=".5"/><text x="1007" y="716" font-size="16">#F5F8F6</text>
+</svg>

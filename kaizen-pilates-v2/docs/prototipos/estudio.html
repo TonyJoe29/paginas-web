@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kaizen Pilates · Prueba de dirección</title>
+<link rel="stylesheet" href="prueba.css">
+<body>
+<noscript>Kaizen Pilates · Plaza Encanto, Av. Carlos Canseco 6052, Marina Mazatlán. Puedes consultar por una clase privada o en dúo. Esta prueba local requiere JavaScript para cambiar de vista. No envía mensajes.</noscript>
+<div id="vista"></div>
+<dialog aria-labelledby="titulo">
+<button class="cerrar" aria-label="Cerrar consulta">×</button>
+<small>Kaizen Pilates · Demostración</small>
+<h2 id="titulo">Tu primera <i>clase</i></h2>
+<p>Puedes empezar sin experiencia. En la primera sesión, quien te guía observa cómo te mueves y adapta los ejercicios a tu nivel.</p>
+<form>
+<fieldset><legend>¿Qué clase te interesa?</legend>
+<label><input type="radio" name="tipo" value="privada"> Privada</label>
+<label><input type="radio" name="tipo" value="en dúo"> En dúo</label></fieldset>
+<p id="error" role="alert"></p>
+<button class="accion">Preparar consulta <span>→</span></button>
+</form>
+<section hidden><label for="mensaje">Puedes editar tu consulta</label><textarea id="mensaje" rows="5"></textarea><button id="editar">← Cambiar modalidad</button></section>
+<p class="nota">Vista previa local. No se envía ningún mensaje ni se reserva un lugar.</p>
+</dialog>
+<script src="prueba.js"></script>
+</body></html>
