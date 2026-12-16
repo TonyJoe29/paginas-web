@@ -1,0 +1,66 @@
+**Entrega vigente** · [35 productos con 167 fotos oficiales](SELECCION.md). Se mantienen ocho fichas y se incorporan 27 sustituciones de demostración. Los informes anteriores documentan la selección histórica.
+
+**Actualización vigente** · [Cruce del archivo corregido](COTEJO-SKU.md). 8 productos con 44 fotografías de fabricante y 27 pendientes. Autorización para demo local. Las cifras y decisiones anteriores se conservan como historial.
+
+# Cobertura de fabricantes · 15 de diciembre de 2026
+
+35 fichas. 7 con 35 vistas locales (20 % de las fichas), 28 sin foto, incluidas las 16 prendas. Cero incorporaciones nuevas. Se revisaron las imágenes locales en [hoja de contacto privada](../validacion/final/medios.jpg) y su correspondencia con el [inventario de origen, URL de cada archivo y SHA-256](FABRICANTES.csv). El logo original queda fuera del recuento.
+
+## Cruce posterior con PENDIENTES_SKU.xlsx
+
+Las 28 filas coinciden en identificador, marca, modelo y color. La hoja no contiene fotografías ni licencias. Las referencias de reventa solo orientan la búsqueda. Los resultados de este cruce sustituyen el diagnóstico inicial para los siguientes registros.
+
+| ID | Evidencia y decisión |
+|---|---|
+| co | 163862C confirmado como Chuck 70 en [Nike SNKRS](https://www.nike.com/launch/t/na-converse-7-1), código completo 163862C-102. Coinciden las franjas y el acento naranja. Acceso manual a las fotos en Nike. Falta permiso para incorporarlas. |
+| y | ID4133 Azure declarado en la hoja. Búsqueda sin foto verificable en los dominios regionales de adidas. Se muestra la referencia aportada. |
+| jr | [Nike SNKRS Japón](https://www.nike.com/jp/launch/t/air-jordan-1-black-white-sail-gym-red-snkrs-pass-jp) muestra logotipo rojo para 555088-061. El par registrado lo tiene negro. Solicitar foto de etiqueta. |
+| j | [Nike 861428-007](https://www.nike.com/jp/launch/t/air-jordan-1-black-metallic-gold-white) frente a 861428-001. No asignar ninguno sin verificar la etiqueta y el patrón de paneles. |
+| s | EF2905 y EF2367, reflectancia sin determinar. El código en un documento promocional no identifica el par fotografiado. |
+| ab | White/Pink/Dusty Blue es una pista sin SKU. No se acreditó la edición en Axel Arigato. |
+
+Las otras 22 filas tampoco traen SKU. Los códigos no alteran los identificadores por talla, precios, disponibilidad ni pedidos. Las pruebas comprueban la búsqueda de ambos modelos y excluyen de los resultados los códigos ambiguos o incompatibles. [Cotejo privado](../validacion/final/nike-sku.jpg).
+
+## Búsqueda inicial
+
+Se buscó cada variante en el dominio de la marca, con otra consulta de contexto añadiendo «lookbook campaign model detail back fit» para buscar modelo, detalle, ángulos y campaña además de estudio. La tabla registra búsquedas y una pista devuelta por el índice, incluso cuando era insuficiente. Un enlace de búsqueda no acredita coincidencia, licencia ni inspección de toda la galería. Los códigos buscados son hipótesis donde faltan referencias de etiqueta.
+
+**Uso** · Las siete series existentes permanecen como referencia privada local sin permiso de publicación confirmado. Ninguna de las demás tiene coincidencia y permiso acreditados. Para las 28 pendientes solicitar foto de etiqueta o SKU del fabricante, edición, color, archivos oficiales de frente, reverso y detalle, más foto en uso para ropa, y permiso escrito que cubra el uso previsto y modelos. Para difusión también hace falta autorización de las siete series y del logo. No se atribuyen prendas al modelo de Nike.
+
+| ID | Pieza y color | Vistas | Búsqueda y resultado del fabricante | Decisión |
+|---|---|---:|---|---|
+| e | Fear of God · Essentials · Café oscuro | 0 | [site:fearofgod.com essentials dark brown tee 2022](https://fearofgod.com/products/essentials-fitted-short-sleeve-tee-125sp267592fw-brown)<br>site:fearofgod.com "dark brown" essentials tee chest logo relaxed fall 2022 | Rib Fitted tiene otro corte y manga |
+| ot | Off-White · Caravaggio · Blanco | 0 | [site:off---white.com Caravaggio arrows white T shirt](https://www.off---white.com/en-ar/men/clothing/t-shirts/tape-mercy-regular-t-shirt-44MAA16MF26J00I100.html)<br>site:off---white.com "Caravaggio" white tee off-white arrows cotton back | Tape Mercy no acredita el gráfico Caravaggio |
+| a | Anti Social Social Club · Same But Different · Marfil | 0 | [site:antisocialsocialclub.com Same But Different premium tee cream logo](https://www.antisocialsocialclub.com/blogs/lookbook)<br>site:antisocialsocialclub.com "same but different" tee premium tonal | El lookbook no confirma gráfico tonal marfil |
+| ve | Versace · Greca Logo · Negro | 0 | [site:versace.com Greca logo tee black horizontal logo](https://www.versace.com/row/en/men/clothing/activewear/greca-gym-top/1004079-A232185_AM3_54_A80G__.html)<br>site:versace.com "Greca Logo T-Shirt" black white | Greca deportiva sin el mismo logotipo frontal |
+| ca | Off-White · Caravaggio · Negro | 0 | [site:off---white.com Caravaggio black arrow tee slim](https://www.off---white.com/it-it/uomo/abbigliamento/t-shirts/t-shirt-small-arrow-slim-511200189733884.html)<br>site:off---white.com "Caravaggio" arrows back black tee 2023 | Tape Mercy y otras flechas sin la espalda correcta |
+| cm | Calvin Klein · Multi Graphic · Negro | 0 | [site:calvinklein.com multi graphic Calvin Klein Jeans black tee](https://japan.calvinklein.com/shop/item/4RH800G/)<br>site:calvinklein.com "multi graphic" tee black Calvin Klein | Lavado y gráfico de la edición japonesa sin confirmar |
+| db | Dolce & Gabbana · Bikini Logo Print · Negro | 0 | [site:dolcegabbana.com bikini logo elastic band black DG monogram 2023](https://www.dolcegabbana.com/es-mx/moda/mujer/prendas-de-vestir/moda-bano/bikini-de-triangulo-acolchado-con-estampado-del-logotipo-dg-imprima-O8A54JON02AHNVAW.html)<br>site:dolcegabbana.com "bikini" logo elastic logo band triangle black white | Triángulo con logotipo DG sin la banda y el estampado correctos |
+| ck | Calvin Klein · Logo · Beige | 0 | [site:calvinklein.mx mujer monograma CK beige playera](https://www.calvinklein.mx/ropa/playeras)<br>site:calvinklein.mx "playera" "mujer beige" monograma manga corta mujer | La oferta beige consultada no verifica el corte de mujer |
+| as | Anti Social Social Club · Gráfico floral · Gris y rosa | 0 | [site:antisocialsocialclub.com grey floral tee pink 2023 flower](https://www.antisocialsocialclub.com/products/assc-x-eagles-blossom-t-shirt)<br>site:antisocialsocialclub.com flower pink grey tie dye shirt 2023 | Edición deportiva sin confirmar el gráfico floral |
+| sp | Supreme · Flags · Rojo y negro | 0 | [site:supreme.com flags striped red black long sleeve tee](https://us.supreme.com/pages/sizing)<br>site:supreme.com "Flags" "L/S Tee" flags stripe | Tabla de tallas sin foto de la edición a rayas |
+| ax | Armani Exchange · Graphic Logo · Negro | 0 | [site:armani.com armani exchange black large AX white graphic logo tee icon](https://www.armani.com/en-us/armani-exchange/man/clothing/t-shirts/logo/)<br>site:armani.com "Cotton jersey crewneck t-shirt with printed logo ICON" black men | Posible ICON XM000363-AF12308-UC001. Validar etiqueta y gráfico de la edición |
+| su | Supreme · Body Snatchers · Rosa | 0 | [site:supreme.com body snatchers tee pink 2023](https://us.supreme.com/pages/sizing)<br>site:supreme.com "Body Snatchers" Tee | Tabla de tallas sin gráfica rosa verificable |
+| ft | Fear of God · Essentials Private Collection · Negro | 0 | [site:fearofgod.com Essentials private collection black oversized 2023](https://fearofgod.com/en-tt/products/essentials-186sp254420f-oxford-shirt-jet-black)<br>site:fearofgod.com "private collection" 2023 essentials tee short sleeve black | Oxford no acredita camiseta ni temporada |
+| od | Off-White · Wave Diag · Negro | 0 | [site:off---white.com wave diag tee black tonal](https://www.off---white.com/de-de/special-categories/special-selection/scribble-diag-jersey-set-44B2X007S26J001100.html)<br>site:off---white.com "wave diag" tee shirt black | Scribble Diag no verifica las ondas tonales |
+| ao | Anti Social Social Club · Omikase · Negro | 0 | [site:antisocialsocialclub.com omakase tee black 2023](https://www.antisocialsocialclub.com/blogs/lookbook)<br>site:antisocialsocialclub.com "omikase" tee black OR "omakase" tee | Lookbook sin reproducción verificable del gráfico rojo |
+| ap | AAPE by A Bathing Ape · Playera gráfica · Blanco | 0 | [site:aape.jp white tee purple neon ape 2023](https://aape.jp/category/B708/105042488.html)<br>site:aape.jp "2023" t-shirt white purple Neon print | La básica no confirma el gráfico multicolor |
+| j | Jordan · Jordan 1 Black Patent Gold · Negro, blanco y dorado | 0 | [site:nike.com Jordan 1 black patent gold metallic white gold swoosh](https://www.nike.com/launch/t/air-jordan-11-retro-low-white-metallic-gold) | Resultado Jordan 11, sin confirmar los paneles dorados del 1 |
+| v | VEJA · Campo · Blanco y negro | 4 | [site:veja-store.com.br campo CP0501537 branco preto](https://www.veja-store.com.br/p/campo-leather-white-black-CP0501537.html) | CP0501537 · Estudio, ángulos y uso |
+| y | Yeezy · Slide · Azul | 0 | [site:adidas.com yeezy slide azure ID4133](https://www.adidas.com/us/blog/how-to-choose-slides-finding-the-right-pair-for-you) | Guía de sandalias sin confirmar el azul |
+| ow | Off-White · Vulcanized · Blanco y negro | 0 | [site:off---white.com vulcanized low white stripes black 2023 canvas](https://www.off---white.com/en-us/women/shoes/sneakers/vulcanized-low-canvas-sneakers-OWIA288C99FAB0030110.html) | Sin coincidencia de franjas y base blanca |
+| s | Yeezy · 350 V2 Static · Blanco y gris | 0 | [site:adidas.com yeezy boost 350 v2 static EF2905](https://brand.assets.adidas.com/image/upload/v1731087264/TYC_FLASH_SALE_1111_b401d6fd10.pdf#page=15) | Material promocional sin vistas de Static verificables |
+| lv | Louis Vuitton · Trainer · Blanco y negro | 0 | [site:louisvuitton.com monogram Trainer 1A9JG6 black white](https://uk.louisvuitton.com/eng-gb/products/lv-trainers-nvprod3150035v/1A9JG6) | Candidato 1A9JG6 negro en índice. Falta cotejar referencia y paneles con la tienda |
+| co | Converse × Off-White · Caña alta · Blanco y negro | 0 | [site:converse.com Off White 163862C chuck 70 white](https://www.converse.com/shop/p/chuck-70-canvas-unisex-low-top-shoe/A09557F_040.html) | Chuck 70 sin acreditar la colaboración exacta |
+| ab | Axel Arigato · Clean 90 Triple Bird · Blanco y rosa | 0 | [site:axelarigato.com clean 90 triple bird women white pink](https://axelarigato.com/women/footwear/clean-90/clean-90-triple-b-bird-sneaker-f1741001) | Otra variante, sin rosa confirmado |
+| aa | Axel Arigato · Triple Clean 90 · Blanco y naranja | 0 | [site:axelarigato.com clean 90 triple white orange](https://axelarigato.com/clean90-10years) | Aniversario Clean 90 sin confirmar la variante Triple naranja |
+| ob | Off-White · Vulcanized · Negro | 0 | [site:off---white.com vulcanized low black stripe 2023 canvas](https://www.off---white.com/en-pe/women/shoes/sneakers/vulcanized-low-canvas-sneakers-OWIA288C99FAB0030110.html) | Sin coincidencia de franjas y base negra |
+| cg | Comme des Garçons × Converse · Play · Gris | 1 | [site:converse.com.br chuck 70 play cinza CI10580003](https://converse.com.br/converse-x-comme-des-garcons-play-chuck-70-cano-alto-grande-ci10580003-cinza) | CI10580003 · Solo lateral |
+| cl | Comme des Garçons × Converse · Play · Marfil | 8 | [site:converse.com.mx A08792C bota hueso](https://converse.com.mx/tenis-tipo-bota-hueso-converse-x-cdg-chuck-70-unisex-de-lona-a08792c.html) | A08792C · Estudio, ángulos y detalles |
+| cn | Comme des Garçons × Converse · Play · Negro | 8 | [site:converse.com.mx A08791C bota CDG](https://converse.com.mx/tenis-tipo-bota-negros-converse-x-cdg-chuck-70-unisex-de-lona-a08791c.html) | A08791C · Estudio, ángulos y detalles |
+| os | Off-White · Logo Slides · Negro | 0 | [site:off---white.com logo slide black OFF open toe](https://www.off---white.com/en-hr/collaborations/zellerfeld/) | Bookish con otro logo |
+| jr | Jordan · Air Jordan 1 Gym Red · Negro, blanco y rojo | 0 | [site:nike.com BQ6472-061 black gym red sail jordan 1](https://www.nike.com/t/air-jordan-1-mid-womens-shoes-TB9sVQ/BQ6472-160) | Otra combinación lleva el logotipo rojo |
+| vb | VEJA · Campo · Blanco y azul | 4 | [site:veja-store.com.br CP0503121 branco california](https://www.veja-store.com.br/p/campo-leather-white-california-CP0503121.html) | CP0503121 · Estudio, ángulos y uso |
+| fe | Ferragamo · Aretes Gancini · Dorado | 0 | [site:ferragamo.com gancini gold stud crystal earrings 696574](https://www.ferragamo.com/shop/eu/en-ch/women/jewellery/jewellery-bijoux/stud-stras12-696574--24) | Gancini en varios tamaños, falta referencia y acabado |
+| np | Nike · Dunk Low Panda · Blanco y negro | 5 | [site:nike.com DD1391-100 panda dunk low](https://www.nike.com/gb/t/dunk-low-retro-mens-shoe-2KiB7FF2/DD1391-100) | DD1391-100 · Estudio, detalle, suela y modelo de cuerpo entero. Archivo |
+| rt | Nike SB · Dunk Low × Run the Jewels · Azul y rosa | 5 | [site:nikesb.com Run the jewels SB dunk low blue](https://www.nikesb.com/the-vault/sail-box-era/run-the-jewels) | Nike SB · Estudio, ángulos y detalle. Archivo |

@@ -1,6 +1,12 @@
+**Entrega vigente** · [35 productos con 167 fotos oficiales](docs/creative/SELECCION.md). Se mantienen ocho fichas y se incorporan 27 sustituciones de demostración. Los informes anteriores documentan la selección histórica.
+
+[Cierre de V4](docs/creative/CIERRE.md) · [Comparador privado](cierre.html) · [Cobertura de fotos](docs/creative/COTEJO-SKU.md)
+
 # Sneakerwolf V4 · Página doble
 
 Demo local de compra para cliente, sobre la versión 546ee1a. Abrir [la tienda](http://127.0.0.1:8175/) o [comparar V3 y V4](comparar.html).
+
+En Windows, con Node.js y los medios locales presentes, haz doble clic en «Abrir Sneakerwolf.cmd» para iniciar el servidor y abrir el catálogo. Repite después de reiniciar el equipo.
 
 Desde sneakerwolf-v4 con Node 22.12 y los medios locales presentes
 

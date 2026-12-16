@@ -15,6 +15,7 @@ try {
       }).observe({type:'layout-shift',buffered:true})
     })
     await p.goto(baseURL,{waitUntil:'networkidle'})
+    if(js) await p.waitForFunction(()=>window.medida.lcpMs>0,null,{timeout:3000})
     const info=await p.evaluate(()=>({
       ancho:document.documentElement.scrollWidth,...window.medida,
       bytes:performance.getEntries().filter(e=>['navigation','resource'].includes(e.entryType))

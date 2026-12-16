@@ -1,3 +1,9 @@
+**Entrega vigente** · [35 productos con 167 fotos oficiales](SELECCION.md). Se mantienen ocho fichas y se incorporan 27 sustituciones de demostración. Los informes anteriores documentan la selección histórica.
+
+## Ajuste final de la dirección A
+
+[Decisiones vigentes](CIERRE.md). Retícula de doce columnas con fotografía de producto y contexto, dos columnas móviles y comparación uniforme. Campaña, calzado, ropa y accesorios. El índice de tarjetas mantiene accesibles las piezas sin foto.
+
 # Página doble · SW4-F2
 
 La decisión humana seleccionó A completa. Una fotografía amplia sostiene la lectura del par negro. El marfil y una ampliación de la insignia ocupan la columna derecha. En móvil el negro antecede al díptico. Los tres enlaces conservan el color correspondiente. La campaña cambia a Converse porque el Vulcanized oficial consultado presenta otra suela.

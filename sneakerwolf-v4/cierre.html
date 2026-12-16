@@ -1,0 +1,16 @@
+<!doctype html><html lang="es-MX"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sneakerwolf V4 · Revisión local</title>
+<style>body{font:16px/1.45 system-ui;margin:2vw;background:#eee;color:#171717}header{position:sticky;top:0;background:#eee;padding:10px 0}select{font:inherit;padding:10px}section{display:grid;grid-template-columns:1fr 1fr;gap:1vw}img{width:100%;max-width:var(--w);display:block}h1{font-size:24px}</style>
+<h1>Sneakerwolf V4 · Revisión privada</h1>
+<header><label>Ancho <select><option>1440</option><option>768</option><option>390</option></select></label> px · Antes / Después · Abre cada imagen para verla completa</header>
+<main></main><script>
+const ancho=document.querySelector('select')
+function ver(){
+ document.body.style.setProperty('--w',ancho.value+'px')
+ document.querySelector('main').innerHTML=Object.entries({inicio:'Portada',calzado:'Calzado',ropa:'Ropa',catalogo:'Catálogo',orden:'Precio ascendente','pieza-cn':'Converse Play','pieza-a':'Playera sustituida · antes y después'}).map(([k,n])=>'<h2>'+n+'</h2><section>'+['actual','completo'].map((dir,i)=>{
+ const src='docs/validacion/'+dir+'/'+ancho.value+(i&&k==='pieza-a'?'pieza-xa':k)+'.jpg'
+ return '<a href="'+src+'"><img src="'+src+'" alt="'+n+(i?' después':' antes')+'"></a>'
+}).join('')+'</section>').join('')
+}
+ancho.onchange=ver
+ver()
+</script></html>

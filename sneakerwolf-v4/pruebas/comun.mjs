@@ -41,6 +41,9 @@ export async function pagina(width, js=true, reducedMotion='no-preference') {
   })
   const p = await context.newPage()
   p.setDefaultTimeout(15000)
+  p.on('console',m=>{
+    if(m.type()==='error'&&!(m.location().url.endsWith('/cn-0.webp')&&m.text().includes('ERR_FAILED')))errores.push(m.text())
+  })
   p.on('pageerror',e=>errores.push(e.message))
   p.on('response',r=>{if(!r.ok())errores.push(r.status()+' '+r.url())})
   return p

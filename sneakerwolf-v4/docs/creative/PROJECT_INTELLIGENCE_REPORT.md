@@ -1,3 +1,9 @@
+**Entrega vigente** · [35 productos con 167 fotos oficiales](SELECCION.md). Se mantienen ocho fichas y se incorporan 27 sustituciones de demostración. Los informes anteriores documentan la selección histórica.
+
+**Actualización vigente** · [Cruce del archivo corregido](COTEJO-SKU.md). 8 productos con 44 fotografías de fabricante y 27 pendientes. Autorización para demo local. Las cifras y decisiones anteriores se conservan como historial.
+
+[Actualización final de V4 y evidencia](CIERRE.md) · [Aprendizajes](LECCIONES.md). El informe previo se conserva como antecedente.
+
 # Sneakerwolf V4 · Informe de proyecto · 15 diciembre 2026
 
 Entrega local SW4-F2. [Diseño aprobado](DESIGN.md) · [Comparación](../../comparar.html) · [Pantallas](../validacion/f2.jpg) · [Resultado](../validacion/entrega/resultado.json) · [Evidencia de recorridos](../validacion/entrega/recorridos.json)

@@ -7,10 +7,10 @@ const envio=(n,m)=>m==='local'?0:m==='expres'?24900:m==='normal'?(n>=250000?0:14
 const modos={local:'Recoger en Mazatlán · 1–2 días hábiles',normal:'Nacional · 3–6 días hábiles',expres:'Exprés · 1–3 días hábiles'}
 const url=()=>location.hash.slice(1)||'inicio'
 const normal=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim()
-const nombre=p=>p.id==='j'?p.nombre:p.marca+' '+p.nombre
+const nombre=p=>p.nombre.startsWith(p.marca+' ')?p.nombre:p.marca+' '+p.nombre
 const img=(id,n=0,lazy=false)=>fotos[id]?`<img class="foto" width="640" height="640" ${lazy?"data-src":"src"}="medios/${fotos[id][n]}" alt="${nombre(por(id))} · ${por(id).color} · Vista ${Number(n)+1}">`:""
 const link=(u,t)=>`<a class="cta" href="#${u}">${t} <span aria-hidden="true">↗</span></a>`
-const muestrario=()=>`<div class="nota">Archivo de tienda · Precios y stock simulados</div>`
+const muestrario=()=>`<div class="avisoFoto">Precios y stock simulados</div>`
 const logo='<a href="#inicio" class="firma"><img src="medios/perfil.jpg" width="75" height="75" alt="Sneakerwolf MZT · Inicio"></a>'
 let estado,talla=0,seleccion=0,filtro='',busca='',metodo=sessionStorage.getItem('sw4-entrega')||'normal',par,revision,origen='',timer,ocupado=false,orden='',color='',marca=''
 const unidad=t=>Number(t)?t+" cm":t
@@ -26,28 +26,28 @@ function elegir(p){
  <p class="stock" role="status">${seleccion?'Talla elegida · '+unidad(seleccion):'Las tallas tachadas no están disponibles.'}</p>
  <button data-accion="agregar" class="cta">Agregar a la bolsa <span>＋</span></button></div>`
 }
-let soloFoto=false
-function limpiarFiltros(){ultimaRuta='';soloFoto=false;talla=0;filtro=busca=color=marca=orden=''}
+let soloVenta=false
+function limpiarFiltros(){ultimaRuta='';soloVenta=false;talla=0;filtro=busca=color=marca=orden=''}
 function resultados(){
- const list=pares.filter(p=>(!soloFoto||p.vistas)&&(!color||p.color===color)&&(!marca||p.marca===marca)&&(!filtro||filtro===p.categoria)&&(!talla||disponible(p,talla))&&normal(busca).split(/\s+/).every(x=>normal(nombre(p)+' '+p.color+' '+p.categoria+' '+p.marca).includes(x)))
+ const list=pares.filter(p=>(!soloVenta||!p.archivo&&p.tallas.some(t=>disponible(p,t)))&&(!color||p.color===color)&&(!marca||p.marca===marca)&&(!filtro||filtro===p.categoria)&&(!talla||disponible(p,talla))&&normal(busca).split(/\s+/).every(x=>normal([nombre(p),p.color,p.categoria,p.marca,p.referencia?.codigo,p.referencia?.edicion].join(' ')).includes(x)))
  if(!list.length)return '<h2>Sin resultados</h2><button class="cta" data-accion="reset">Ver todo</button>'
- list.sort((a,b)=>Number(a.archivo)-Number(b.archivo)||(orden?(a.precio-b.precio)*(orden==='menor'?1:-1):0))
- return mosaico(list,!!orden)
+ list.sort((a,b)=>Number(a.archivo)-Number(b.archivo)||(orden?(a.precio-b.precio)*(orden.startsWith('menor')?1:-1):0))
+ return mosaico(list)
 }
 function catalogo(){
- main.innerHTML=`<section class="catalogo"><h1>${url()==='buscar'?'Buscar':'Catálogo'}</h1><div class="filtros">${modo()}
- <input type="search" aria-label="Buscar modelo, marca o color" placeholder="Buscar modelo, marca o color">
+ main.innerHTML=`<section class="catalogo"><h1>${url()==='buscar'?'Buscar':'Catálogo'}</h1>${modo()}<p class="avisoFoto">Selección de demostración · Precios y stock simulados</p><div class="filtros">
+ <input type="search" aria-label="Buscar modelo, marca, color o SKU" placeholder="Buscar modelo, marca, color o SKU">
  <select id="categoria" aria-label="Categoría"><option value="">Categoría</option>${categorias.map(c=>`<option>${c}</option>`).join("")}</select>
  <select id="medida" aria-label="Talla"><option value="">Talla</option>${tallas.map(x=>`<option value="${x}">${unidad(x)}</option>`).join('')}</select>
  <details class="extras" ${color||marca||orden?"open":""}><summary>Más filtros y orden</summary><select id="color" aria-label="Color"><option value="">Color</option>${[...new Set(pares.map(p=>p.color))].map(c=>`<option>${c}</option>`).join('')}</select>
  <select id="marca" aria-label="Marca"><option value="">Marca</option>${[...new Set(pares.map(p=>p.marca))].map(c=>`<option>${c}</option>`).join('')}</select>
  <select id="orden" aria-label="Orden de precio"><option value="">Precio</option><option value="menor">Menor precio</option><option value="mayor">Mayor precio</option></select></details>
- <label class="conFoto"><input type="checkbox" id="soloFoto" ${soloFoto?"checked":""}> Con fotografía</label><button data-accion="reset">Limpiar</button></div>
+ <label class="conFoto"><input type="checkbox" id="soloVenta" ${soloVenta?"checked":""}> Disponibles</label><button data-accion="reset">Limpiar</button></div>
  <div id="resultados" aria-live="polite">${resultados()}</div></section>`
  $('input').value=busca;$('#categoria').value=filtro;$('#medida').value=talla||''
  const actualizar=()=>$('#resultados').innerHTML=resultados()
  $('#orden').value=orden;$('#marca').value=marca;$('#color').value=color
- $('#soloFoto').onchange=e=>{soloFoto=e.target.checked;actualizar()}
+ $('#soloVenta').onchange=e=>{soloVenta=e.target.checked;actualizar()}
  $('#orden').onchange=e=>{orden=e.target.value;actualizar()}
  $('#marca').onchange=e=>{marca=e.target.value;actualizar()}
  $('#color').onchange=e=>{color=e.target.value;actualizar()}
@@ -56,13 +56,18 @@ function catalogo(){
  $('#medida').onchange=e=>{talla=e.target.value;actualizar()}
 }
 function preparar(p){par=p;const local=origen==='inicio'?contextos[Object.keys(grupos).find(k=>grupos[k].includes(p.categoria))]?.talla:talla;seleccion=local&&disponible(p,local)?local:0}
+function referenciaProducto(p){
+ const ref=p.referencia
+ if(!ref)return ''
+ return `<p class="referencia">${ref.edicion?ref.edicion+' · ':''}Ref. ${ref.codigo}</p>`
+}
 function producto(p){
  preparar(p)
  return `<section class="detalle"><button class="volver" data-accion="volver">← Volver</button><div class="pieza ${p.vistas?"":"sinimagen"}">
  ${p.vistas?`<div class="galeria"><button aria-label="Ampliar fotografía" data-accion="ampliar">${img(p.id,0)}<span>Ampliar ＋</span></button>${p.vistas>1?`<div class="vistas">${Array.from({length:p.vistas},(_,i)=>`<button data-accion="vista" data-n="${i}" aria-label="Vista ${i+1}" aria-pressed="${!i}">${img(p.id,i||(0))}</button>`).join("")}</div>`:""}<small>Fotografía · ${credito(p)}</small></div>`:""}
- <div class="datos">${fav(p)}<small>${p.marca}</small><h1>${p.nombre}</h1>${extras(p)}
- <div class="linea"><span>${p.color}</span><strong>${p.archivo?(p.id==="rt"?"Solo archivo":"Vendido · Archivo"):dinero(p.precio)}</strong></div>${p.archivo?(p.id==="rt"?"":"<p>La tienda marcó esta pieza como vendida. Se conserva como referencia.</p>"):elegir(p)}
- <p>${p.descripcion}</p><details><summary>Detalles de la pieza</summary>${p.categoria} · ${p.color} · Registro de tienda de ${p.fecha}.${p.vistas?"":" Sin fotografía oficial confirmada."}</details><details><summary>Disponibilidad en tienda</summary>Existencias simuladas. Consulta a @sneakerwolf_mzt antes de visitar.</details><details><summary>Entrega y recogida</summary><p>Recogida local sin costo. Envío normal de $149 MXN, gratis desde $2,500 MXN. Condiciones simuladas.</p></details><details><summary>Cambios y devoluciones</summary>Hasta 15 días naturales, sin uso y con etiquetas. Política de prueba.</details><details><summary>Ayuda</summary><a href="#tienda">Tienda y contacto ↗</a></details>
+ <div class="datos">${fav(p)}${p.demo?'<p class="avisoFoto">Selección de demostración</p>':''}<small>${p.marca}</small><h1>${p.nombre}</h1>${referenciaProducto(p)}${extras(p)}
+ <div class="linea"><span>${p.color}</span><strong>${precio(p)}</strong></div>${p.archivo?(p.demo||p.id==="rt"?"":"<p>La tienda marcó esta pieza como vendida. Se conserva como referencia.</p>"):elegir(p)}
+ <p>${p.descripcion}</p><details><summary>Detalles de la pieza</summary>${p.categoria} · ${p.color} · ${p.demo?'Producto de demostración. No indica disponibilidad en tienda.':'Registro de tienda de '+p.fecha+'.'}</details><details><summary>Disponibilidad en tienda</summary>Existencias simuladas. Consulta a @sneakerwolf_mzt antes de visitar.</details><details><summary>Entrega y recogida</summary><p>Recogida local sin costo. Envío normal de $149 MXN, gratis desde $2,500 MXN. Condiciones simuladas.</p></details><details><summary>Cambios y devoluciones</summary>Hasta 15 días naturales, sin uso y con etiquetas. Política de prueba.</details><details><summary>Ayuda</summary><a href="#tienda">Tienda y contacto ↗</a></details>
  </div></div><h2>También te puede gustar</h2>${mosaico(pares.filter(x=>x!==p&&!x.archivo).sort((a,b)=>Number(b.categoria===p.categoria)-Number(a.categoria===p.categoria)).slice(0,3))}</section>`
 }
 function bolsa(revisar){
@@ -167,7 +172,7 @@ async function accion(b){
  estado=(await tienda.cambiar(sku||par.id+seleccion,a==='quitar'?'quitar':a==='menos'?-1:1,estado.revision)).estado
  if(a==='agregar'){
  if(dlg.open){
-  const elegido=par,medida=seleccion;cerrar();mostrar();(document.querySelector('[data-accion=rapido][data-id="'+elegido.id+'"]')||main).focus({preventScroll:true})
+  const elegido=par,medida=seleccion,gruposAbiertos=abiertos();cerrar();mostrar();reabrir(gruposAbiertos);(document.querySelector('[data-accion=rapido][data-id="'+elegido.id+'"]')||main).focus({preventScroll:true})
   abrir('Bolsa de compra',`<div class="rapida"><small>Agregado a tu bolsa</small>${img(elegido.id)}<h2>${nombre(elegido)}</h2><p>${elegido.color} · ${unidad(medida)}</p><div class="linea">Subtotal de la bolsa <strong>${dinero(tienda.total(estado.bolsa))}</strong></div>${link('bolsa','Ver bolsa')}<button data-accion="cerrar">Seguir explorando</button></div>`)
  }else location.hash='bolsa'
  }
@@ -178,7 +183,11 @@ async function accion(b){
  estado=(await tienda.leer()).estado;if(a==='confirmar')location.hash='bolsa';else mostrar();aviso(e.message)
  }finally{ocupado=false}
 }
-const posiciones={}
+const posiciones=new Map()
+const abiertos=()=>Array.from(main.querySelectorAll('details.extras'),d=>d.open)
+function reabrir(estados){
+ main.querySelectorAll('details.extras').forEach((d,i)=>{if(estados?.[i])d.open=true})
+}
 document.onclick=e=>{
  const b=e.target.closest('button[data-accion]')
  if(b)return accion(b)
@@ -193,12 +202,17 @@ document.onclick=e=>{
 async function navegar(){
  const r=url()
  if(dlg.open)cerrar()
- if(origen)posiciones[origen]=scrollY
+ if(origen)posiciones.set(origen,{y:scrollY,grupos:abiertos()})
  if(r.startsWith('pieza-')&&origen&&!history.state)history.replaceState({desde:origen},'',location.href)
  const volver=origen.startsWith('pieza-')&&/^(inicio|catalogo|buscar|perfil|cat-|marca-)/.test(r)
  estado=(await tienda.leer()).estado
  if(r!==url())return
- mostrar();if(origen)main.focus({preventScroll:true});scrollTo(0,volver?posiciones[r]||0:0)
+ mostrar()
+ const previa=volver&&posiciones.get(r)
+ if(previa)reabrir(previa.grupos)
+ const enlace=previa&&main.querySelector('article a[href="#pieza-'+por(origen.slice(6))?.id+'"]')
+ if(origen)(enlace||main).focus({preventScroll:true})
+ scrollTo(0,previa?.y||0)
  if(r==='buscar'&&!volver)$('input').focus({preventScroll:true})
  origen=r
 }
