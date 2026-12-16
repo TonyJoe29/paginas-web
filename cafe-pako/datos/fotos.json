@@ -1,0 +1,648 @@
+[
+  {
+    "nombre": "01-patio-horizontal",
+    "uso": "Portada · escritorio",
+    "alt": "El patio de Café Pako, con mesas bajo sombrillas y vistas al Mediterráneo.",
+    "objectPosition": "50% 48%",
+    "original": {
+      "archivo": "originales/01-patio-horizontal.png",
+      "ancho": 1672,
+      "alto": 941,
+      "bytes": 2910660,
+      "sha256": "61dfd074da6a0fa43c4b504ecdeeca3d7d7f99c664070ca2ee72d64a4832f66f"
+    },
+    "srcset": "fotos/01-patio-horizontal-800.webp 800w, fotos/01-patio-horizontal-1200.webp 1200w, fotos/01-patio-horizontal-1672.webp 1672w",
+    "variantes": [
+      {
+        "archivo": "fotos/01-patio-horizontal-800.webp",
+        "ancho": 800,
+        "alto": 450,
+        "bytes": 107362,
+        "sha256": "8702b8e593dec9cd31986de71a3def0c4576c131fb75045e4296b3f2d19f9dc1"
+      },
+      {
+        "archivo": "fotos/01-patio-horizontal-1200.webp",
+        "ancho": 1200,
+        "alto": 675,
+        "bytes": 204490,
+        "sha256": "437cfe9d0b4f4206cca906e3dd0a399286c263ccdee427b4c600a0288a5c02ce"
+      },
+      {
+        "archivo": "fotos/01-patio-horizontal-1672.webp",
+        "ancho": 1672,
+        "alto": 941,
+        "bytes": 317036,
+        "sha256": "234768bc9a7ed455da19ad152a6bae04e297215dedac84bf31dcab5be1c569d9"
+      }
+    ],
+    "prioridad": "P0"
+  },
+  {
+    "nombre": "01-patio-vertical",
+    "uso": "Portada · móvil",
+    "alt": "Dos cafés en primer plano y una pareja bajo la sombrilla frente al mar.",
+    "objectPosition": "64% 50%",
+    "original": {
+      "archivo": "originales/01-patio-vertical.png",
+      "ancho": 941,
+      "alto": 1672,
+      "bytes": 3020241,
+      "sha256": "14dc09dc539d797db0ba45c010025a5b237d49cbbad629cae0dfbffb4dcda086"
+    },
+    "srcset": "fotos/01-patio-vertical-480.webp 480w, fotos/01-patio-vertical-768.webp 768w, fotos/01-patio-vertical-941.webp 941w",
+    "variantes": [
+      {
+        "archivo": "fotos/01-patio-vertical-480.webp",
+        "ancho": 480,
+        "alto": 853,
+        "bytes": 130394,
+        "sha256": "0664d220e03f929ad0578d8d1d61b50bdc43fdeb516e7b4c68062c67e588982c"
+      },
+      {
+        "archivo": "fotos/01-patio-vertical-768.webp",
+        "ancho": 768,
+        "alto": 1365,
+        "bytes": 266332,
+        "sha256": "5681e5d1341d03bcc8baca0d4ac45e201db2d61285c288a2d4026eeeb5b0bcfc"
+      },
+      {
+        "archivo": "fotos/01-patio-vertical-941.webp",
+        "ancho": 941,
+        "alto": 1672,
+        "bytes": 341904,
+        "sha256": "a25983b85e1096a7ddd3d7a17d0ec09420315037923f6bb40ef585e1a43dad3e"
+      }
+    ],
+    "prioridad": "P0"
+  },
+  {
+    "nombre": "02-fachada-horizontal",
+    "uso": "Carrusel y Cómo llegar",
+    "alt": "Entrada de Café Pako entre dos sombrillas, con el mar al fondo del callejón.",
+    "objectPosition": "55% 50%",
+    "original": {
+      "archivo": "originales/02-fachada-horizontal.png",
+      "ancho": 1536,
+      "alto": 1024,
+      "bytes": 3495690,
+      "sha256": "e6e05f7be9be4e49dbcfcaed2b1ba356d6b97c05a967c15312e4f8f7217ae595"
+    },
+    "srcset": "fotos/02-fachada-horizontal-800.webp 800w, fotos/02-fachada-horizontal-1200.webp 1200w, fotos/02-fachada-horizontal-1536.webp 1536w",
+    "variantes": [
+      {
+        "archivo": "fotos/02-fachada-horizontal-800.webp",
+        "ancho": 800,
+        "alto": 533,
+        "bytes": 164412,
+        "sha256": "4419f6fed1e6853c119626aeacbb45870f4a5b4778b61a5804a86078b0213e5c"
+      },
+      {
+        "archivo": "fotos/02-fachada-horizontal-1200.webp",
+        "ancho": 1200,
+        "alto": 800,
+        "bytes": 305378,
+        "sha256": "44a0274518b84a782d94e243c135477d537d140ea5c9b9b83a525034349cffbc"
+      },
+      {
+        "archivo": "fotos/02-fachada-horizontal-1536.webp",
+        "ancho": 1536,
+        "alto": 1024,
+        "bytes": 433294,
+        "sha256": "9d16107e16fa59e3e7e84d21158f2ae06c5f73251f0ac45ddbdafcb2e6a2d256"
+      }
+    ],
+    "prioridad": "P0"
+  },
+  {
+    "nombre": "02-fachada-vertical",
+    "uso": "Carrusel · móvil",
+    "alt": "Fachada blanca de Café Pako con el rótulo rojo y dos mesas en el callejón.",
+    "objectPosition": "54% 50%",
+    "original": {
+      "archivo": "originales/02-fachada-vertical.png",
+      "ancho": 940,
+      "alto": 1672,
+      "bytes": 3201454,
+      "sha256": "b5e1252594f8c8eb195f5ea58d7bb3834e31ca2627baf88026f2547c1ce294de"
+    },
+    "srcset": "fotos/02-fachada-vertical-480.webp 480w, fotos/02-fachada-vertical-768.webp 768w, fotos/02-fachada-vertical-940.webp 940w",
+    "variantes": [
+      {
+        "archivo": "fotos/02-fachada-vertical-480.webp",
+        "ancho": 480,
+        "alto": 854,
+        "bytes": 136780,
+        "sha256": "ef11308398dc8e6f97c6602797a4c62029b553817427641462711ce8cf46a01c"
+      },
+      {
+        "archivo": "fotos/02-fachada-vertical-768.webp",
+        "ancho": 768,
+        "alto": 1366,
+        "bytes": 285066,
+        "sha256": "1140532376ee9844ed9ebf62af1b5c2e55a0998349d27ae8a9b536e2a33d7ed5"
+      },
+      {
+        "archivo": "fotos/02-fachada-vertical-940.webp",
+        "ancho": 940,
+        "alto": 1672,
+        "bytes": 368166,
+        "sha256": "05627de8745f5eca9c88bdee146eec142952457c73251cf119fe019616826481"
+      }
+    ],
+    "prioridad": "P0"
+  },
+  {
+    "nombre": "03-pako-horizontal",
+    "uso": "Carrusel y Buenas, soy Pako",
+    "alt": "Pako sonríe mientras vierte leche en una taza tras la barra.",
+    "objectPosition": "48% 24%",
+    "original": {
+      "archivo": "originales/03-pako-horizontal.png",
+      "ancho": 1536,
+      "alto": 1024,
+      "bytes": 2606704,
+      "sha256": "99234813ee6a90cdff53ad1826f12af7c59623d51c3326c96ae484457d0b7b81"
+    },
+    "srcset": "fotos/03-pako-horizontal-800.webp 800w, fotos/03-pako-horizontal-1200.webp 1200w, fotos/03-pako-horizontal-1536.webp 1536w",
+    "variantes": [
+      {
+        "archivo": "fotos/03-pako-horizontal-800.webp",
+        "ancho": 800,
+        "alto": 533,
+        "bytes": 100614,
+        "sha256": "415d0758258ed124d28b6f352ba6f73e652a18826e0eeef4a0735fec905b3258"
+      },
+      {
+        "archivo": "fotos/03-pako-horizontal-1200.webp",
+        "ancho": 1200,
+        "alto": 800,
+        "bytes": 160358,
+        "sha256": "3f89c7bc657a22c8a324185eb4542fa4cd747366a0e2bdba449dcf883f00b739"
+      },
+      {
+        "archivo": "fotos/03-pako-horizontal-1536.webp",
+        "ancho": 1536,
+        "alto": 1024,
+        "bytes": 207006,
+        "sha256": "0f324e11a38f42d17c717d897cbf093188dea2537597f65afcaa6aea9ac22ba9"
+      }
+    ],
+    "prioridad": "P0"
+  },
+  {
+    "nombre": "03-pako-vertical",
+    "uso": "Carrusel · móvil",
+    "alt": "Pako prepara un café junto a la máquina de espresso.",
+    "objectPosition": "51% 44%",
+    "original": {
+      "archivo": "originales/03-pako-vertical.png",
+      "ancho": 940,
+      "alto": 1672,
+      "bytes": 2498523,
+      "sha256": "920b87177ed8b3799ff3cef0d6cbe3544e5c3e775dfa9a94419bf0fbe6e9b3fb"
+    },
+    "srcset": "fotos/03-pako-vertical-480.webp 480w, fotos/03-pako-vertical-768.webp 768w, fotos/03-pako-vertical-940.webp 940w",
+    "variantes": [
+      {
+        "archivo": "fotos/03-pako-vertical-480.webp",
+        "ancho": 480,
+        "alto": 854,
+        "bytes": 93128,
+        "sha256": "7597bc1520e2a9ce27c0c7ce30040b4f7fb09a627a480c130ef09cfb7f677ee0"
+      },
+      {
+        "archivo": "fotos/03-pako-vertical-768.webp",
+        "ancho": 768,
+        "alto": 1366,
+        "bytes": 174166,
+        "sha256": "e70ea6f76d0a39fb4bbe2afc22cf8c7c41d7ef63a171747f54af1a4627c7be25"
+      },
+      {
+        "archivo": "fotos/03-pako-vertical-940.webp",
+        "ancho": 940,
+        "alto": 1672,
+        "bytes": 208752,
+        "sha256": "988b451464a6e221ad25b719eaab539de7a72584e81ef55c16ba9cbbfab4063f"
+      }
+    ],
+    "prioridad": "P0"
+  },
+  {
+    "nombre": "04-desayuno-horizontal",
+    "uso": "Carrusel y entrada de La carta",
+    "alt": "Café con hielo, espresso y cruasán en la mesa de madera del patio.",
+    "objectPosition": "50% 55%",
+    "original": {
+      "archivo": "originales/04-desayuno-horizontal.png",
+      "ancho": 1536,
+      "alto": 1024,
+      "bytes": 2827965,
+      "sha256": "33d1b802f2f518e66b70d8421ebce0fa08ce1dcf6bc01bae5e8866b146bd89d2"
+    },
+    "srcset": "fotos/04-desayuno-horizontal-800.webp 800w, fotos/04-desayuno-horizontal-1200.webp 1200w, fotos/04-desayuno-horizontal-1536.webp 1536w",
+    "variantes": [
+      {
+        "archivo": "fotos/04-desayuno-horizontal-800.webp",
+        "ancho": 800,
+        "alto": 533,
+        "bytes": 109346,
+        "sha256": "42c011e45b64b346fb7886fa0ad01ffc281a5a6ac946313ad5ad2153960f4dd1"
+      },
+      {
+        "archivo": "fotos/04-desayuno-horizontal-1200.webp",
+        "ancho": 1200,
+        "alto": 800,
+        "bytes": 186596,
+        "sha256": "16e5ac7a94552453d72a2995d67404671616e205d99f3557a87013158e0f8b86"
+      },
+      {
+        "archivo": "fotos/04-desayuno-horizontal-1536.webp",
+        "ancho": 1536,
+        "alto": 1024,
+        "bytes": 250152,
+        "sha256": "9eb7b90b5dc0fb51519ff90044a6e1edac643fe367ce46c74e1f8f00da749a15"
+      }
+    ],
+    "prioridad": "P0"
+  },
+  {
+    "nombre": "04-desayuno-vertical",
+    "uso": "Carrusel · móvil",
+    "alt": "Un vaso de café con hielo, un espresso y un cruasán frente a la bahía.",
+    "objectPosition": "49% 64%",
+    "original": {
+      "archivo": "originales/04-desayuno-vertical.png",
+      "ancho": 941,
+      "alto": 1672,
+      "bytes": 2778284,
+      "sha256": "1621682c2dae9aa60a30a1f975e98698805b4eb43454819991aa192170290234"
+    },
+    "srcset": "fotos/04-desayuno-vertical-480.webp 480w, fotos/04-desayuno-vertical-768.webp 768w, fotos/04-desayuno-vertical-941.webp 941w",
+    "variantes": [
+      {
+        "archivo": "fotos/04-desayuno-vertical-480.webp",
+        "ancho": 480,
+        "alto": 853,
+        "bytes": 101686,
+        "sha256": "77696c8cf1b4ed3b883dc9269ba277a3fefb4c7ffbb03dab1c5c8680210af9ae"
+      },
+      {
+        "archivo": "fotos/04-desayuno-vertical-768.webp",
+        "ancho": 768,
+        "alto": 1365,
+        "bytes": 202236,
+        "sha256": "3eca4dfb4167e213b6428616c13793f4f8d06d6ff3b99ebdd3027088120fa81e"
+      },
+      {
+        "archivo": "fotos/04-desayuno-vertical-941.webp",
+        "ancho": 941,
+        "alto": 1672,
+        "bytes": 245550,
+        "sha256": "d002f235c2c817739f7a1a171b97d00b7272806a2c7a3585156e84fc330747d1"
+      }
+    ],
+    "prioridad": "P0"
+  },
+  {
+    "nombre": "05-al-patio-horizontal",
+    "uso": "Carrusel y El patio",
+    "alt": "Pako cruza la barra con dos cafés rumbo al patio frente al mar.",
+    "objectPosition": "51% 48%",
+    "original": {
+      "archivo": "originales/05-al-patio-horizontal.png",
+      "ancho": 1672,
+      "alto": 941,
+      "bytes": 2851242,
+      "sha256": "9a1c7a91dcaf3f8e9105b55f6e65e3e91617adc37250513e7b68bc7d4ac8a41b"
+    },
+    "srcset": "fotos/05-al-patio-horizontal-800.webp 800w, fotos/05-al-patio-horizontal-1200.webp 1200w, fotos/05-al-patio-horizontal-1672.webp 1672w",
+    "variantes": [
+      {
+        "archivo": "fotos/05-al-patio-horizontal-800.webp",
+        "ancho": 800,
+        "alto": 450,
+        "bytes": 115406,
+        "sha256": "5e748296781883a54ad360b1a1f5512a4818ddf498bb1a692028681014dc2196"
+      },
+      {
+        "archivo": "fotos/05-al-patio-horizontal-1200.webp",
+        "ancho": 1200,
+        "alto": 675,
+        "bytes": 205380,
+        "sha256": "6050c20ba6b5527085b8f12d537950ca56b5e45b9f5da28ac89558d4a43b9d93"
+      },
+      {
+        "archivo": "fotos/05-al-patio-horizontal-1672.webp",
+        "ancho": 1672,
+        "alto": 941,
+        "bytes": 312994,
+        "sha256": "47295a667e6c0d45b5adc6c06d3fb7106bac1f21ec3c1820c3c23b2931da31df"
+      }
+    ],
+    "prioridad": "P0"
+  },
+  {
+    "nombre": "05-al-patio-vertical",
+    "uso": "Carrusel y El patio · móvil",
+    "alt": "De espaldas, Pako lleva una bandeja con dos cafés a la terraza.",
+    "objectPosition": "54% 50%",
+    "original": {
+      "archivo": "originales/05-al-patio-vertical.png",
+      "ancho": 941,
+      "alto": 1672,
+      "bytes": 2760438,
+      "sha256": "089a213560ce1e6f00b78468e29f5389bf4cc65130097f719667d6d8ef06cec5"
+    },
+    "srcset": "fotos/05-al-patio-vertical-480.webp 480w, fotos/05-al-patio-vertical-768.webp 768w, fotos/05-al-patio-vertical-941.webp 941w",
+    "variantes": [
+      {
+        "archivo": "fotos/05-al-patio-vertical-480.webp",
+        "ancho": 480,
+        "alto": 853,
+        "bytes": 119156,
+        "sha256": "0941a13cc0c8db916aebfdac384837d360d6cdc20676f6c1b16f2178434e576e"
+      },
+      {
+        "archivo": "fotos/05-al-patio-vertical-768.webp",
+        "ancho": 768,
+        "alto": 1365,
+        "bytes": 233346,
+        "sha256": "5f028d6c90c0d9eaf388a41e4cb793f57c07ab8ad220c2904e81c46cfcfcf4be"
+      },
+      {
+        "archivo": "fotos/05-al-patio-vertical-941.webp",
+        "ancho": 941,
+        "alto": 1672,
+        "bytes": 290532,
+        "sha256": "b95294ae3602912b8b1d3f83f8cbfbd6e92389f72a6cc69b5fb9b169ad4048e5"
+      }
+    ],
+    "prioridad": "P0"
+  },
+  {
+    "nombre": "06-calientes",
+    "uso": "La carta · Calientes",
+    "alt": "Capuchino en taza de cerámica con un corazón de espuma.",
+    "objectPosition": "51% 51%",
+    "original": {
+      "archivo": "originales/06-calientes.png",
+      "ancho": 1254,
+      "alto": 1254,
+      "bytes": 2804887,
+      "sha256": "b5e231df3cbf544c4e11ee5471ef8073448a25d28b2f5e609aff28356bd169c8"
+    },
+    "srcset": "fotos/06-calientes-480.webp 480w, fotos/06-calientes-800.webp 800w, fotos/06-calientes-1254.webp 1254w",
+    "variantes": [
+      {
+        "archivo": "fotos/06-calientes-480.webp",
+        "ancho": 480,
+        "alto": 480,
+        "bytes": 58224,
+        "sha256": "378962c01e9404180716261aea8cae9274e34b3d5d8fbc172e412e7261b8d56b"
+      },
+      {
+        "archivo": "fotos/06-calientes-800.webp",
+        "ancho": 800,
+        "alto": 800,
+        "bytes": 128994,
+        "sha256": "ba986c52fade0a0f2bae43719554f33b767b84f4d799261d917f7e2e87aa1484"
+      },
+      {
+        "archivo": "fotos/06-calientes-1254.webp",
+        "ancho": 1254,
+        "alto": 1254,
+        "bytes": 231110,
+        "sha256": "8b76ec8b991f402989e52e03b50055aca16928902240a32aa9eda14be2c05e0e"
+      }
+    ],
+    "prioridad": "P0"
+  },
+  {
+    "nombre": "07-frios",
+    "uso": "La carta · Fríos",
+    "alt": "Café con leche y cubitos de hielo en un vaso de cristal.",
+    "objectPosition": "50% 50%",
+    "original": {
+      "archivo": "originales/07-frios.png",
+      "ancho": 1254,
+      "alto": 1254,
+      "bytes": 2425789,
+      "sha256": "ec6d01151db2adb222ecb58d0408bd313be257380dcef74e100d039ff5e62921"
+    },
+    "srcset": "fotos/07-frios-480.webp 480w, fotos/07-frios-800.webp 800w, fotos/07-frios-1254.webp 1254w",
+    "variantes": [
+      {
+        "archivo": "fotos/07-frios-480.webp",
+        "ancho": 480,
+        "alto": 480,
+        "bytes": 43396,
+        "sha256": "2729f1055eb042485697a9380b083dbe3d970a9da61aa5995b9f2bb385734d2f"
+      },
+      {
+        "archivo": "fotos/07-frios-800.webp",
+        "ancho": 800,
+        "alto": 800,
+        "bytes": 96798,
+        "sha256": "91df4dbd08e0cb2817a3e555b8b6eec9525f05d4a8a45e21db40b972b3a634e4"
+      },
+      {
+        "archivo": "fotos/07-frios-1254.webp",
+        "ancho": 1254,
+        "alto": 1254,
+        "bytes": 175780,
+        "sha256": "6e6c28ecbef41ea2caa9b4d1a1ab5e4eccab0cce7368a1f742ebbeeac089de3d"
+      }
+    ],
+    "prioridad": "P0"
+  },
+  {
+    "nombre": "08-reposteria",
+    "uso": "La carta · Repostería y galería",
+    "alt": "Cruasán de hojaldre y napolitana de chocolate junto a una taza de café.",
+    "objectPosition": "50% 58%",
+    "original": {
+      "archivo": "originales/08-reposteria.png",
+      "ancho": 1254,
+      "alto": 1254,
+      "bytes": 2575065,
+      "sha256": "888332d9b204e76bc627e1395223119ce3e6a1fed7afb89ab9fa3e2fa52fbd2e"
+    },
+    "srcset": "fotos/08-reposteria-480.webp 480w, fotos/08-reposteria-800.webp 800w, fotos/08-reposteria-1254.webp 1254w",
+    "variantes": [
+      {
+        "archivo": "fotos/08-reposteria-480.webp",
+        "ancho": 480,
+        "alto": 480,
+        "bytes": 60814,
+        "sha256": "5941ec59c2ecf278b9c78d638363c1a217140f518861ba3dff3275648f4a60b2"
+      },
+      {
+        "archivo": "fotos/08-reposteria-800.webp",
+        "ancho": 800,
+        "alto": 800,
+        "bytes": 128974,
+        "sha256": "fe1016c528306b6719b61fa27277921896b27346ab693b77155f791f3926bc00"
+      },
+      {
+        "archivo": "fotos/08-reposteria-1254.webp",
+        "ancho": 1254,
+        "alto": 1254,
+        "bytes": 225322,
+        "sha256": "11ff3254935f68dfb4c31b0d50b94c0ca34a767470883138b160eea6ba46c021"
+      }
+    ],
+    "prioridad": "P0"
+  },
+  {
+    "nombre": "09-molienda",
+    "uso": "Buenas, soy Pako · detalle",
+    "alt": "Pako sostiene el portafiltro bajo el molinillo mientras cae el café recién molido.",
+    "objectPosition": "65% 54%",
+    "original": {
+      "archivo": "originales/09-molienda.png",
+      "ancho": 1672,
+      "alto": 941,
+      "bytes": 2428376,
+      "sha256": "e9504e9d8470de9195a6dfde429f75c1631b85f7c1fee45c554c590c063ec6a5"
+    },
+    "srcset": "fotos/09-molienda-800.webp 800w, fotos/09-molienda-1200.webp 1200w, fotos/09-molienda-1672.webp 1672w",
+    "variantes": [
+      {
+        "archivo": "fotos/09-molienda-800.webp",
+        "ancho": 800,
+        "alto": 450,
+        "bytes": 66364,
+        "sha256": "3064ed3b3a7205bcd82e5598cefee43d8bfb86f41ebbc58a6c3bd1d26bc650f5"
+      },
+      {
+        "archivo": "fotos/09-molienda-1200.webp",
+        "ancho": 1200,
+        "alto": 675,
+        "bytes": 116400,
+        "sha256": "0d887ec6b3db7c960325348467af261bb152d200049c6359721b20e01898fa33"
+      },
+      {
+        "archivo": "fotos/09-molienda-1672.webp",
+        "ancho": 1672,
+        "alto": 941,
+        "bytes": 174328,
+        "sha256": "6b8d39c5c6ee055f77cf3519dac51dd7b7a8befaf34630210f760576348d5687"
+      }
+    ],
+    "prioridad": "P0"
+  },
+  {
+    "nombre": "10-charla",
+    "uso": "Un día en Café Pako · barra",
+    "alt": "Pako se ríe con dos clientes en la barra.",
+    "objectPosition": "49% 38%",
+    "original": {
+      "archivo": "originales/10-charla.png",
+      "ancho": 1536,
+      "alto": 1024,
+      "bytes": 2299396,
+      "sha256": "cdd456f28c0a026158150e6f0cd6e579c8181f43956c9d6d18cf796b37f243c1"
+    },
+    "srcset": "fotos/10-charla-800.webp 800w, fotos/10-charla-1200.webp 1200w, fotos/10-charla-1536.webp 1536w",
+    "variantes": [
+      {
+        "archivo": "fotos/10-charla-800.webp",
+        "ancho": 800,
+        "alto": 533,
+        "bytes": 73708,
+        "sha256": "3e036c965b53b5e39c4deff76a5205d1556afe307fa4327b64a7d0edc2582016"
+      },
+      {
+        "archivo": "fotos/10-charla-1200.webp",
+        "ancho": 1200,
+        "alto": 800,
+        "bytes": 117030,
+        "sha256": "c900c8d42aa222876a81ddb00c6bf541c03cb4761f3b7c1587b894bc21acad86"
+      },
+      {
+        "archivo": "fotos/10-charla-1536.webp",
+        "ancho": 1536,
+        "alto": 1024,
+        "bytes": 153642,
+        "sha256": "d26a30ef925518156a23d199385ce526645c75b5eb797f2c8b14a1e46b0a04e9"
+      }
+    ],
+    "prioridad": "P0"
+  },
+  {
+    "nombre": "11-sobremesa",
+    "uso": "Un día en Café Pako · terraza",
+    "alt": "Una pareja charla bajo la sombrilla junto al olivo.",
+    "objectPosition": "50% 46%",
+    "original": {
+      "archivo": "originales/11-sobremesa.png",
+      "ancho": 1254,
+      "alto": 1254,
+      "bytes": 2919336,
+      "sha256": "5c55396259fa0d9ebb993c0e2451485bae330e422b4d735fa10a931744a29b66"
+    },
+    "srcset": "fotos/11-sobremesa-480.webp 480w, fotos/11-sobremesa-800.webp 800w, fotos/11-sobremesa-1254.webp 1254w",
+    "variantes": [
+      {
+        "archivo": "fotos/11-sobremesa-480.webp",
+        "ancho": 480,
+        "alto": 480,
+        "bytes": 71078,
+        "sha256": "fe740f988432fe8932b9e5f59bd1ea67a403afd2b72c3fbf11c7035f1e44f279"
+      },
+      {
+        "archivo": "fotos/11-sobremesa-800.webp",
+        "ancho": 800,
+        "alto": 800,
+        "bytes": 163866,
+        "sha256": "630395892a77b2df1c5b82e972a67538045cf32434cfdc6e053d3cc3e7d2e685"
+      },
+      {
+        "archivo": "fotos/11-sobremesa-1254.webp",
+        "ancho": 1254,
+        "alto": 1254,
+        "bytes": 298860,
+        "sha256": "604178da99d4d939d5073b604afe7e91c37589c0fe0ca2b771c560a3280a8912"
+      }
+    ],
+    "prioridad": "P0"
+  },
+  {
+    "nombre": "12-patio-desde-la-puerta",
+    "uso": "Galería · vista panorámica alternativa",
+    "alt": "El patio enmarcado por la puerta y las buganvilias, con la costa al fondo.",
+    "objectPosition": "62% 50%",
+    "original": {
+      "archivo": "originales/12-patio-desde-la-puerta.png",
+      "ancho": 1672,
+      "alto": 941,
+      "bytes": 3294943,
+      "sha256": "e2bd1f5e6f68f25a296c35ae6c7b5e7d4051b685dd9a6363071427650230c90c"
+    },
+    "srcset": "fotos/12-patio-desde-la-puerta-800.webp 800w, fotos/12-patio-desde-la-puerta-1200.webp 1200w, fotos/12-patio-desde-la-puerta-1672.webp 1672w",
+    "variantes": [
+      {
+        "archivo": "fotos/12-patio-desde-la-puerta-800.webp",
+        "ancho": 800,
+        "alto": 450,
+        "bytes": 141866,
+        "sha256": "c49f73e974e1e98151400344429ac6542bfb6169ef06f132ef8f9f984dd70a4f"
+      },
+      {
+        "archivo": "fotos/12-patio-desde-la-puerta-1200.webp",
+        "ancho": 1200,
+        "alto": 675,
+        "bytes": 264684,
+        "sha256": "d2cfa8a274030278bdf3cd27f6c296e57fae35177e155cb9cc93935f54db56ef"
+      },
+      {
+        "archivo": "fotos/12-patio-desde-la-puerta-1672.webp",
+        "ancho": 1672,
+        "alto": 941,
+        "bytes": 406114,
+        "sha256": "e9656773f3ecdd2608131573d1c7e35da1936427b90c496539b8253ed623f127"
+      }
+    ],
+    "prioridad": "reserva"
+  }
+]

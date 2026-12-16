@@ -1,0 +1,31 @@
+{
+  "modo": "demo-local",
+  "rutas": [
+    "/"
+  ],
+  "entradas": [
+    "sitio",
+    "datos",
+    "build.mjs",
+    "server.mjs",
+    "pruebas/comun.mjs",
+    "pruebas/browser.mjs",
+    "pruebas/recorridos.mjs"
+  ],
+  "presupuesto": {
+    "codigo": 90000,
+    "imagen": 450000,
+    "lcp": 2500,
+    "cls": 0.1
+  },
+  "recorridos": [
+    "atajos",
+    "carrusel",
+    "carta",
+    "ubicacion",
+    "sin-js",
+    "fallo-foto",
+    "movimiento",
+    "galeria"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "estado": "ejemplo",
+  "moneda": "EUR",
+  "categorias": [
+    {
+      "id": "calientes",
+      "nombre": "Calientes",
+      "foto": "06-calientes",
+      "productos": [
+        {
+          "nombre": "Espresso",
+          "centimos": 180
+        },
+        {
+          "nombre": "Cortado",
+          "centimos": 200
+        },
+        {
+          "nombre": "Café con leche",
+          "centimos": 240
+        },
+        {
+          "nombre": "Americano",
+          "centimos": 220
+        },
+        {
+          "nombre": "Capuchino",
+          "centimos": 280
+        }
+      ]
+    },
+    {
+      "id": "frios",
+      "nombre": "Fríos",
+      "foto": "07-frios",
+      "productos": [
+        {
+          "nombre": "Café con hielo",
+          "centimos": 210
+        },
+        {
+          "nombre": "Latte frío",
+          "centimos": 340
+        },
+        {
+          "nombre": "Cold brew",
+          "centimos": 350
+        },
+        {
+          "nombre": "Espresso tonic",
+          "centimos": 380
+        }
+      ]
+    },
+    {
+      "id": "reposteria",
+      "nombre": "Repostería",
+      "foto": "08-reposteria",
+      "productos": [
+        {
+          "nombre": "Croissant",
+          "centimos": 220
+        },
+        {
+          "nombre": "Bizcocho de limón",
+          "centimos": 280
+        },
+        {
+          "nombre": "Tarta de queso",
+          "centimos": 390
+        }
+      ]
+    }
+  ]
+}

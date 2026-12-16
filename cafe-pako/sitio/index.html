@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; form-action 'none'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conoce a Pako, mira la carta y descubre un patio frente al Mediterráneo en la Costa Tropical de Granada. Cafetería ficticia.">
+  <title>Café Pako · El imperdible de tu rutina</title>
+  <link rel="icon" href="marca/pako-apilado.svg">
+  <link rel="stylesheet" href="estilos.css">
+  <script src="interacciones.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header>
+    <nav aria-label="Secciones">
+      <a class="costa" href="#inicio">Costa Tropical, Granada</a>
+      <a href="#pako"><span>Conoce a </span>Pako</a>
+      <a href="#patio">El patio</a>
+      <a href="#carta">La carta</a>
+      <a href="#llegar">Cómo llegar <span aria-hidden="true">↘</span></a>
+    </nav>
+  </header>
+  <main id="contenido">
+    <section id="inicio" aria-label="Café Pako en imágenes" aria-roledescription="carrusel">
+      <div class="escena">{{portada}}</div>
+      <h1><img src="marca/pako.svg" alt="Café Pako" width="590" height="221"></h1>
+      <p class="lema">El imperdible<br>de tu rutina.</p>
+      <div class="mandos" hidden>
+        <span aria-live="polite" aria-atomic="true" id="numero">01 — 05</span>
+        <button aria-label="Foto anterior">←</button><button aria-label="Foto siguiente">→</button>
+      </div>
+      <div class="aviso" role="status"></div>
+      <template id="diapositivas">{{resto}}</template>
+    </section>
+
+    <section class="doble" id="pako">
+      {{retrato}}
+      <div class="historia">
+        <div>
+          <span class="estrella" aria-hidden="true">✷</span>
+          <h2>Buenas, soy Pako.</h2>
+          <p>Abro la persiana, pongo un poco de rock y enciendo la cafetera. Aquí trabajo yo solo, así que si me ves detrás de la barra, saluda.</p>
+        </div>
+        {{molienda}}
+      </div>
+    </section>
+
+    <section id="patio">
+      <div class="doble cabecera"><h2>El patio</h2><p>Al fondo, pasando la barra, <br>te espera el Mediterráneo.</p></div>
+      {{camino}}
+    </section>
+
+    <section id="carta" class="doble">
+      <div class="lista">
+        <h2>La carta</h2>
+        <div class="categorias" hidden role="tablist" aria-label="Categorías">{{tabs}}</div>
+        <div class="paneles">{{paneles}}</div>
+      </div>
+      <div class="producto">{{producto}}</div>
+    </section>
+
+    <section id="galeria">
+      <h2><span class="estrella" aria-hidden="true">✷</span> Un día en Café Pako</h2>
+      <div class="fotos">{{galeria}}</div>
+    </section>
+
+    <section id="llegar" class="doble">
+      {{fachada}}
+      <div class="direccion">
+        <h2>Cómo llegar</h2>
+        <p><strong>Costa Tropical, Granada</strong></p>
+        <p>Martes a domingo &nbsp; 8:00 – 15:00<br>Lunes cerrado</p>
+        <figure>
+          <img loading="lazy" src="marca/mapa.svg" width="620" height="295" alt="Plano imaginario del callejón que une la plaza y el paseo marítimo.">
+          <figcaption>Proyecto ficticio · Mapa ilustrativo, horarios y precios de ejemplo. Imágenes generadas con IA.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div><strong>Nos vemos mañana.</strong><a href="#inicio">Volver arriba ↑</a></div>
+    <picture><source media="(max-width: 600px)" srcset="marca/pako-apilado.svg"><img loading="lazy" src="marca/pako.svg" alt="Café Pako"></picture>
+  </footer>
+</body>
+</html>

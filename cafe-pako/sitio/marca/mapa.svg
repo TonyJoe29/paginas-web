@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 295">
+<title>Plano ficticio de Café Pako en la costa</title>
+<defs>
+ <pattern id="casas" width="93" height="80" patternUnits="userSpaceOnUse" patternTransform="rotate(-13)">
+  <rect width="93" height="80" fill="#fff9e9"/>
+  <path d="M4 4H44V32H4Z M50 4H89V32H50Z M4 40H27V76H4Z M32 40H89V76H32Z" stroke="#b4a083" fill="#eadabb"/>
+ </pattern>
+ <pattern id="olas" width="66" height="26" patternUnits="userSpaceOnUse"><path d="M2 13q7-5 14 0t14 0" stroke="#f6faf4" fill="none" opacity=".55"/></pattern>
+</defs>
+<rect width="620" height="295" fill="url(#casas)"/>
+<path fill="#aebc88" d="M424 0h196v95l-67 15-10-40-79 19zM0 0h102L0 53Z"/>
+<g fill="none" stroke="#fffdf4" stroke-width="14">
+ <path d="M0 118L391 28l53-28M99 0l48 199M258 0l58 232M0 178Q182 117 413 192T650 139M359 0l53 198M490 212l130-96"/>
+</g>
+<path d="M0 207Q166 142 334 204T620 176V295H0Z" fill="#81bed1" stroke="#fff8dc" stroke-width="9"/>
+<path d="M0 217Q166 152 334 214T620 186V295H0Z" fill="url(#olas)"/>
+<path d="M145 153l-13-62 142-32 16 66" fill="none" stroke="#c52f1d" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 10"/>
+<circle cx="132" cy="91" r="24" fill="#f4cf58"/>
+<path d="M290 131s-29-32-29-49a29 29 0 0 1 58 0c0 17-29 49-29 49" fill="#cf2d17" stroke="#fff8e8" stroke-width="4"/>
+<circle cx="290" cy="82" r="10" fill="#fff8e8"/>
+<rect x="328" y="79" width="138" height="38" fill="#fff8e8"/>
+<g font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#191919">
+<text x="105" y="98">Plaza</text><text x="339" y="105">CAFÉ PAKO</text>
+<text x="56" y="253" fill="#184861" letter-spacing="3">MEDITERRÁNEO</text></g></svg>
