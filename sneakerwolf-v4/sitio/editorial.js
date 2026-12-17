@@ -15,7 +15,7 @@ const grupos={ropa:['Playeras','Trajes de baño'],calzado:['Tenis','Sandalias'],
 const titulos={ropa:'Ropa',calzado:'Tenis y sandalias',accesorios:'Accesorios'}
 function cabecera(){
  const total=Object.values(estado.bolsa).reduce((a,x)=>a+x,0)
- $('header').innerHTML=`<div class="barra"><div><button data-accion="menu" aria-label="Menú" aria-haspopup="dialog">${icon('menu')}</button><a href="#catalogo">Catálogo</a></div>${logo}<div><a href="#buscar" aria-label="Buscar">${icon('buscar')}</a><a href="#perfil" aria-label="Mi perfil">${icon('perfil')}</a><a href="#bolsa" aria-label="Bolsa, ${total} artículos">${icon('bolsa')}<b>${total}</b></a></div></div>`
+ $('header').innerHTML=`<div class="barra"><div><button data-accion="menu" aria-label="Menú" aria-haspopup="dialog">${icon('menu')}</button><a href="#catalogo">Catálogo</a></div>${logo}<div><a href="#buscar" aria-label="Buscar">${icon('buscar')}</a><a href="#perfil" aria-label="Mi perfil">${icon('perfil')}</a><a href="#bolsa" aria-label="Bolsa, ${total} artículos">${icon('bolsa')}<b class="${total?'llena':''}">${total}</b></a></div></div>`
 }
 function mega(){
  const columna=(titulo,links)=>`<div><h2>${titulo}</h2>${links.map(([txt,url])=>`<a href="#${url}">${txt}</a>`).join('')}</div>`
@@ -34,7 +34,7 @@ function fichaCorta(p){
  <span class="tono">${p.color}</span>${fav(p)}
  <div class="avance">${p.archivo?'Archivo':tallas.join(' · ')||'Sin tallas'}<a href="#pieza-${p.id}">Ver pieza ↗</a></div></div>
  <div class="pie"><a href="#pieza-${p.id}"><strong>${nombre(p)}</strong><span>${precio(p)}</span></a>
- ${p.archivo?'':`<button class="mas" data-accion="rapido" data-id="${p.id}" aria-label="Vista rápida de ${nombre(p)}">＋</button>`}</div></article>`
+ ${p.archivo?'':`<button class="mas" title="Vista rápida" data-accion="rapido" data-id="${p.id}" aria-label="Vista rápida de ${nombre(p)}">＋</button>`}</div></article>`
 }
 function mosaico(lista){
  const piezas=lista.map(fichaCorta)
@@ -63,12 +63,12 @@ function listado(k){
  if(c.precio)lista.sort((a,b)=>(a.precio-b.precio)*(c.precio==='Menor precio'?1:-1))
  lista.sort((a,b)=>Number(a.archivo)-Number(b.archivo))
  const filtro=(campo,titulo,op)=>`<select data-campo="${campo}" aria-label="${titulo} de ${titulos[k]}"><option value="">${titulo}</option>${[...new Set(op)].map(x=>`<option ${c[campo]===x?'selected':''}>${x}</option>`).join('')}</select>`
- return `<div class="herramientas"><h2>${titulos[k]}</h2>${k==='accesorios'?'':`<div>${filtro('tipo','Categoría',grupos[k])}${filtro('marca','Marca',base.map(p=>p.marca))}${filtro('talla','Talla',base.flatMap(p=>p.tallas))}${filtro('precio','Precio',['Menor precio','Mayor precio'])}${base.some(p=>p.vistas)?modo():""}</div>`}</div>
+ return `<div class="herramientas"><h2>${titulos[k]}</h2>${k==='accesorios'?'':`<div>${filtro('tipo','Categoría',grupos[k])}${filtro('marca','Marca',base.map(p=>p.marca))}${filtro('talla','Talla',base.flatMap(p=>p.tallas))}${filtro('precio','Precio',['Menor precio','Mayor precio'])}</div>${modo()}`}</div>
  ${lista.length?mosaico(lista):'<p>Sin resultados.</p><button data-accion="todo">Limpiar filtros</button>'}`
 }
 function inicio(){
  return `<div class="camp">
- <a class="principal" href="#pieza-cn">${img('cn')}<div><h1><small>Converse × Comme des Garçons</small>Play Chuck 70</h1><span>Negro · ${dinero(por('cn').precio)} ↗</span></div></a>
+ <a class="principal" href="#pieza-cn"><figure>${img('cn')}</figure><div><h1><small>Converse × Comme des Garçons</small>Play Chuck 70</h1><p>Negro · ${dinero(por('cn').precio)}</p><span>Ver par ↗</span></div></a>
  <a class="negra" href="#pieza-cl">${img('cl')}<div><span>Marfil · ${dinero(por('cl').precio)} ↗</span></div></a>
  <a class="macro" href="#pieza-cn" aria-label="Detalle de Converse Play negro">${img('cn',2)}</a></div>
  <div class="franja"><div class="atajos"><a href="#catalogo">Catálogo ↗</a><button data-accion="saltar" data-id="ropa">Ropa ↓</button><button data-accion="saltar" data-id="calzado">Calzado ↓</button></div><span>Selección y precios de demo</span></div>

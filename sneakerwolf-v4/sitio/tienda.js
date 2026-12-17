@@ -23,8 +23,8 @@ function selector(p){
 }
 function elegir(p){
  return `<div class="elegir"><div class="linea"><b>${p.categoria==="Tenis"||p.categoria==="Sandalias"?"Talla MX en cm":"Talla"}</b><button data-accion="ayuda">Guía de tallas</button></div>${selector(p)}
- <p class="stock" role="status">${seleccion?'Talla elegida · '+unidad(seleccion):'Las tallas tachadas no están disponibles.'}</p>
- <button data-accion="agregar" class="cta">Agregar a la bolsa <span>＋</span></button></div>`
+ <p class="stock" role="status">${seleccion?'Talla elegida · '+unidad(seleccion):'Elige tu talla' + (p.tallas.some(t=>!disponible(p,t))?' · Las tachadas no están disponibles':'')}</p>
+ <button data-accion="agregar" class="cta">Agregar a la bolsa <span>＋</span></button><p class="entrega">Recoge gratis en Mazatlán · Envío estándar de $149 MXN, gratis desde $2,500 MXN. Condiciones simuladas.</p></div>`
 }
 let soloVenta=false
 function limpiarFiltros(){ultimaRuta='';soloVenta=false;talla=0;filtro=busca=color=marca=orden=''}
@@ -66,7 +66,7 @@ function producto(p){
  return `<section class="detalle"><button class="volver" data-accion="volver">← Volver</button><div class="pieza ${p.vistas?"":"sinimagen"}">
  ${p.vistas?`<div class="galeria"><button aria-label="Ampliar fotografía" data-accion="ampliar">${img(p.id,0)}<span>Ampliar ＋</span></button>${p.vistas>1?`<div class="vistas">${Array.from({length:p.vistas},(_,i)=>`<button data-accion="vista" data-n="${i}" aria-label="Vista ${i+1}" aria-pressed="${!i}">${img(p.id,i||(0))}</button>`).join("")}</div>`:""}<small>Fotografía · ${credito(p)}</small></div>`:""}
  <div class="datos">${fav(p)}${p.demo?'<p class="avisoFoto">Selección de demostración</p>':''}<small>${p.marca}</small><h1>${p.nombre}</h1>${referenciaProducto(p)}${extras(p)}
- <div class="linea"><span>${p.color}</span><strong>${precio(p)}</strong></div>${p.archivo?(p.demo||p.id==="rt"?"":"<p>La tienda marcó esta pieza como vendida. Se conserva como referencia.</p>"):elegir(p)}
+ <div class="linea"><span>${p.color}</span><strong>${precio(p)}${p.archivo?'':'<em>Precio de demo</em>'}</strong></div>${p.archivo?(p.demo||p.id==="rt"?"":"<p>La tienda marcó esta pieza como vendida. Se conserva como referencia.</p>"):elegir(p)}
  <p>${p.descripcion}</p><details><summary>Detalles de la pieza</summary>${p.categoria} · ${p.color} · ${p.demo?'Producto de demostración. No indica disponibilidad en tienda.':'Registro de tienda de '+p.fecha+'.'}</details><details><summary>Disponibilidad en tienda</summary>Existencias simuladas. Consulta a @sneakerwolf_mzt antes de visitar.</details><details><summary>Entrega y recogida</summary><p>Recogida local sin costo. Envío normal de $149 MXN, gratis desde $2,500 MXN. Condiciones simuladas.</p></details><details><summary>Cambios y devoluciones</summary>Hasta 15 días naturales, sin uso y con etiquetas. Política de prueba.</details><details><summary>Ayuda</summary><a href="#tienda">Tienda y contacto ↗</a></details>
  </div></div><h2>También te puede gustar</h2>${mosaico(pares.filter(x=>x!==p&&!x.archivo).sort((a,b)=>Number(b.categoria===p.categoria)-Number(a.categoria===p.categoria)).slice(0,3))}</section>`
 }
